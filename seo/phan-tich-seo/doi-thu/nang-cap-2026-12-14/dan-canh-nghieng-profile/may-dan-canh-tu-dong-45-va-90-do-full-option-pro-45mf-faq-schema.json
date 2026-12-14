@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Máy dán cạnh PRO-45MF có thể dán được những góc nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Máy hỗ trợ dán linh hoạt cả cạnh đứng 90 độ và cạnh vát 45 độ nhờ hệ thống 2 nồi keo chuyên dụng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Tốc độ đưa phôi của máy PRO-45MF là bao nhiêu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Máy có tốc độ đưa phôi điều chỉnh linh hoạt từ 13 đến 22m/phút, giúp tối ưu năng suất sản xuất."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Máy có chức năng làm sạch cạnh ván sau khi dán không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Có, máy trang bị hệ thống xịt dung dịch vệ sinh và trục chổi đánh bóng giúp cạnh ván sạch và láng mịn."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Máy dán cạnh PRO-45MF có bao nhiêu chức năng?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PRO-45MF có 10 chức năng: phay thẩm cạnh, phay vát 45 độ, phay rãnh chỉ 45 độ, lăn keo 45 và 90 độ, dán ép cạnh, cắt sát hai đầu, phay bo hai mép, phay bo góc, cạo chỉ cạnh và đánh bóng vệ sinh cạnh."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Chiều rộng cạnh đứng của PRO-45MF là bao nhiêu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Theo thông tin công bố trên trang sản phẩm, chiều rộng cạnh đứng của PRO-45MF là 3–5mm; chiều dày làm việc được điều chỉnh bằng điện."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Máy dán cạnh thẳng có thay thế được PRO-45MF khi làm cánh vát 45 độ không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Không. Máy dán cạnh thẳng chỉ dán cạnh đứng 90 độ, còn PRO-45MF phay vát và dán cả cạnh 45 độ lẫn 90 độ trên cùng một máy. Xem thêm các dòng máy thẳng trong danh mục máy dán cạnh tự động để đối chiếu cấu hình."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "PRO-45MF được bảo hành bao lâu và giá bán thế nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PRO-45MF thương hiệu Holztek được bảo hành 12 tháng tại Đại Phúc Vinh CNC. Giá bán trên trang sản phẩm để ở trạng thái liên hệ; anh/chị gửi loại ván, nẹp và sản lượng dự kiến để được báo giá theo cấu hình."
+      }
+    }
+  ]
+}

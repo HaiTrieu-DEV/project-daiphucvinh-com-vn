@@ -1,0 +1,464 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Danh mục máy dán cạnh — Preview Gói 1</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"><style>/* ============================================================
+   dDescP.css — Định dạng nội dung chi tiết (mô tả sản phẩm / bài danh mục)
+   Website: daiphucvinh.com.vn — Đại Phúc Vinh CNC (FUVICO)
+   Nhận diện: xanh lá #009F38 · vàng #E9CD01 · than #171717 / #232323
+   Môi trường: Bootstrap 4.6.2 — mọi rule đều scoped trong .dDescP,
+   không tác động ra ngoài vùng nội dung chi tiết.
+   Cách dùng: nạp file này SAU css của template để các rule được ưu tiên.
+   ============================================================ */
+
+/* ---------- Nền tảng typography ---------- */
+.dDescP {
+  font-size: 16.5px;
+  line-height: 1.75;
+  color: #333;
+  word-wrap: break-word;
+}
+.dDescP p {
+  margin: 0 0 1em;
+}
+.dDescP strong, .dDescP b {
+  color: #171717;
+  font-weight: 700;
+}
+.dDescP a {
+  color: #009F38;
+  font-weight: 600;
+  text-decoration: none;
+}
+.dDescP a:hover, .dDescP a:focus {
+  color: #007a2b;
+  text-decoration: underline;
+}
+
+/* ---------- Tiêu đề bài viết: H2 đầu tiên trong dDescP ---------- */
+.dDescP > h2:first-of-type {
+  font-size: 1.85rem;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #171717;
+  text-align: center;
+  margin: 0.2em 0 0.9em;
+  padding-bottom: 0.55em;
+  border-bottom: 3px solid #E9CD01;
+}
+
+/* ---------- Heading mục chính (H2) ---------- */
+.dDescP h2 {
+  font-size: 1.45rem;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #171717;
+  margin: 1.6em 0 0.7em;
+  padding: 0.35em 0 0.35em 0.6em;
+  border-left: 5px solid #009F38;
+  background: #f4f9f0;
+}
+
+/* ---------- Heading mục con (H3) ---------- */
+.dDescP h3 {
+  font-size: 1.18rem;
+  line-height: 1.4;
+  font-weight: 700;
+  color: #009F38;
+  margin: 1.3em 0 0.55em;
+}
+.dDescP h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #232323;
+  margin: 1.1em 0 0.5em;
+}
+
+/* ---------- Danh sách ---------- */
+.dDescP ul, .dDescP ol {
+  margin: 0 0 1em;
+  padding-left: 1.4em;
+}
+.dDescP li {
+  margin-bottom: 0.45em;
+}
+.dDescP li::marker {
+  color: #009F38;
+  font-weight: 700;
+}
+
+/* ---------- Bảng dữ liệu ---------- */
+.dDescP table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0 1.4em;
+  font-size: 0.97em;
+  background: #fff;
+}
+.dDescP table th {
+  background: #009F38;
+  color: #fff;
+  font-weight: 700;
+  text-align: left;
+  padding: 10px 12px;
+  border: 1px solid #009F38;
+}
+.dDescP table td {
+  padding: 9px 12px;
+  border: 1px solid #ddd;
+  vertical-align: top;
+}
+.dDescP table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+.dDescP table tbody tr:hover {
+  background: #f4f9f0;
+}
+
+/* ---------- Hình ảnh + chú thích ---------- */
+.dDescP img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.dDescP p > a > img, .dDescP p > img {
+  display: block;
+  margin: 0.6em auto;
+}
+/* Đoạn chú thích ảnh: <p><em>...</em></p> ngay dưới ảnh */
+.dDescP > p > em:only-child {
+  display: block;
+  text-align: center;
+  font-size: 0.92em;
+  color: #666;
+  margin-top: -0.4em;
+}
+
+/* ---------- Video nhúng (YouTube) ---------- */
+.dDescP iframe {
+  max-width: 100%;
+}
+.dDescP iframe[src*="youtube"] {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 8px;
+  display: block;
+  margin: 0.6em auto;
+}
+
+/* ---------- Trích dẫn nổi bật ---------- */
+.dDescP blockquote {
+  border-left: 5px solid #E9CD01;
+  background: #fffbe8;
+  margin: 1.4em 0;
+  padding: 14px 18px;
+  font-style: italic;
+  color: #232323;
+}
+.dDescP blockquote p {
+  margin: 0;
+}
+
+/* ---------- Nút CTA Hotline giữa bài (link Fancybox) ---------- */
+.dDescP > p > a[data-fancybox] {
+  display: inline-block;
+  background: #E9CD01;
+  color: #171717 !important;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 11px 28px;
+  border-radius: 6px;
+  text-decoration: none !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
+.dDescP > p > a[data-fancybox]:hover {
+  background: #009F38;
+  color: #fff !important;
+}
+
+/* ---------- Phần tử phụ ---------- */
+.dDescP hr {
+  border: 0;
+  border-top: 2px solid #E9CD01;
+  margin: 1.8em auto;
+  width: 40%;
+}
+.dDescP ::selection {
+  background: #E9CD01;
+  color: #171717;
+}
+
+/* ---------- Responsive: mobile & tablet nhỏ ---------- */
+@media (max-width: 768px) {
+  .dDescP {
+    font-size: 15.5px;
+    line-height: 1.7;
+  }
+  .dDescP > h2:first-of-type {
+    font-size: 1.5rem;
+  }
+  .dDescP h2 {
+    font-size: 1.28rem;
+  }
+  .dDescP h3 {
+    font-size: 1.1rem;
+  }
+  /* Bảng cho phép cuộn ngang thay vì vỡ layout */
+  .dDescP table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+  }
+  .dDescP blockquote {
+    padding: 12px 14px;
+  }
+}
+
+/* ============================================================
+   BẢN VÁ v1.1 (21/11/2026) — bổ sung sau kiểm tra UI/UX thực tế
+   1) CKEditor 4.8 bóc thuộc tính data-fancybox/data-src/data-modal
+      khỏi link CTA khi dán → selector cũ a[data-fancybox] không còn
+      khớp. Bản vá dùng móc còn sống sót: a[href="javascript:;"].
+      (Muốn nút bấm mở được popup thì vẫn cần cấu hình CKEditor —
+      xem CHUAN-TRINH-BAY.md, mục extraAllowedContent.)
+   2) Chữ trong hộp fv-faq-cta bị mất class khi qua CKEditor →
+      ép màu chữ sáng trên nền tối để đủ tương phản.
+   3) Khôi phục khung cho danh sách "Trong bài viết này" (ul đầu tiên).
+   4) Giới hạn chiều cao ảnh dọc để không chiếm quá nhiều trang.
+   5) Giảm độ đậm của link trong thân bài cho đỡ nặng mắt.
+   ============================================================ */
+
+/* (1) Nút CTA Hotline — móc theo href còn sống sót qua CKEditor */
+.dDescP a[href="javascript:;"] {
+  display: inline-block;
+  background: #E9CD01;
+  color: #171717 !important;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 11px 28px;
+  border-radius: 6px;
+  text-decoration: none !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
+.dDescP a[href="javascript:;"]:hover {
+  background: #009F38;
+  color: #fff !important;
+}
+
+/* (2) Tương phản chữ trong hộp CTA cuối FAQ */
+.dDescP .fv-faq-cta p {
+  color: #fff;
+}
+.dDescP .fv-faq-cta p small {
+  color: #e5e5e5;
+}
+
+/* (3) Khung cho danh sách mục lục đầu bài */
+.dDescP > ul:first-of-type {
+  background: #f4f9f0;
+  border: 1px solid #d7e8c8;
+  border-left: 5px solid #009F38;
+  border-radius: 6px;
+  padding: 14px 18px 8px 36px;
+}
+
+/* (4) Ảnh dọc không chiếm quá nhiều chiều cao trang */
+.dDescP p > img, .dDescP p > a > img {
+  max-height: 620px;
+  width: auto;
+  max-width: 100%;
+}
+
+/* (5) Link thân bài nhẹ mắt hơn */
+.dDescP a {
+  font-weight: 500;
+}
+
+/* ============================================================
+   BẢN VÁ v1.2 (21/11/2026) — thống nhất màu nút Hotline toàn bài
+   Nút giữa bài: vàng #E9CD01. Nút cuối FAQ (fv-faq.css) đang là
+   xanh lá dạng pill → ép về cùng màu vàng + bo góc như nút giữa bài
+   để toàn trang chỉ có MỘT kiểu nút Hotline.
+   (Nếu muốn giữ xanh lá làm chuẩn: đổi 2 giá trị background/color
+   dưới đây sang #009F38 / #fff và sửa tương tự ở mục BẢN VÁ v1.1.)
+   ============================================================ */
+.dDescP .fv-faq-cta a[data-fancybox],
+.dDescP .fv-faq-cta a[href="javascript:;"] {
+  background: #E9CD01;
+  color: #171717 !important;
+  border-radius: 6px;
+}
+.dDescP .fv-faq-cta a[data-fancybox]:hover,
+.dDescP .fv-faq-cta a[href="javascript:;"]:hover {
+  background: #009F38;
+  color: #fff !important;
+}
+
+/* ============================================================
+   BẢN VÁ v1.3 (21/11/2026) — Mục "Thông số kỹ thuật chính"
+   + CTA giữa bài dạng hộp .fv-faq-cta
+   1) Bảng thông số dùng class riêng .fv-spec: cột hạng mục là
+      <th scope="row"> nền xanh nhạt, chữ than — phân biệt với
+      bảng so sánh thường (thead xanh đặc) để người đọc nhận ra
+      ngay đây là bảng tra cứu thông số.
+   2) CTA giữa bài nay bọc trong <div class="fv-faq-cta"> giống
+      hệt CTA cuối FAQ (nền than, chữ trắng, nút vàng theo v1.2);
+      khi đứng giữa bài nó cần khoảng cách dọc riêng vì fv-faq.css
+      chỉ đặt margin-top cho vị trí trong khối FAQ.
+   3) Mobile: bảng .fv-spec giữ nguyên dạng bảng và cho chữ
+      xuống dòng (không cuộn ngang) vì chỉ có 2 cột.
+   ============================================================ */
+
+/* (1) Bảng thông số kỹ thuật chính */
+.dDescP table.fv-spec {
+  border: 1px solid #d7e8c8;
+}
+.dDescP table.fv-spec th[scope="row"] {
+  width: 34%;
+  background: #eef6e6;
+  color: #171717;
+  font-weight: 700;
+  border: 1px solid #d7e8c8;
+}
+.dDescP table.fv-spec td {
+  border: 1px solid #e3e6e3;
+}
+
+/* (2) CTA giữa bài dạng hộp */
+.dDescP > .fv-faq-cta {
+  margin: 1.8em 0;
+}
+
+/* (3) Mobile: bảng thông số không cuộn ngang */
+@media (max-width: 768px) {
+  .dDescP table.fv-spec {
+    display: table;
+    white-space: normal;
+    overflow-x: visible;
+  }
+  .dDescP table.fv-spec th[scope="row"] {
+    width: 42%;
+  }
+}
+body{max-width:960px;margin:24px auto;padding:0 16px}</style></head><body><div class="dDescP"><h2 id="may-dan-canh-tu-dong-da-chuc-nang">Máy dán cạnh tự động đa chức năng</h2><p><strong>Máy dán cạnh tự động</strong> là thiết bị dán nẹp PVC, ABS, veneer và acrylic lên cạnh ván công nghiệp bằng keo nóng chảy EVA hoặc PUR, thực hiện liên hoàn cấp phôi, bôi keo, dán nẹp, cắt đầu, phay tinh, cạo keo và đánh bóng trong một lần chạy phôi. Tại Đại Phúc Vinh CNC, dòng máy này trải từ cấu hình 6 chức năng cho xưởng nhỏ đến bản 10 chức năng hai nồi keo EVA/PUR cho nhà máy sản xuất liên tục, dán ván dày 12–60 mm.</p><p><img src="https://daiphucvinh.com/images/album/3_2445.jpg" alt="Máy dán cạnh tự động Holztek đã lắp đặt trong nhà máy sản xuất nội thất tại Đồng Nai"/></p><p><em>Máy dán cạnh tự động Holztek hoàn thiện lắp đặt trong nhà máy của khách hàng tại Đồng Nai — ảnh bàn giao thật từ thư viện Đại Phúc Vinh CNC.</em></p><div class="fv-toc"><p><strong>Trong bài viết này:</strong></p><ul><li><a href="#may-dan-canh-la-gi">Máy dán cạnh là gì?</a></li><li><a href="#xuat-xu-may-dan-canh">Xuất xứ máy dán cạnh</a></li><li><a href="#thong-so-ky-thuat-chinh-cua-may-dan-canh-tu-dong">Thông số kỹ thuật chính của máy dán cạnh tự động</a></li><li><a href="#cac-loai-may-dan-canh">Các loại máy dán cạnh</a></li><li><a href="#so-sanh-dan-thang-nghieng-45-do-va-boc-profile">So sánh dán thẳng, dán nghiêng 45 độ và dán bọc profile</a></li><li><a href="#he-thong-showroom-dai-phuc-vinh-cnc-tren-toan-quoc">Hệ thống showroom Đại Phúc Vinh CNC trên toàn quốc</a></li><li><a href="#cau-hoi-thuong-gap-ve-may-dan-canh-tu-dong">Câu hỏi thường gặp về máy dán cạnh tự động</a></li></ul></div><h2 id="may-dan-canh-la-gi">Máy dán cạnh là gì?</h2><p>Máy dán cạnh là thiết bị ép nẹp (chỉ) lên cạnh tấm ván gỗ công nghiệp bằng keo nóng chảy, thay cho quy trình dán tay gồm lăn keo, ép chỉ, phay đầu đuôi và đánh bóng. Bản tự động đưa phôi qua liên hoàn các cụm bôi keo, dán nẹp, cắt đầu, phay, cạo keo và đánh bóng, nên đường dán đều, kín và đồng nhất giữa các tấm.</p><p><a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-13/" title="Máy dán cạnh gỗ công nghiệp"><strong>Máy dán cạnh</strong></a> (hay còn gọi là <a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-13/" title="Máy dán chỉ gỗ tự nhiên"><strong>máy dán chỉ</strong></a>) là một trong những <a href="https://daiphucvinh.com.vn/san-pham/" target="_blank"><strong>máy chế biến gỗ</strong></a> quan trọng trong các xưởng sản xuất gỗ công nghiệp hiện đại. Công dụng chính của máy dán cạnh là ép chỉ lên mặt cạnh đã được gia công của các tấm gỗ, giúp bề mặt sản phẩm trở nên hoàn thiện, tinh xảo và nâng cao giá trị thành phẩm. Chính vì thế Máy dán cạnh và <a href="https://daiphucvinh.com.vn/san-pham/may-cua-ban-truot-28/" target="_blank" title="Máy cưa gỗ bàn trượt"><strong>Máy cưa bàn trượt</strong></a> là hai loại máy chế biến gỗ mà một cơ sở sản xuất tối thiểu cần phải có.</p><p>Ngày xưa trước khi chưa có máy móc hiện đại như ngày nay thì quy trình dán cạnh gỗ được thực hiện hoàn toàn thủ công qua các công đoạn như:</p><ul><li>Lăn keo</li><li>Ép chỉ</li><li>Phay đầu đuôi, phay trên dưới</li><li>Vệ sinh và đánh bóng</li></ul><p>Kể ra rất cầu kỳ và đòi hỏi độ tỉ mỉ rất cao ở người thợ. Tuy nhiên chính vì làm tay cho nên độ ổn định chất lượng không được đảm bảo đồng đều và sản lượng cho ra không đủ đáp ứng nhu cầu cho nên từ đó <a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-thang-tu-dong-78/" target="_blank" title="Máy dán cạnh gỗ tự động">Máy dán cạnh tự động</a> đã ra đời giúp các xưởng sản xuất giải quyết được các khó khăn vừa nêu trên giúp công việc gia công gỗ trở nên dễ dàng hơn bao giờ hết:</p><ul><li>Tăng năng suất sản xuất</li><li>Giảm thiểu sai sót</li><li>Đảm bảo chất lượng cạnh ván luôn đạt tiêu chuẩn</li><li>Tiết kiệm nhân công…</li></ul><p><a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-13/"><img alt="Máy dán cạnh nhiều chức năng - Full option" src="/images/image/5-2026/may-dan-canh.jpg"/></a></p><h3>Máy dán cạnh có những ưu điểm gì?</h3><p>Nếu đã dùng từ “máy” thì chắc chắn sẽ có những điểm nổi bật vượt trội mà dán cạnh thủ công không thể sánh được. Sau đây là 1 số ưu điểm mà máy dán cạnh gỗ công nghiệp mang lại :</p><ul><li>Đầu tiên phải kể đến thời gian, máy dán cạnh sẽ rút ngắn được thời gian sản xuất từ đó giúp chủ đầu tư luôn đảm bảo được tiến độ</li><li>Tiết kiệm chi phí nhân công, thường thì làm thủ công sẽ tốn nhân sự cho việc gia công làm nguội, vệ sinh ván, dán chỉ cạnh bằng tay. Đối với máy dán cạnh tự động chỉ cần 1 người vận hành</li><li>Chỉ sau khi dán luôn đảm bảo chất lượng 100% mang tính đồng đều cao, sản phẩm bị lỗi là rất rất ít</li><li>Cạnh ván thông qua máy dán cạnh luôn bắt mắt, các góc cạnh được cắt gọt tinh xảo, đường chỉ mịn màng và đã được vệ sinh tự động không cần phải vệ sinh lại</li><li>Đáp ứng được các quy cách về cạnh ván như : dán cạnh vát 45 độ, dán chử J, chử L, bo góc, gọt nguội, xịt dung dịch vệ sinh đánh bóng</li><li>Xưởng sản xuất có máy dán cạnh tự động sẽ được đối tác tin cậy hơn và yên tâm về chất lượng cũng như số lượng từ đó nâng cao thương hiệu của xưởng sản xuất gia công.</li></ul><p> </p><p><img alt="máy dán chỉ cạnh tự động" src="/images/image/May%20dan%20canh/M%C3%A1y%20d%C3%A1n%20c%E1%BA%A1nh%209%20ch%E1%BB%A9c%20n%C4%83ng%20PRO-800AH.jpg"/></p><h2 id="xuat-xu-may-dan-canh">Xuất xứ máy dán cạnh</h2><p>Máy dán cạnh trên thị trường Việt Nam có ba nhóm xuất xứ chính: Trung Quốc (giá dễ tiếp cận, đa dạng cấu hình), Đài Loan (kết cấu và linh kiện được đầu tư kỹ hơn, độ bền cao) và châu Âu, điển hình là Italy (phân khúc cao cấp, độ ổn định và tuổi thọ cao nhất). Chọn nhóm nào phụ thuộc ngân sách đầu tư và yêu cầu độ bền của xưởng.</p><p>Với thị trường làm đồ gỗ nội thất phát triển ở thế giới không chỉ riêng ở Việt Nam thế nên các quốc gia chuyên gia công máy chế biến gỗ cũng khá đa dạng để đáp ứng nhu cầu, và thế tạo nên sự đa dạng về máy móc về chất lượng để có thể phục vụ đa dạng các loại sản phẩm phù hợp hơn với nhu cầu ngày nay.<br/> </p><p><strong>Máy dán cạnh Trung Quốc</strong> : với các tiêu chí đứng đầu về giá cả nhưng vẫn đảm bảo yếu tố chất lượng, đây là dòng sản phẩm tương đối dễ mua vừa túi tiền, phù hợp với các cơ sở mới đầu tư, giảm được nhiều chi phí, mẩu mã và chức năng khá đa dạng chính vì vậy máy dán cạnh trung quốc được số đông ưa chuộng, tuy là dòng máy trung quốc sản xuất nhưng vẫn có chế độ bảo hành, vận hành máy…</p><p> </p><p><strong>Máy dán cạnh Đài Loan</strong>: với xuất xứ từ Đài Loan máy được trang bị kỹ càng hơn về vóc dáng cũng như màu sơn, kết cấu trông bắt mắt hơn. Các chất liệu được đầu tư kỹ càng hơn. Với mức giá cũng tương đối dễ mua máy hoạt động với công suất cao và độ bền tốt giúp máy chạy ổn định ít gặp các trường hợp hư vặt.</p><p> </p><p><strong>Máy dán cạnh Châu Âu</strong>: Máy dán cạnh Italy. Đây là dòng máy dán cạnh cao cấp tiêu chuẩn châu âu từ vóc dáng cho đến chất liệu khung sườn đều được gia công tỉ mỉ nên trông rất sắc sảo và bắt mắt. hệ thống linh kiện điện tử cũng được đầu tư hơn về các bộ phận như bộ điều khiển, khởi động từ, biến tần. Cho ra sản phẩm hoàn hảo tuyệt đối và luôn trong trạng thái ổn định và độ bền cực cao.</p><p>Xem máy dán cạnh tự động vận hành thực tế qua video dòng máy hai nồi keo EVA/PUR Holztek Pro-800PE2 do Đại Phúc Vinh CNC thực hiện:</p><iframe allowfullscreen="allowfullscreen" frameborder="0" height="315" src="https://www.youtube.com/embed/WpZuEXR71Ck" title="Máy dán cạnh full chức năng hai nồi keo PUR Holztek Pro-800PE2" width="560"></iframe><p><em>Video: Máy dán cạnh full chức năng hai nồi keo PUR Holztek Pro-800PE2</em></p><h2 id="thong-so-ky-thuat-chinh-cua-may-dan-canh-tu-dong">Thông số kỹ thuật chính của máy dán cạnh tự động</h2><p>Dải thông số tham khảo của dòng máy dán cạnh tự động: dán ván dày 12–60 mm, nẹp dày 0,4–3 mm, tốc độ cấp phôi 10–23 m/phút, tổng công suất 11–22 kW; bản keo PUR cộng thêm 4,5–7,5 kW cho bộ bơm keo. Bảng tổng hợp từ các model thật trong danh mục nằm ngay dưới đây.</p>
+<p>Bảng dưới đây tổng hợp dải thông số từ 9 sản phẩm máy dán cạnh tự động chủ lực có công bố bảng thông số kỹ thuật trong danh mục tại Đại Phúc Vinh CNC — đối chiếu trực tiếp trên từng trang sản phẩm, cập nhật tháng 12/2026. Mỗi dải là khoảng giá trị thấp nhất – cao nhất giữa các model; thông số chi tiết của từng model nằm trong trang sản phẩm tương ứng và được xác nhận lại khi báo giá.</p>
+<table class="fv-spec">
+<tbody>
+<tr><th scope="row">Chiều dày ván</th><td>12–60 mm (riêng dòng dán nghiêng 45/90 độ: 9–55 mm)</td></tr>
+<tr><th scope="row">Chiều dày chỉ (nẹp)</th><td>0,4–3 mm (riêng dòng dán nghiêng 45/90 độ: chỉ PVC 0,4–2 mm)</td></tr>
+<tr><th scope="row">Chiều rộng ván nhỏ nhất</th><td>50–65 mm</td></tr>
+<tr><th scope="row">Chiều dài ván nhỏ nhất</th><td>80–160 mm</td></tr>
+<tr><th scope="row">Tốc độ cấp phôi</th><td>10–23 m/phút</td></tr>
+<tr><th scope="row">Tổng công suất</th><td>11–22 kW (bản keo PUR cộng thêm 4,5–7,5 kW bộ bơm keo)</td></tr>
+<tr><th scope="row">Kích thước máy (D × R × C)</th><td>4.100–7.000 × 950–1.100 × 1.600–1.800 mm (riêng dòng dán nghiêng 45/90 độ: 8.600 × 1.450 × 1.520 mm)</td></tr>
+</tbody>
+</table>
+<h3>Checklist đánh giá cấu hình cho kỹ sư</h3>
+<p>Với giám đốc sản xuất và kỹ sư thẩm định đầu tư, các điểm dưới đây là khung tham chiếu khi đọc cấu hình chào bán — thông số chi tiết theo từng model được xác nhận trong báo giá và khi chạy thử máy:</p>
+<ul>
+<li><strong>Số chức năng và danh sách cụm công đoạn:</strong> dải cấu hình trải từ 6 đến 10 chức năng (PRO-610M → PRO-680M → PRO-800PE2). Liệt kê rõ từng cụm: có phay trước không, có bo góc không, có cạo cạnh phẳng và cạo R không.</li>
+<li><strong>Loại keo và số nồi keo:</strong> EVA cho hàng phổ thông; PUR cho tủ bếp, phòng tắm, xuất khẩu. Máy 2 nồi keo chuyển đổi EVA/PUR theo đơn hàng, tránh phải vệ sinh đổi keo liên tục.</li>
+<li><strong>Độ dày nẹp và độ dày ván tối đa:</strong> đối chiếu với sản phẩm chủ lực của xưởng (nẹp mỏng phổ thông, nẹp dày 2–3mm cho cạnh đứng, ván dày cho cánh tủ) — thông số phải khớp tuyệt đối, không "gần đúng".</li>
+<li><strong>Tốc độ cấp phôi:</strong> so với sản lượng cạnh cần dán mỗi ca — máy nhanh mà cấp phôi không kịp cũng không hết công suất.</li>
+<li><strong>Nhóm sản phẩm đặc thù:</strong> cánh acrylic cần dòng không đường line; cánh vát J/L cần máy vát 45 độ; chi tiết cong cần máy dán cạnh cong — một máy thẳng không làm tốt mọi hình dạng.</li>
+<li><strong>Thử máy bằng vật liệu thật:</strong> dán thử đúng mẫu ván + nẹp của xưởng, kiểm tra đường dán ở mặt trên, mặt dưới và hai đầu phôi trước khi chốt.</li>
+<li><strong>Vật tư và hậu mãi:</strong> dao phay, lưỡi cắt đầu, keo và nẹp phải có sẵn nguồn cung trong nước; bảo hành 12 tháng, hỗ trợ kỹ thuật 24/7 tại Đại Phúc Vinh CNC.</li>
+</ul>
+<h2 id="cac-loai-may-dan-canh">Các loại máy dán cạnh</h2><p>Máy dán cạnh gồm năm nhóm chính: tự động hoàn toàn, tự động vát nghiêng 45/90 độ, bán tự động đẩy tay, cầm tay và dòng chuyên dán veneer gỗ. Nhóm tự động hoàn toàn là máy chính của xưởng nội thất; các nhóm còn lại đáp ứng nhu cầu chuyên biệt như vát 45 độ cho cánh tủ cao cấp, đi công trình hoặc dán nẹp veneer.</p><h3>Máy dán cạnh tự động hoàn toàn</h3><p><br/>Đây là <a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-thang-tu-dong-78/">máy dán cạnh tự động hoàn toàn</a> làm việc cho ra sản lượng lớn, đa dạng mẩu mã và tính năng đảm bảo được đầu ra sản phẩm chất lượng tuyệt đối. Các chức năng của máy cũng rất đa dạng từ 5,6,7,8,9 chức năng và full chức năng máy có thể dán được veneer gỗ, máy được gia công cao cấp chiều dài rộng và chiều ngang linh động dễ làm việc với kích thước gỗ lớn. Hệ thống linh kiện cao cấp như : Khởi động từ Schneider , Bộ điều khiển LS, Biến tần DELTA, Hệ thống van hơi ép hơi AIRTAC, hệ thống nút nhấn Schneider</p><blockquote><p><a href="https://daiphucvinh.com.vn/may-dan-canh-tu-dong-2-noi-keo-dan-nep-go-chi-veneer-pvc-pro-800sl2" target="_blank"><strong>Máy dán cạnh tự động 2 nồi keo Holztek</strong></a> là dòng <strong>máy chế biến gỗ</strong> công nghệ cao hàng đầu hiện nay, được phân phối chính hãng bởi Đại Phúc Vinh CNC. Đây là chiếc <strong>máy dán cạnh nhiều chức năng</strong> (11 chức năng) chuyên trị các vật liệu khó như dán nẹp gỗ (3-12mm), chỉ Veneer, và chỉ PVC (0.4-3mm). Máy sử dụng linh kiện điện tử cao cấp (Schneider, Delta), tốc độ đưa phôi lên đến 23m/phút, mang lại năng suất đột phá và đường dán tinh xảo không tì vết cho nội thất gỗ công nghiệp.</p></blockquote><p>Sau đây Máy chế biến gỗ Đại Phúc Vinh xin đi vào chi tiết máy dán cạnh tự động hoàn toàn HOLZTEK : PRO – 800AH</p><p><a href="http://holztek.com.vn/"><img alt="máy dán cạnh tự động đa chức năng" src="/images/image/May%20dan%20canh/M%C3%A1y%20d%C3%A1n%20c%E1%BA%A1nh%209%20ch%E1%BB%A9c%20n%C4%83ng%20PRO-800AH.jpg"/></a><br/><strong>Các chức năng của máy </strong>:<br/>2 trục thẩm lại cạnh ván trước khi dán<br/>Tự động đưa phôi, lăn keo, dán cạnh, cắt chỉ thừa<br/>Tự động cắt sát 2 đầu đuôi ván<br/>Phay bo 2 mép cạnh trên dưới thô<br/>Phay bo 2 mép cạnh trên dưới tinh<br/>Phay bo 2 đầu đuôi ván<br/>Cạo chỉ cạnh làm nguội<br/>Xịt dung dịch vệ sinh keo thừa<br/>Trục chổi đánh bóng 2 mép cạnh</p><table border="1" cellpadding="1" cellspacing="1"><caption><strong>Thông số kỹ thuật</strong></caption><tbody><tr><td><em>Chiều rộng ván nhỏ nhất</em></td><td><em>80 mm</em></td></tr><tr><td><em>Chiều dài ván nhỏ nhất</em></td><td><em>160 mm</em></td></tr><tr><td><em>Chiều dày ván</em></td><td><em>12-60 mm</em></td></tr><tr><td><em>Chiều dày chỉ</em></td><td><em>0.4 - 3 mm</em></td></tr><tr><td><em>Tốc độ đưa phôi</em></td><td><em>12 - 20 m/ph</em></td></tr><tr><td><em>Điều chỉnh chiều dày</em></td><td><em>bằng điện tử</em></td></tr><tr><td><em>Hệ thống bơm nhớt</em></td><td><em>tự động</em></td></tr><tr><td><em>Khởi động từ</em></td><td><em>Schneider (Đức)</em></td></tr><tr><td><em>Biến tần</em></td><td><em>DELTA (Đài Loan)</em></td></tr><tr><td><em>Bộ điều khiển</em></td><td><em>LS (Hàn Quốc)</em></td></tr><tr><td><em>Bảo hành</em></td><td><em>1 năm</em></td></tr><tr><td><em>Hiện trạng</em></td><td><em>mới 100%</em></td></tr></tbody></table><p> </p><p><a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-tu-dong-9-chuc-nang-pro-800ah-got-canh-bo-goc-danh-bong.html"><img src="https://daiphucvinh.com/images/album/3_1992.jpg" alt="Máy dán cạnh tự động 9 chức năng Holztek PRO-800AH lắp đặt tại xưởng khách hàng ở Long An"/></a></p><p><em>Máy dán cạnh tự động 9 chức năng Holztek PRO-800AH đã bàn giao và lắp đặt tại xưởng khách hàng ở Long An — ảnh thật từ thư viện bàn giao Đại Phúc Vinh CNC.</em></p><div class="fv-faq-cta">
+<p class="fv-faq-cta-text">Chưa chắc cấu hình nào khớp với sản phẩm của xưởng mình?<small>Hãy mang mẫu ván và nẹp đến showroom dán thử — kỹ sư sẽ chạy thử trên đúng vật liệu của anh/chị và tư vấn theo kết quả nhìn thấy được.</small></p>
+<a data-fancybox="" data-modal="true" data-src="#trueModal" href="javascript:;" rel="nofollow" title="Hotline">Gọi ngay Hotline</a>
+</div><h3>Máy dán cạnh tự động vát nghiêng 45 độ và 90 độ</h3><p>Dòng máy dán cạnh 45 độ của hãng Holztek Model Pro-900FD, máy thuộc phiên bản full options có thể dán vát nghiêng 45 độ và 90 độ tùy ý, bề mặt cạnh dán đẹp hoàn hảo đem lại thẩm mỹ cao cho các công trình tủ bếp tủ áo cao cấp chất lượng cao ....<br/><br/><a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-vat-45-do-chu-j/" target="_blank"><img alt="Máy dán cạnh vát nghiêng 45 độ " src="https://daiphucvinh.com.vn/images/pro/may-dan-canh-vat-45-o-tu-ong-keo-pur-pro-45map_52299.jpg"/></a></p><p><strong>* Đặc điểm nổi bật</strong><br/> - Máy có thể gia công ván tại 2 góc độ : 45/90 độ<br/> - Hệ thống phay vát cạnh nghiêng 45 độ<br/> - Hệ thống 3 nồi keo cho dán 90 độ và 45 độ<br/> - Thao tác thay đổi chế độ dán 45/90 : 1 chạm<br/> - Phay trích rãnh chỉ dán trước khi dán 45 độ.<br/> - Hệ thống lăn keo 2 chiều : 45/90 độ<br/> - Hệ thống dán và bo góc tốc độ cao<br/><br/><strong>Thông số kỹ thuật</strong><br/>  1/ Lăn keo cạnh 90 độ<br/>  2/ Phay vát nghiêng cạnh 45 độ<br/>  3/ Lăn keo cạnh 45 độ<br/>  4/ Dán ép cạnh 45 độ và 90 độ<br/>  5/ Cắt 2 đầu ván sau khi dán<br/>  6/ Phay bo chỉ thừa 2 cạnh trên dưới<br/>  7/ Phay bo R 2 cạnh trên dưới<br/>  8/ Phay bo 4 góc của ván<br/>  9/ Cạo nguội cạnh R trên dưới <br/>  10/ Cạo nguội cạnh phẳng trên dưới <br/>  11/ Đánh bóng cạnh trên dưới </p><h3>Máy dán cạnh bán tự động (đẩy tay) :</h3><p>Đây là một trong những dòng <a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-day-tay-79/" title="Máy dán cạnh vát bán tự động">máy dán cạnh bán tự động</a> và đa chức năng làm việc hiệu quả. với kích thước máy nhỏ tiện lợi cho các cơ sở mang đi làm công trình nơi xa. Máy sở hữu nhiều chức năng như : dán cạnh thẳng, dán cạnh nghiêng 45 độ, dán cạnh bo tròn.</p><p>Chi tiết máy dán cạnh đẩy tay : HOLZTEK T-45:</p><p><a href="http://holztek.com.vn/"><img alt="máy dán cạnh đẩy tay đa năng" src="/images/image/uploads/image/files/m%C3%A1y%20d%C3%A1n%20c%E1%BA%A1nh%20%C4%91%E1%BA%A9y%20tay%20t45.jpg"/></a></p><table border="1" cellpadding="1" cellspacing="1"><caption><strong>Thông số kỹ thuật</strong></caption><tbody><tr><td><em>Chiều dày làm việc </em></td><td><em>10~50 mm</em></td></tr><tr><td><em>Chiều dày chỉ</em></td><td><em>&gt;= 0,3 mm</em></td></tr><tr><td><em>Công suất điện</em></td><td><em>1.8 Kv</em></td></tr><tr><td><em>Kích thước máy</em></td><td><em>1150 x 980 x 1000mm</em></td></tr><tr><td><em>Xuất sứ</em></td><td><em>Trung quốc</em></td></tr><tr><td><em>Bảo hành</em></td><td><em>1 năm</em></td></tr><tr><td><em>Hiện trạng</em></td><td><em>mới 100%</em></td></tr></tbody></table><p> </p><h3>Máy dán cạnh Cầm tay </h3><p>Với thiết kế cực nhỏ gọn rất phù hợp cho các đối tượng hay đi công trình, tuy với kích thước nhỏ gọn nhưng máy làm việc rất đa năng và hiệu quả, đảm bảo được đầu ra sản phẩm an toàn và không bị lỗi kỹ thuật, kèm theo là các dụng cụ hỗ trợ giúp tối ưu hiệu quả làm việc.</p><p> Chi tiết <a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-cam-tay-da-nang-dai-loan-447.html">máy dán cạnh cầm tay đa năng</a> BR - 500B : Dòng máy nhỏ gọn linh động đi kèm là các phụ kiện giúp hoàn thiện sản phẩm như : Thùng nhựa di động chứa máy an toàn, máy router tay, bộ thước giúp dán cạnh thẳng, bàn để cố định, bộ gọt bấm cắt chỉ thừa, bộ hít mặt ván lớn, bộ gá chỉ cạnh tự động.</p><p><a href="http://holztek.com.vn/"><img alt="máy dán cạnh cầm tay đa năng" src="/images/image/uploads/image/files/m%C3%A1y%20d%C3%A1n%20c%E1%BA%A1nh%20c%E1%BA%A7m%20tay.jpg"/></a></p><h3>Máy dán cạnh Veneer gỗ tự động</h3><p>Ngoài dán chỉ nhựa thì chỉ veneer cũng được phần đông các xưởng sử dụng để góp phần tăng tính đa dạng cho sản phẩm, với các loại chỉ veneer cần có 1 loại máy dán cạnh đáp ứng được vì tính chất của veneer rất khác so với các loại chỉ thông thường, thế nên cần máy dán cạnh chuyên dụng để đáp ứng được dán veneer, <a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-veneer-go-tu-dong.html">Máy dán cạnh veneer gỗ</a> thương hiệu HOLZTEK của FUVICO đều có thể dán được các loại chỉ veneer với chất lượng chuẩn.</p><p><img alt="máy dán cạnh veneer gỗ" src="/images/image/May%20dan%20canh%20Veneer/M%C3%A1y%20d%C3%A1n%20c%E1%BA%A1nh%20veneer%20g%E1%BB%97%203.jpg"/></p><table border="1" cellpadding="1" cellspacing="1" summary="Thông số kỹ thuật máy dán cạnh cầm tay đa năng"><caption><strong>Thông số kỹ thuật</strong></caption><tbody><tr><td><em>Công suất điện</em></td><td><em>855W</em></td></tr><tr><td><em>Chiều dày chỉ dán</em></td><td><em>0,4 - 3mm</em></td></tr><tr><td><em>Chiều dày ván</em></td><td><em>10 - 65 mm</em></td></tr><tr><td><em>Dung tích bình chưa keo</em></td><td><em>400 ml</em></td></tr><tr><td><em>Tốc độ đưa phôi</em></td><td><em>2 - 6m/ ph</em></td></tr><tr><td><em>Nhiệt độ làm việc</em></td><td><em>120 - 300 độ C</em></td></tr><tr><td><em>Trọng lượng máy</em></td><td><em>8,8 Kg</em></td></tr><tr><td><em>Kích thước máy</em></td><td><em>340 x 300 x 350 mm</em></td></tr><tr><td><em>Hiện trạng</em></td><td><em>mới 100%</em></td></tr></tbody></table><p> </p><h3>Máy dán cạnh và những tiêu chí đánh giá chất lượng</h3><p>Máy dán cạnh trên thị trường hiện nay có đến vô số loại máy dán cạnh với mức giá không ổn định vậy thì dựa vào đâu để có thể đánh giá và chọn ra sản phẩm phù hợp. Đại Phúc Vinh CNC xin chia sẽ 1 số tiêu chí có thể giúp bạn có cái nhìn khách quan về máy dán cạnh.</p><ul><li>Nguồn gốc xuất xứ máy dán cạnh phải được niêm yết công khai rõ ràng minh bạch</li><li>Hãng sản xuất rất quan trọng chúng ta phải biết được máy thuộc hãng nào thương hiệu ra sao, đã hoạt động lâu năm và có uy tín trên thị trường hay không</li><li>Khung sườn máy rất quan trọng giúp máy hoạt động ổn định vì các bộ phận gia công hoạt động liên tục và áp lực lên khung sườn rất lớn</li><li>Hệ thống linh kiện của máy có thương hiệu hay không, quan trọng là hàng có sẳn thay thế khi có sự cố hay không. Bạn hãy quan tâm đến : Biến tần, Khởi động từ, PLC,  Hệ thống khí nén. Hãng Holztek có tiêu chuẩn về linh kiện sử dụng của hãng : Delta , Airtac, Scheneider, LS… là những linh kiện cao cấp.</li><li>Nhà cung cấp máy dán cạnh có uy tín không đã hoạt động bao nhiêu năm trên thị trường rồi, có Showroom trưng bày để đến xem máy và kiểm tra thực tế hay không, hay chỉ xem hình ảnh video thông qua mạng mà không được kiểm chứng ngoài thực tế.</li><li>Chế độ bảo hành bảo dưỡng rất quan trọng, máy dán cạnh hoạt động khá phức tạp nếu như không được bảo hành bảo dưỡng từ nhà cung cấp có kỹ sư đã được thông qua đào tạo và chịu trách nhiệm về sản phẩm thì khi bạn gặp sự cố là 1 trở ngại rất lớn.</li></ul><p>Đại Phúc Vinh CNC đáp ứng được các tiêu chí trên quý khách có thể đến trực tiếp Showroom để được kiểm chứng cụ thể để dựa vào đó lựa chọn cho mình những sản phẩm phù hợp và lâu dài  nhất. Chúng tôi không bán sản phẩm rẻ nhưng chúng tôi bán sản phẩm đúng giá thành so với chất lượng của máy và đồng hành lâu dài gắn kết với khách hàng cùng tạo ra những giá trị cho ngành gỗ Việt Nam.</p><p> </p><div class="collapsible-item panel panel-default" id="Collapsible1739005609393"><div class="collapsible-item-heading panel-heading" id="headingCollapsible1739005609393" role="tab"><h4><a class="collapsed collapsible-item-title-link-icon pull-right" href="#collapseCollapsible1739005609393"> </a> <a class="collapsed collapsible-item-title-link" href="#collapseCollapsible1739005609393">Chọn mua máy dán cạnh uy tín chất lượng tại Hà Nội - Hồ Chí Minh - Bình Dương - Đồng Nai - Quy Nhơn</a></h4></div><div aria-labelledby="headingCollapsible1739005609393" class="collapse collapsible-item-collapse panel-collapse" id="collapseCollapsible1739005609393" role="tabpanel"><div class="collapsible-item-body panel-body"><p>Trên thị trường có rất nhiều dòng máy đa dạng từ thấp đến cao và đa dạng xuất sứ chính vì thế làm cho các cơ sở rất hoang mang không biết nên chọn mua của công ty nào, sau đây Công ty Đại Phúc Vinh xin chia sẽ các tiêu chí đánh giá một công ty bán máy chế biến gỗ uy tín chất lượng</p><ul><li>Cơ sở cung cấp máy dán cạnh phải có địa chỉ công ty số điện thoại rõ ràng công khai minh bạch</li><li>Có Show room để là nơi cho khách hàng xem kiểm tra máy (Chi nhánh Hà Nội, Hồ Chí Minh, Bình Dương, Đồng nai, Quy Nhơn)</li><li>Hỗ trợ giao hàng tận nơi tại xưởng cho khách hàng</li><li>Hệ thống chuyên viên tư vấn giàu kinh nghiệm giải đáp thắc mắc</li><li>Chế độ bảo hành bảo dưỡng sửa chữa chuyên nghiệp</li><li>Có bề dày hoạt động trên thị trường</li></ul><p> Với các tiêu chí trên các cơ sở có thể yên tâm mà chọn cho mình các nhà cung cấp máy chế biến gỗ uy tín. Công ty Đại Phúc Vinh với bề dày hoạt động trên 10 năm trong ngành gỗ đáp ứng được các tiêu chí trên hơn thế nữa luôn được sự tín nhiệm của các đối tác là các doanh nghiệp lớn đi đầu trong ngành gỗ tại Việt Nam như :<br/>Chúng tôi chuyên Máy chế biến gỗ : <a href="http://holztek.com.vn/">Máy cưa bàn trượt</a>, máy dán cạnh, máy làm mộng CNC, <a href="http://woodmaster.com.vn/san-pham/may-cua-long-cnc-152/">máy cưa lọng CNC</a> , máy bào 2 mặt , máy bào 4 mặt.</p></div></div></div><h4> </h4><p>Các câu hỏi thắc mắc về máy dán cạnh tự động</p><h4>Những lưu ý khi sử dụng máy dán cạnh</h4><p><em>- Hãy tắt nguồn điện khi không sử dụng tới máy, vì khi bạn chưa tắt nguồn, nồi keo của máy vẫn hoạt động, keo vẫn được giữ nhiệt, lâu dần lớp keo dưới đáy sẽ bị “chết” và đóng chặt vào nồi keo, làm giảm lượng keo bôi lên trục, hoặc tệ hơn sẽ làm kẹt cả trục lăn keo. Vì vậy hãy nhớ tắt nguồn điện khi không còn sử dụng máy.</em></p><h4>Máy dán cạnh sử dụng loại keo nào ?</h4><p><em>Các máy dán canh hiện nay sử dụng keo nóng chảy dạng hạt EVA, bao gồm keo nhiệt thấp, keo nhiệt trung, keo nhiệt cao, tất cả các dòng máy tự động đều điều chỉnh được nhiệt độ keo. Ngoài ra còn một số máy có thể sử dụng keo PUR (một loại keo chống ẩm, tăng bám dính) song ít phổ biến, vì giá keo cao, máy lại phức tạp, giá thành cao.</em></p><h4>Nên mua máy dán cạnh đã qua sử dụng hay không ?</h4><p><em>Câu trả lời còn phụ thuộc vào nhiều vấn đề của bạn như túi tiền, chất lượng sản phẩm, máy còn mới bao nhiêu %. Và điều bạn cần quan tâm là máy hoạt động hiện tại như thế nào có đảm bảo được chất lượng sản phẩm không, linh kiện của máy có thương hiệu không và có sẳn thay thế khi có sự cố hay không?</em></p><h4>Showroom trưng bày máy dán cạnh ở đâu?</h4><p><em>Hiện tại Đại Phúc Vinh có 5 Showroom trưng bày máy đồng thời quý khách có thể kiểm tra vận hành chạy thử sản phẩm</em></p><h2 id="so-sanh-dan-thang-nghieng-45-do-va-boc-profile">So sánh dán thẳng, dán nghiêng 45 độ và dán bọc profile</h2>
+<p>Dán thẳng dán nẹp lên cạnh đứng 90 độ của tấm ván phẳng; dán nghiêng phay vát cạnh 45 độ rồi dán nẹp lên mặt vát cho cánh tủ không tay nắm; dán bọc profile phủ lớp vật liệu ôm theo biên dạng thanh profile, phào chỉ. Ba nhu cầu này dùng ba cấu hình máy khác nhau.</p>
+<table><thead><tr><th scope="col">Tiêu chí</th><th scope="col">Dán thẳng 90 độ</th><th scope="col">Dán nghiêng 45/90 độ</th><th scope="col">Dán bọc profile</th></tr></thead><tbody>
+<tr><th scope="row">Biên dạng cạnh</th><td>Cạnh đứng 90 độ của ván phẳng</td><td>Mặt vát 45 độ (cánh chữ J, chữ L) và cạnh đứng 90 độ trên cùng máy</td><td>Biên dạng thanh profile, phào chỉ cần lớp phủ ôm sát mặt cắt</td></tr>
+<tr><th scope="row">Ứng dụng</th><td>Thùng tủ, cánh tủ có tay nắm, chi tiết ván công nghiệp phổ thông</td><td>Cánh tủ bếp, tủ áo không tay nắm; rãnh cầm tay chữ J, chữ L</td><td>Thanh phào, nẹp trang trí và chi tiết profile dài</td></tr>
+<tr><th scope="row">Thông số dòng máy tại Đại Phúc Vinh CNC</th><td>Ván dày 12–60mm, nẹp dày 0,4–3mm, tốc độ cấp phôi 10–23m/phút, cấu hình 6–10 chức năng</td><td>Dòng nghiêng 45/90 độ: ván dày 9–55mm, chỉ PVC 0,4–2mm; PRO-45MF tốc độ 13–22m/phút, cạnh đứng 3–5mm; PRO-945D ván 18–25mm, chỉ 1–1.2mm</td><td>Chưa công bố model bọc profile trong danh mục này; anh/chị gửi mẫu thanh profile để kỹ sư xác nhận giải pháp trước khi báo giá</td></tr>
+<tr><th scope="row">Model tham khảo</th><td>Các model 6–10 chức năng trong danh mục này, gồm bản hai nồi keo EVA/PUR</td><td><a href="https://daiphucvinh.com.vn/may-dan-canh-tu-dong-45-va-90-do-full-option-pro-45mf">Máy dán cạnh tự động 45 và 90 độ PRO-45MF full option</a>; <a href="https://daiphucvinh.com.vn/may-dan-canh-tu-dong-90-45-do">máy dán cạnh tự động 90/45 độ PRO-945D</a></td><td>Chờ xác nhận model — không niêm yết khi chưa có thông số thật</td></tr>
+</tbody></table>
+<p>Xưởng làm cả cánh thẳng và cánh vát nên ưu tiên máy nghiêng 45/90 độ để một máy xử lý hai biên dạng; xưởng chỉ làm thùng tủ và cánh thẳng dùng máy thẳng 6–10 chức năng là đủ. Chi tiết profile dài không đưa vào máy dán cạnh ván phẳng — gửi mẫu chi tiết để được tư vấn đúng dòng máy.</p>
+<h2 id="he-thong-showroom-dai-phuc-vinh-cnc-tren-toan-quoc">Hệ thống showroom Đại Phúc Vinh CNC trên toàn quốc</h2><p>Khách hàng có thể đến trực tiếp showroom Đại Phúc Vinh CNC để xem máy dán cạnh thực tế, mang mẫu ván và nẹp đến dán thử và kiểm tra đường dán trước khi quyết định đầu tư.</p><p>[HE_THONG_SHOWROOM]</p><p>[THAM_KHAO_PRODUCT]</p><div class="fv-faq">
+<h2 class="fv-faq-title" id="cau-hoi-thuong-gap-ve-may-dan-canh-tu-dong">Câu hỏi thường gặp về máy dán cạnh tự động</h2>
+<p class="fv-faq-sub">Giải đáp các thắc mắc phổ biến về máy dán cạnh tự động.</p>
+<div class="accordion fv-faq-list" id="fvFaqAccordion">
+<div class="card fv-faq-item">
+<div class="card-header fv-faq-head" id="fvFaqHead1">
+<button aria-controls="fvFaqBody1" aria-expanded="true" class="fv-faq-btn" data-target="#fvFaqBody1" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy dán cạnh mấy chức năng là đủ cho xưởng nội thất?</span><span aria-hidden="true" class="fv-faq-icon"></span></button>
+</div>
+<div class="collapse show" data-parent="#fvFaqAccordion" id="fvFaqBody1">
+<div class="card-body fv-faq-body">
+<p>Đa số xưởng nội thất dùng tốt cấu hình 6–7 chức năng (dán, cắt đầu, phay tinh, cạo keo, đánh bóng). Xưởng làm hàng cao cấp nên chọn bản có thêm phay trước và bo góc để đường dán khít và đẹp ngay từ máy, giảm công đoạn hoàn thiện tay.</p>
+</div>
+</div>
+</div>
+<div class="card fv-faq-item">
+<div class="card-header fv-faq-head" id="fvFaqHead2">
+<button aria-controls="fvFaqBody2" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody2" data-toggle="collapse" type="button"><span class="fv-faq-q">Dán cạnh keo PUR có gì hơn keo EVA?</span><span aria-hidden="true" class="fv-faq-icon"></span></button>
+</div>
+<div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody2">
+<div class="card-body fv-faq-body">
+<p>Keo PUR cho đường dán mỏng gần như không thấy đường chỉ, kháng nước và chịu nhiệt tốt hơn EVA, phù hợp tủ bếp, tủ phòng tắm và hàng xuất khẩu. Đổi lại, keo PUR cần quy trình vệ sinh nồi keo kỹ hơn và chi phí keo cao hơn EVA.</p>
+</div>
+</div>
+</div>
+<div class="card fv-faq-item">
+<div class="card-header fv-faq-head" id="fvFaqHead3">
+<button aria-controls="fvFaqBody3" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody3" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy dán cạnh thẳng có dán được cạnh cong không?</span><span aria-hidden="true" class="fv-faq-icon"></span></button>
+</div>
+<div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody3">
+<div class="card-body fv-faq-body">
+<p>Máy dán cạnh thẳng chỉ dán cạnh thẳng. Chi tiết cong cần máy dán cạnh cong chuyên dụng (dạng tay gạt hoặc tự động). Xưởng có cả hai loại sản phẩm thường đầu tư máy thẳng làm máy chính và máy cong làm máy phụ trợ.</p>
+</div>
+</div>
+</div>
+<div class="card fv-faq-item">
+<div class="card-header fv-faq-head" id="fvFaqHead4">
+<button aria-controls="fvFaqBody4" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody4" data-toggle="collapse" type="button"><span class="fv-faq-q">Giá máy dán cạnh tự động khoảng bao nhiêu?</span><span aria-hidden="true" class="fv-faq-icon"></span></button>
+</div>
+<div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody4">
+<div class="card-body fv-faq-body">
+<p>Giá phụ thuộc số chức năng, loại keo (EVA/PUR, 1 hay 2 nồi) và tốc độ cấp phôi. Anh/chị cho biết loại sản phẩm chủ lực và sản lượng, Đại Phúc Vinh CNC sẽ đề xuất cấu hình đúng nhu cầu và báo giá chi tiết theo model.</p>
+</div>
+</div>
+</div>
+<div class="card fv-faq-item">
+<div class="card-header fv-faq-head" id="fvFaqHead5">
+<button aria-controls="fvFaqBody5" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody5" data-toggle="collapse" type="button"><span class="fv-faq-q">Đường dán bị hở, bong nẹp thường do nguyên nhân gì?</span><span aria-hidden="true" class="fv-faq-icon"></span></button>
+</div>
+<div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody5">
+<div class="card-body fv-faq-body">
+<p>Nguyên nhân thường gặp: cạnh ván cắt không vuông hoặc bám bụi, nhiệt độ keo chưa đạt, lượng keo không đều, nẹp kém chất lượng. Máy có chức năng phay trước giúp xử lý cạnh ván ngay trong máy, giảm hẳn lỗi hở đường dán. Khi bàn giao, kỹ sư của Đại Phúc Vinh CNC hướng dẫn quy trình kiểm tra và xử lý các lỗi này.</p>
+</div>
+</div>
+</div>
+<div class="card fv-faq-item">
+<div class="card-header fv-faq-head" id="fvFaqHead6">
+<button aria-controls="fvFaqBody6" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody6" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy dán cạnh tự động dán được nẹp và ván dày bao nhiêu?</span><span aria-hidden="true" class="fv-faq-icon"></span></button>
+</div>
+<div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody6">
+<div class="card-body fv-faq-body">
+<p>Dòng máy dán cạnh tự động tại Đại Phúc Vinh CNC dán nẹp PVC, ABS, veneer và acrylic dày 0,4–3 mm trên ván dày 12–60 mm. Riêng dòng dán nghiêng 45/90 độ dán ván dày 9–55 mm với chỉ PVC 0,4–2 mm; xưởng dán nẹp gỗ dày 3–12 mm cần dòng máy chuyên nẹp gỗ như bản 2 nồi keo Holztek hoặc máy dán veneer chuyên dụng.</p>
+</div>
+</div>
+</div><div class="card fv-faq-item">
+<div class="card-header fv-faq-head" id="fvFaqHead7">
+<button aria-controls="fvFaqBody7" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody7" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy dán cạnh tự động được bảo hành bao lâu?</span><span aria-hidden="true" class="fv-faq-icon"></span></button>
+</div>
+<div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody7">
+<div class="card-body fv-faq-body">
+<p>Toàn bộ máy dán cạnh tự động do Đại Phúc Vinh CNC phân phối được bảo hành 12 tháng, kèm hỗ trợ kỹ thuật 24/7. Khi bàn giao, kỹ sư hướng dẫn vận hành và cách xử lý các lỗi thường gặp; vật tư tiêu hao như dao phay, lưỡi cắt đầu, keo và nẹp đều có sẵn nguồn cung trong nước để thay thế khi cần.</p>
+</div>
+</div>
+</div><div class="card fv-faq-item">
+<div class="card-header fv-faq-head" id="fvFaqHead8">
+<button aria-controls="fvFaqBody8" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody8" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy dán cạnh thẳng có dán được cạnh vát 45 độ, chữ J và chữ L không?</span><span aria-hidden="true" class="fv-faq-icon"></span></button>
+</div>
+<div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody8">
+<div class="card-body fv-faq-body">
+<p>Không. Máy dán cạnh thẳng chỉ dán cạnh thẳng 90 độ; cánh tủ vát 45 độ hoặc tay nắm âm chữ J, chữ L cần dòng máy vát chuyên dụng như Holztek Pro-900FD, dán được cả 45 độ và 90 độ trên cùng một máy. Xem thêm <a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-vat-45-do-chu-j/">danh mục máy dán cạnh vát 45 độ chữ J</a> để chọn đúng cấu hình cho sản phẩm của xưởng.</p>
+</div>
+</div>
+</div></div>
+<div class="fv-faq-cta">
+<p class="fv-faq-cta-text">Còn thắc mắc về máy dán cạnh tự động?<small>Đội ngũ kỹ sư Đại Phúc Vinh CNC sẵn sàng tư vấn cấu hình phù hợp với xưởng của anh/chị.</small></p>
+<a data-fancybox="" data-modal="true" data-src="#trueModal" href="javascript:;" rel="nofollow" title="Hotline">Gọi ngay Hotline</a>
+</div>
+</div></div></body></html>

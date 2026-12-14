@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Máy gia công CNC 5 trục WM-3216ATC4/5A dùng để làm gì trong chế biến gỗ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Máy dùng để cắt, khắc và phay gỗ đa chiều, gia công chi tiết phức tạp cho đồ nội thất và sản phẩm gỗ cần xử lý nhiều mặt. Kích thước làm việc tối đa công bố là 1200×860×338 mm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hệ thống thay dao tự động của máy có cấu hình như thế nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Máy sử dụng 4 trục dao thay dao tự động theo cấu hình 4x8 dao, đầu kẹp BT30, motor trục dao 7,5 kW x4 làm mát bằng nước và tốc độ trục dao 0–18.000 vòng/phút."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hành trình trục A và trục C của máy là bao nhiêu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hành trình trục A là +50°/−120° và trục C là ±360°. Hành trình trục X là 1500 mm, trục Y 2000 mm và trục Z 520 mm theo thông số kỹ thuật đang công bố."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Độ chính xác định vị của WM-3216ATC4/5A đạt mức nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Độ chính xác định vị trục X, Y, Z công bố là 0,05 mm và độ chính xác định vị lặp lại là 0,03 mm. Tốc độ chuyển động trục X và Y là 45 m/phút, trục Z là 25 m/phút."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Máy dùng hệ điều khiển, servo và khí nén của hãng nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Máy dùng hệ điều khiển LNC Đài Loan, servo và driver VEICHI, biến tần VEICHI, hệ thống khí nén AIRTAC. Áp lực khí nén yêu cầu từ 6 kg/cm2."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Bàn hút chân không và bơm hút của máy gồm những gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bàn làm việc hút chân không có 8 dầm cố định cốc hút và 16 cốc hút chân không bố trí 2x8. Bơm hút chân không Eurovac 7,5 hp có lưu lượng 250 m3/h."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Xưởng cần chuẩn bị diện tích và công suất bao nhiêu để lắp máy?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Khu vực lắp đặt công bố là 7770×3250×2870 mm, tổng công suất 45 kW, máy nặng 9 tấn. Giá bán theo liên hệ và thời gian bảo hành là 12 tháng."
+      }
+    }
+  ]
+}

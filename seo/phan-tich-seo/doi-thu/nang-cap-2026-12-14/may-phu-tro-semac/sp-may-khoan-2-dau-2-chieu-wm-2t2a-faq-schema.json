@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Máy khoan 2 đầu 2 chiều WM-2T2A hoạt động như thế nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Hệ nạp phôi tự động đưa chi tiết thanh liên tục vào khu vực khoan, hai trục khoan đứng và hai trục khoan ngang tạo lỗ theo hai hướng trên cùng chi tiết. Cách làm này giảm thao tác lật phôi, gá lại giữa hai hướng khoan và giữ vị trí lỗ đồng đều khi chạy chi tiết theo lô."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "WM-2T2A làm việc với chi tiết kích thước nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Theo thông số công bố, máy làm việc với chi tiết dài 200–2000mm, bản rộng phôi 30–120mm và chiều dày phôi 15–35mm. Chi tiết ngoài các dải này cần đối chiếu lại với kỹ sư trước khi đặt máy, kèm phương án đồ gá theo biên dạng chi tiết thực tế của xưởng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Công suất của máy khoan 2 đầu 2 chiều WM-2T2A là bao nhiêu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Máy có hai trục khoan đứng 1.5kW và hai trục khoan ngang 1.5kW, tổng công suất công bố 6kW. Kích thước máy 3100x1300x1900mm, thương hiệu Woodmaster, bảo hành 12 tháng. Nguồn điện và mặt bằng đặt máy được khảo sát trước khi bàn giao."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Máy khoan hai chiều có dùng cho chân ghế được không?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chân ghế và thanh giằng là chi tiết dạng thanh cần lỗ theo hai hướng, đúng bài toán của WM-2T2A nếu kích thước nằm trong dải dài 200–2000mm, rộng 30–120mm, dày 15–35mm. Xưởng nên mang mẫu chân ghế đến khoan thử để xác nhận đồ gá và vị trí lỗ trước khi quyết định đầu tư."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "WM-2T2A khác máy khoan bọ ghế FC-3WD ở điểm nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "WM-2T2A khoan lỗ hướng đứng và hướng ngang trên chi tiết thanh dài, nạp phôi tự động. FC-3WD khoan lỗ bọ eke, ke góc ghế tại ba cụm đồng thời, sâu khoan tối đa 80mm, góc khoan chéo chỉnh theo nhu cầu. Hai máy phục vụ hai kiểu liên kết khác nhau trên cùng sản phẩm ghế."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Máy khoan 2 đầu 2 chiều phù hợp loại gỗ nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Trang sản phẩm ghi máy xử lý gỗ tự nhiên và gỗ công nghiệp dùng trong sản xuất đồ nội thất, trong giới hạn kích thước chi tiết đã công bố. Loại mũi khoan và tốc độ nạp phôi cần chọn theo độ cứng của gỗ thực tế; kỹ sư hướng dẫn cài đặt khi bàn giao và khoan thử trên vật liệu của xưởng."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Giá máy khoan 2 đầu 2 chiều WM-2T2A khoảng bao nhiêu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Trang sản phẩm niêm yết giá liên hệ. Anh/chị cung cấp mẫu chi tiết, kích thước chân ghế hoặc thanh giằng chủ lực và sản lượng mỗi ngày, Đại Phúc Vinh CNC sẽ tư vấn cấu hình, phương án đồ gá và báo giá chi tiết kèm bảo hành 12 tháng."
+      }
+    }
+  ]
+}

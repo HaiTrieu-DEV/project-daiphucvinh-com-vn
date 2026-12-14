@@ -1,0 +1,62 @@
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Máy khoan liên kết 6 giàn tự động Z6AT dùng để làm gì?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Máy dùng để khoan hệ lỗ liên kết trên chi tiết nội thất bằng sáu giàn khoan, tổng 132 mũi, phôi được băng tải đưa qua máy liên tục. Chiều dài làm việc 220–2500mm, khoảng cách mũi khoan 32mm, đường kính khoan tối đa 35mm và chiều sâu khoan tối đa 60mm theo thông số công bố."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Hệ thống băng tải của Z6AT hoạt động như thế nào?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Băng tải đưa phôi qua sáu giàn khoan theo chương trình đã cài, thay cho thao tác đẩy tay từng chi tiết, giúp quy trình khoan liên tục theo lô. Máy dùng màn hình cảm ứng và hiển thị vị trí cụm khoan bằng điện tử; cách cài chương trình được kỹ sư hướng dẫn khi bàn giao và khoan thử."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Công suất của máy khoan liên kết 6 giàn Z6AT là bao nhiêu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tổng công suất công bố của Z6AT là 16kW, tốc độ trục 2840 vòng/phút, tốc độ làm việc 10–30 thanh/phút. Lưu ý: câu trả lời FAQ cũ trên trang ghi 3–5kW, không khớp bảng thông số 16kW; bản cập nhật này lấy theo bảng thông số kỹ thuật của sản phẩm."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Z6AT khoan được chi tiết dài và rộng tối đa bao nhiêu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Chiều dài làm việc công bố là 220–2500mm và khoảng cách hai lỗ theo chiều rộng lớn nhất là 672mm. Đường kính khoan tối đa 35mm, chiều sâu khoan tối đa 60mm, khoảng cách giữa hai mũi khoan liên tiếp 32mm. Xưởng nên đối chiếu chi tiết dài nhất của mình với các giới hạn này trước khi đặt máy."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Nên chọn máy khoan liên kết 6 giàn hay 4 giàn, 5 giàn?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Bản 4 giàn Z4AT có 88 mũi, chiều dài làm việc 220–1500mm; bản 5 giàn Z5AT có 110 mũi, 220–2440mm; bản 6 giàn Z6AT có 132 mũi, 220–2500mm. Chọn theo chiều dài chi tiết và số hàng lỗ khoan đồng thời, không chọn theo số giàn tối đa nếu tải khoan của xưởng chưa cần tới."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Kích thước và trọng lượng máy Z6AT là bao nhiêu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kích thước máy công bố là 4300x2850x1560mm và trọng lượng 2500kg. Xưởng cần chuẩn bị mặt bằng, lối đưa máy vào và nguồn điện ba pha tương ứng tổng công suất 16kW; kỹ sư Đại Phúc Vinh CNC khảo sát vị trí đặt máy trước khi bàn giao để tránh phát sinh khi lắp đặt."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Giá máy khoan liên kết 6 giàn Z6AT khoảng bao nhiêu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Trang sản phẩm niêm yết giá liên hệ vì cấu hình cuối cùng phụ thuộc hệ liên kết và chương trình khoan của từng xưởng. Anh/chị cung cấp bản vẽ sản phẩm, chiều dài chi tiết dài nhất và sản lượng mỗi ngày, Đại Phúc Vinh CNC sẽ tư vấn cấu hình 4, 5 hay 6 giàn và báo giá chi tiết kèm bảo hành 12 tháng."
+      }
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PRO-45MF — Preview Gói 1</title><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"><style>/* ============================================================
+   dDescP.css — Định dạng nội dung chi tiết (mô tả sản phẩm / bài danh mục)
+   Website: daiphucvinh.com.vn — Đại Phúc Vinh CNC (FUVICO)
+   Nhận diện: xanh lá #009F38 · vàng #E9CD01 · than #171717 / #232323
+   Môi trường: Bootstrap 4.6.2 — mọi rule đều scoped trong .dDescP,
+   không tác động ra ngoài vùng nội dung chi tiết.
+   Cách dùng: nạp file này SAU css của template để các rule được ưu tiên.
+   ============================================================ */
+
+/* ---------- Nền tảng typography ---------- */
+.dDescP {
+  font-size: 16.5px;
+  line-height: 1.75;
+  color: #333;
+  word-wrap: break-word;
+}
+.dDescP p {
+  margin: 0 0 1em;
+}
+.dDescP strong, .dDescP b {
+  color: #171717;
+  font-weight: 700;
+}
+.dDescP a {
+  color: #009F38;
+  font-weight: 600;
+  text-decoration: none;
+}
+.dDescP a:hover, .dDescP a:focus {
+  color: #007a2b;
+  text-decoration: underline;
+}
+
+/* ---------- Tiêu đề bài viết: H2 đầu tiên trong dDescP ---------- */
+.dDescP > h2:first-of-type {
+  font-size: 1.85rem;
+  line-height: 1.3;
+  font-weight: 800;
+  color: #171717;
+  text-align: center;
+  margin: 0.2em 0 0.9em;
+  padding-bottom: 0.55em;
+  border-bottom: 3px solid #E9CD01;
+}
+
+/* ---------- Heading mục chính (H2) ---------- */
+.dDescP h2 {
+  font-size: 1.45rem;
+  line-height: 1.35;
+  font-weight: 700;
+  color: #171717;
+  margin: 1.6em 0 0.7em;
+  padding: 0.35em 0 0.35em 0.6em;
+  border-left: 5px solid #009F38;
+  background: #f4f9f0;
+}
+
+/* ---------- Heading mục con (H3) ---------- */
+.dDescP h3 {
+  font-size: 1.18rem;
+  line-height: 1.4;
+  font-weight: 700;
+  color: #009F38;
+  margin: 1.3em 0 0.55em;
+}
+.dDescP h4 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #232323;
+  margin: 1.1em 0 0.5em;
+}
+
+/* ---------- Danh sách ---------- */
+.dDescP ul, .dDescP ol {
+  margin: 0 0 1em;
+  padding-left: 1.4em;
+}
+.dDescP li {
+  margin-bottom: 0.45em;
+}
+.dDescP li::marker {
+  color: #009F38;
+  font-weight: 700;
+}
+
+/* ---------- Bảng dữ liệu ---------- */
+.dDescP table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0 1.4em;
+  font-size: 0.97em;
+  background: #fff;
+}
+.dDescP table th {
+  background: #009F38;
+  color: #fff;
+  font-weight: 700;
+  text-align: left;
+  padding: 10px 12px;
+  border: 1px solid #009F38;
+}
+.dDescP table td {
+  padding: 9px 12px;
+  border: 1px solid #ddd;
+  vertical-align: top;
+}
+.dDescP table tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+.dDescP table tbody tr:hover {
+  background: #f4f9f0;
+}
+
+/* ---------- Hình ảnh + chú thích ---------- */
+.dDescP img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+.dDescP p > a > img, .dDescP p > img {
+  display: block;
+  margin: 0.6em auto;
+}
+/* Đoạn chú thích ảnh: <p><em>...</em></p> ngay dưới ảnh */
+.dDescP > p > em:only-child {
+  display: block;
+  text-align: center;
+  font-size: 0.92em;
+  color: #666;
+  margin-top: -0.4em;
+}
+
+/* ---------- Video nhúng (YouTube) ---------- */
+.dDescP iframe {
+  max-width: 100%;
+}
+.dDescP iframe[src*="youtube"] {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 8px;
+  display: block;
+  margin: 0.6em auto;
+}
+
+/* ---------- Trích dẫn nổi bật ---------- */
+.dDescP blockquote {
+  border-left: 5px solid #E9CD01;
+  background: #fffbe8;
+  margin: 1.4em 0;
+  padding: 14px 18px;
+  font-style: italic;
+  color: #232323;
+}
+.dDescP blockquote p {
+  margin: 0;
+}
+
+/* ---------- Nút CTA Hotline giữa bài (link Fancybox) ---------- */
+.dDescP > p > a[data-fancybox] {
+  display: inline-block;
+  background: #E9CD01;
+  color: #171717 !important;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 11px 28px;
+  border-radius: 6px;
+  text-decoration: none !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
+.dDescP > p > a[data-fancybox]:hover {
+  background: #009F38;
+  color: #fff !important;
+}
+
+/* ---------- Phần tử phụ ---------- */
+.dDescP hr {
+  border: 0;
+  border-top: 2px solid #E9CD01;
+  margin: 1.8em auto;
+  width: 40%;
+}
+.dDescP ::selection {
+  background: #E9CD01;
+  color: #171717;
+}
+
+/* ---------- Responsive: mobile & tablet nhỏ ---------- */
+@media (max-width: 768px) {
+  .dDescP {
+    font-size: 15.5px;
+    line-height: 1.7;
+  }
+  .dDescP > h2:first-of-type {
+    font-size: 1.5rem;
+  }
+  .dDescP h2 {
+    font-size: 1.28rem;
+  }
+  .dDescP h3 {
+    font-size: 1.1rem;
+  }
+  /* Bảng cho phép cuộn ngang thay vì vỡ layout */
+  .dDescP table {
+    display: block;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    white-space: nowrap;
+  }
+  .dDescP blockquote {
+    padding: 12px 14px;
+  }
+}
+
+/* ============================================================
+   BẢN VÁ v1.1 (21/11/2026) — bổ sung sau kiểm tra UI/UX thực tế
+   1) CKEditor 4.8 bóc thuộc tính data-fancybox/data-src/data-modal
+      khỏi link CTA khi dán → selector cũ a[data-fancybox] không còn
+      khớp. Bản vá dùng móc còn sống sót: a[href="javascript:;"].
+      (Muốn nút bấm mở được popup thì vẫn cần cấu hình CKEditor —
+      xem CHUAN-TRINH-BAY.md, mục extraAllowedContent.)
+   2) Chữ trong hộp fv-faq-cta bị mất class khi qua CKEditor →
+      ép màu chữ sáng trên nền tối để đủ tương phản.
+   3) Khôi phục khung cho danh sách "Trong bài viết này" (ul đầu tiên).
+   4) Giới hạn chiều cao ảnh dọc để không chiếm quá nhiều trang.
+   5) Giảm độ đậm của link trong thân bài cho đỡ nặng mắt.
+   ============================================================ */
+
+/* (1) Nút CTA Hotline — móc theo href còn sống sót qua CKEditor */
+.dDescP a[href="javascript:;"] {
+  display: inline-block;
+  background: #E9CD01;
+  color: #171717 !important;
+  font-weight: 700;
+  font-size: 1.05rem;
+  padding: 11px 28px;
+  border-radius: 6px;
+  text-decoration: none !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.18);
+}
+.dDescP a[href="javascript:;"]:hover {
+  background: #009F38;
+  color: #fff !important;
+}
+
+/* (2) Tương phản chữ trong hộp CTA cuối FAQ */
+.dDescP .fv-faq-cta p {
+  color: #fff;
+}
+.dDescP .fv-faq-cta p small {
+  color: #e5e5e5;
+}
+
+/* (3) Khung cho danh sách mục lục đầu bài */
+.dDescP > ul:first-of-type {
+  background: #f4f9f0;
+  border: 1px solid #d7e8c8;
+  border-left: 5px solid #009F38;
+  border-radius: 6px;
+  padding: 14px 18px 8px 36px;
+}
+
+/* (4) Ảnh dọc không chiếm quá nhiều chiều cao trang */
+.dDescP p > img, .dDescP p > a > img {
+  max-height: 620px;
+  width: auto;
+  max-width: 100%;
+}
+
+/* (5) Link thân bài nhẹ mắt hơn */
+.dDescP a {
+  font-weight: 500;
+}
+
+/* ============================================================
+   BẢN VÁ v1.2 (21/11/2026) — thống nhất màu nút Hotline toàn bài
+   Nút giữa bài: vàng #E9CD01. Nút cuối FAQ (fv-faq.css) đang là
+   xanh lá dạng pill → ép về cùng màu vàng + bo góc như nút giữa bài
+   để toàn trang chỉ có MỘT kiểu nút Hotline.
+   (Nếu muốn giữ xanh lá làm chuẩn: đổi 2 giá trị background/color
+   dưới đây sang #009F38 / #fff và sửa tương tự ở mục BẢN VÁ v1.1.)
+   ============================================================ */
+.dDescP .fv-faq-cta a[data-fancybox],
+.dDescP .fv-faq-cta a[href="javascript:;"] {
+  background: #E9CD01;
+  color: #171717 !important;
+  border-radius: 6px;
+}
+.dDescP .fv-faq-cta a[data-fancybox]:hover,
+.dDescP .fv-faq-cta a[href="javascript:;"]:hover {
+  background: #009F38;
+  color: #fff !important;
+}
+
+/* ============================================================
+   BẢN VÁ v1.3 (21/11/2026) — Mục "Thông số kỹ thuật chính"
+   + CTA giữa bài dạng hộp .fv-faq-cta
+   1) Bảng thông số dùng class riêng .fv-spec: cột hạng mục là
+      <th scope="row"> nền xanh nhạt, chữ than — phân biệt với
+      bảng so sánh thường (thead xanh đặc) để người đọc nhận ra
+      ngay đây là bảng tra cứu thông số.
+   2) CTA giữa bài nay bọc trong <div class="fv-faq-cta"> giống
+      hệt CTA cuối FAQ (nền than, chữ trắng, nút vàng theo v1.2);
+      khi đứng giữa bài nó cần khoảng cách dọc riêng vì fv-faq.css
+      chỉ đặt margin-top cho vị trí trong khối FAQ.
+   3) Mobile: bảng .fv-spec giữ nguyên dạng bảng và cho chữ
+      xuống dòng (không cuộn ngang) vì chỉ có 2 cột.
+   ============================================================ */
+
+/* (1) Bảng thông số kỹ thuật chính */
+.dDescP table.fv-spec {
+  border: 1px solid #d7e8c8;
+}
+.dDescP table.fv-spec th[scope="row"] {
+  width: 34%;
+  background: #eef6e6;
+  color: #171717;
+  font-weight: 700;
+  border: 1px solid #d7e8c8;
+}
+.dDescP table.fv-spec td {
+  border: 1px solid #e3e6e3;
+}
+
+/* (2) CTA giữa bài dạng hộp */
+.dDescP > .fv-faq-cta {
+  margin: 1.8em 0;
+}
+
+/* (3) Mobile: bảng thông số không cuộn ngang */
+@media (max-width: 768px) {
+  .dDescP table.fv-spec {
+    display: table;
+    white-space: normal;
+    overflow-x: visible;
+  }
+  .dDescP table.fv-spec th[scope="row"] {
+    width: 42%;
+  }
+}
+body{max-width:960px;margin:24px auto;padding:0 16px}</style></head><body><div class="dDescP"><h2>Máy dán cạnh tự động 45 và 90 độ PRO-45MF Full Option</h2>
+<p>Máy dán cạnh tự động 45 và 90 độ PRO-45MF là máy dán cạnh Holztek full option có hệ thống phay vát cạnh ván 45 độ, hai nồi keo riêng cho cạnh 45 độ và 90 độ, tốc độ đưa phôi 13–22m/phút và 10 chức năng gia công liên hoàn trong một lần chạy phôi.</p>
+<p>Thương hiệu: <strong>Holztek - Trung Quốc</strong>. Mã sản phẩm: <strong>PRO-45MF</strong>. Bảo hành: <strong>12 tháng</strong>. Giá bán: <strong>Liên hệ</strong>. Xem toàn bộ các dòng máy thẳng, nghiêng và cấu hình theo số chức năng tại <a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-13/">danh mục máy dán cạnh tự động</a>; bản chuyển chế độ 90/45 độ một chạm trên màn hình là <a href="https://daiphucvinh.com.vn/may-dan-canh-tu-dong-90-45-do">máy dán cạnh tự động 90/45 độ PRO-945D</a>.</p>
+<h3>Đặc điểm nổi bật</h3>
+<ul><li>Hệ thống phay vát cạnh ván 45 độ</li><li>Hệ thống xịt dung dịch vệ sinh lại cạnh ván</li><li>Hệ thống bơm nhớt tự động bảo vệ máy</li><li>Điều chỉnh chiều dày làm việc bằng điện</li><li>Hệ thống 2 nồi keo cạnh 45 và 90 độ</li><li>Chiều rộng cạnh đứng: 3-5mm</li></ul>
+<h2>Các chức năng của máy PRO-45MF</h2>
+<p>PRO-45MF thực hiện 10 chức năng liên hoàn từ phay thẩm cạnh, phay vát 45 độ, phay rãnh chỉ, lăn keo hai góc, dán ép, cắt sát hai đầu, phay bo mép và bo góc, đến cạo chỉ cạnh làm nguội và chổi đánh bóng vệ sinh cạnh ván sau dán.</p>
+<ol><li>Phay thẩm cạnh</li><li>Phay vát cạnh ván 45 độ</li><li>Phay rãnh chỉ 45 độ</li><li>Lăn keo cạnh 45 độ và 90 độ</li><li>Dán ép cạnh</li><li>Cắt sát 2 đầu, đuôi ván</li><li>Phay bo 2 mép cạnh</li><li>Phay bo góc 2 đầu đuôi ván</li><li>Cạo chỉ cạnh làm nguội</li><li>Trục chổi đánh bóng vệ sinh cạnh</li></ol>
+<h2>Dán cạnh nghiêng 45 độ khác dán cạnh thẳng thế nào?</h2>
+<p>So với máy dán cạnh thẳng chỉ dán cạnh đứng 90 độ, PRO-45MF dán thêm cạnh vát nghiêng 45 độ cho cánh tủ không tay nắm trên cùng một máy, đồng thời vẫn dán cạnh đứng 3–5mm; xưởng làm cả hai loại cánh không cần tách hai máy riêng.</p>
+<p>Khi chọn máy, anh/chị đối chiếu ba điểm: sản phẩm chủ lực là cánh thẳng hay cánh vát chữ J, chữ L; chiều rộng cạnh đứng cần dán có nằm trong khoảng 3–5mm công bố của PRO-45MF hay không; và tốc độ đưa phôi 13–22m/phút có khớp sản lượng cạnh mỗi ca hay không. Mang mẫu ván và nẹp đến showroom dán thử để kiểm tra độ kín ở đỉnh vát trước khi chốt cấu hình.</p>
+<div class="fv-faq"><h2 class="fv-faq-title">Câu hỏi thường gặp về Máy Dán Cạnh Tự Động 45 và 90 Độ PRO-45MF Full Option</h2><p class="fv-faq-sub">Giải đáp các thắc mắc phổ biến về Máy Dán Cạnh Tự Động 45 và 90 Độ PRO-45MF Full Option.</p><div class="accordion fv-faq-list" id="fvFaqAccordion"><div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead1"><button aria-controls="fvFaqBody1" aria-expanded="true" class="fv-faq-btn" data-target="#fvFaqBody1" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy dán cạnh PRO-45MF có thể dán được những góc nào?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse show" data-parent="#fvFaqAccordion" id="fvFaqBody1"><div class="card-body fv-faq-body"><p>Máy hỗ trợ dán linh hoạt cả cạnh đứng 90 độ và cạnh vát 45 độ nhờ hệ thống 2 nồi keo chuyên dụng.</p></div></div></div>
+<div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead2"><button aria-controls="fvFaqBody2" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody2" data-toggle="collapse" type="button"><span class="fv-faq-q">Tốc độ đưa phôi của máy PRO-45MF là bao nhiêu?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody2"><div class="card-body fv-faq-body"><p>Máy có tốc độ đưa phôi điều chỉnh linh hoạt từ 13 đến 22m/phút, giúp tối ưu năng suất sản xuất.</p></div></div></div>
+<div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead3"><button aria-controls="fvFaqBody3" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody3" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy có chức năng làm sạch cạnh ván sau khi dán không?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody3"><div class="card-body fv-faq-body"><p>Có, máy trang bị hệ thống xịt dung dịch vệ sinh và trục chổi đánh bóng giúp cạnh ván sạch và láng mịn.</p></div></div></div>
+<div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead4"><button aria-controls="fvFaqBody4" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody4" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy dán cạnh PRO-45MF có bao nhiêu chức năng?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody4"><div class="card-body fv-faq-body"><p>PRO-45MF có 10 chức năng: phay thẩm cạnh, phay vát 45 độ, phay rãnh chỉ 45 độ, lăn keo 45 và 90 độ, dán ép cạnh, cắt sát hai đầu, phay bo hai mép, phay bo góc, cạo chỉ cạnh và đánh bóng vệ sinh cạnh.</p></div></div></div>
+<div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead5"><button aria-controls="fvFaqBody5" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody5" data-toggle="collapse" type="button"><span class="fv-faq-q">Chiều rộng cạnh đứng của PRO-45MF là bao nhiêu?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody5"><div class="card-body fv-faq-body"><p>Theo thông tin công bố trên trang sản phẩm, chiều rộng cạnh đứng của PRO-45MF là 3–5mm; chiều dày làm việc được điều chỉnh bằng điện.</p></div></div></div>
+<div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead6"><button aria-controls="fvFaqBody6" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody6" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy dán cạnh thẳng có thay thế được PRO-45MF khi làm cánh vát 45 độ không?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody6"><div class="card-body fv-faq-body"><p>Không. Máy dán cạnh thẳng chỉ dán cạnh đứng 90 độ, còn PRO-45MF phay vát và dán cả cạnh 45 độ lẫn 90 độ trên cùng một máy. Xem thêm các dòng máy thẳng trong <a href="https://daiphucvinh.com.vn/san-pham/may-dan-canh-13/">danh mục máy dán cạnh tự động</a> để đối chiếu cấu hình.</p></div></div></div>
+<div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead7"><button aria-controls="fvFaqBody7" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody7" data-toggle="collapse" type="button"><span class="fv-faq-q">PRO-45MF được bảo hành bao lâu và giá bán thế nào?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody7"><div class="card-body fv-faq-body"><p>PRO-45MF thương hiệu Holztek được bảo hành 12 tháng tại Đại Phúc Vinh CNC. Giá bán trên trang sản phẩm để ở trạng thái liên hệ; anh/chị gửi loại ván, nẹp và sản lượng dự kiến để được báo giá theo cấu hình.</p></div></div></div>
+</div><div class="fv-faq-cta"><p class="fv-faq-cta-text">Còn thắc mắc? <small>Đội ngũ kỹ sư Đại Phúc Vinh CNC sẵn sàng tư vấn cấu hình phù hợp với xưởng của anh/chị.</small></p><a data-fancybox="" data-modal="true" data-src="#trueModal" href="javascript:;" rel="nofollow" title="Hotline">Gọi ngay Hotline</a></div></div></div></body></html>
