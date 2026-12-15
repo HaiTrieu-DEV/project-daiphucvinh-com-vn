@@ -41,3 +41,7 @@ File: `dm-may-cha-nham-choi-118.csv` (1 dòng, đúng 18 cột plan v5) + `dm-ma
 - [ ] Dán ContentNew + SchemaNew + MetaTitle/MetaKeyword/MetaDescription/ShortContentNew mới từ CSV (giữ token `[HE_THONG_SHOWROOM]`, kiểm tra không còn schema FAQ cũ trùng lặp).
 - [ ] Chuyển lưới theo CSV chuyển: chổi thùng/drum ra khỏi choi-118, đưa WM-S8B4/WM-S8B8/WM-4SD8/WM-W9S/cạo cước vào lưới, WM-S2B2 từ canh-62 sang.
 - [ ] Sau đăng: kiểm tra live TOC anchor 10 mục bấm nhảy đúng H2, FAQ đủ 8 câu (gồm câu bo góc), link sang danh mục chổi thùng mới bấm được, ảnh/video/CTA hotline hoạt động, 0 inline style.
+
+## Bổ sung CTA cuối FAQ (15/12/2026)
+
+- Đã chèn 1 khối CTA `fv-faq-cta` sau FAQ item cuối (câu 8), trước thẻ đóng khối FAQ, theo mẫu gói 03; chữ riêng cho danh mục máy chà nhám chổi. Không đổi FAQ/schema/meta/bảng thông số/TOC. Đã đồng bộ CSV, preview HTML và file gộp `5-dong-bo-sung-cta.csv`.

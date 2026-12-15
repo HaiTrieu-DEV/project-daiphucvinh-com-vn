@@ -43,3 +43,7 @@ Ngày: 14/12/2026. Không sửa live, không sửa plan v5, không push GitHub.
 - `dm-may-cha-nham-canh-62.csv` (1 dòng, 18 cột)
 - `dm-may-cha-nham-canh-62-preview.html`
 - `brief.md` (file này)
+
+## Bổ sung CTA cuối FAQ (15/12/2026)
+
+- Đã chèn 1 khối CTA `fv-faq-cta` sau FAQ item cuối (câu 8), trước thẻ đóng khối FAQ, theo mẫu gói 03; chữ riêng cho danh mục máy chà nhám cạnh. Không đổi FAQ/schema/meta/bảng thông số/TOC. Đã đồng bộ CSV, preview HTML và file gộp `5-dong-bo-sung-cta.csv`.

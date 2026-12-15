@@ -48,3 +48,7 @@ Ngày: 14/12/2026. Không sửa live, không sửa plan v5, không push GitHub.
   4. **FAQ** (câu 3, máy 2 mặt trên dưới cơ cấu băng): "Trong **ngành chế biến gỗ**, hai model chà nhám 2 mặt trên dưới… chà đồng thời mặt trên và mặt dưới của phôi phẳng…" — đã sửa đồng bộ SchemaNew, FAQ hiển thị 8 == schema 8 khớp nguyên văn. FAQ cầm tay/rung giữ nguyên trung thực (không có hàng).
   5. **Kết/CTA** (H2 showroom): "mang theo chi tiết mẫu của **nhà máy chế biến gỗ** để chà thử…".
 - Giữ nguyên: meta description 153 ký tự, TOC fv-toc 10 anchor khớp H2, 0 inline style, khối trả lời đầu các H2 chính 40–60 từ, bảng 13 model + fv-spec/thông số không đổi, CSV 18 cột UTF-8 không BOM, preview khớp ContentNew nguyên văn (kiểm script 15/12/2026).
+
+## Bổ sung CTA cuối FAQ (15/12/2026)
+
+- Đã chèn 1 khối CTA `fv-faq-cta` sau FAQ item cuối (câu 8), trước thẻ đóng khối FAQ, theo mẫu gói 03; chữ riêng cho danh mục máy chà nhám băng. Không đổi FAQ/schema/meta/bảng thông số/TOC. Đã đồng bộ CSV, preview HTML và file gộp `5-dong-bo-sung-cta.csv`.

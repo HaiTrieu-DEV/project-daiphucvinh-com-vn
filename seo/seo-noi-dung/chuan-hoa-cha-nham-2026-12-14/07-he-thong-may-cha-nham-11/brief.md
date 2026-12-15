@@ -58,3 +58,7 @@ Ngày: 14/12/2026, cập nhật theo chốt 15/12/2026 (quy ước khổ + TOC a
 - `dm-he-thong-may-cha-nham-11.csv` (1 dòng, 18 cột)
 - `dm-he-thong-may-cha-nham-11-preview.html`
 - `brief.md` (file này)
+
+## Bổ sung CTA cuối FAQ (15/12/2026)
+
+- Đã chèn 1 khối CTA `fv-faq-cta` sau FAQ item cuối (câu 8), trước thẻ đóng khối FAQ, theo mẫu gói 03; chữ riêng cho danh mục hệ thống máy chà nhám công nghiệp. Không đổi FAQ/schema/meta/bảng thông số/TOC. Đã đồng bộ CSV, preview HTML và file gộp `5-dong-bo-sung-cta.csv`.

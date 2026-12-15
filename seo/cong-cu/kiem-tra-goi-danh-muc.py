@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Cổng kiểm tra gói danh mục (CSV 1 dòng, 18 cột, format plan v5).
 
+Gồm cổng CTA cuối FAQ: bắt buộc có div.fv-faq-cta thật (không tính CSS
+.fv-faq-cta trong <style>) nằm sau fv-faq-item cuối, kèm link Fancybox
+hotline nguyên mẫu.
+
 Chạy: python3 kiem-tra-goi-danh-muc.py <file.csv | thư-mục> [...]
 Mã thoát 0 nếu không có FAIL, 1 nếu có FAIL, 2 nếu lỗi tham số/đường dẫn.
 Chỉ dùng thư viện chuẩn Python 3.
@@ -200,6 +204,80 @@ def kiem_faq(kq, root, schema_html):
                 "câu hỏi khớp từng câu")
 
 
+def loi_link_hotline(cta):
+    """Danh sách lỗi của link Fancybox hotline trong một khối CTA."""
+    links = [n for n in iter_nodes(cta) if n.tag == "a"]
+    if not links:
+        return ["không có thẻ <a> link Fancybox hotline trong CTA"]
+    loi_tot_nhat = None
+    for link in links:
+        loi = []
+        if "data-fancybox" not in link.attrs:
+            loi.append('thiếu thuộc tính data-fancybox')
+        if link.attrs.get("data-modal") != "true":
+            loi.append('data-modal phải là "true" (đang là '
+                       f'{link.attrs.get("data-modal")!r})')
+        if link.attrs.get("data-src") != "#trueModal":
+            loi.append('data-src phải là "#trueModal" (đang là '
+                       f'{link.attrs.get("data-src")!r})')
+        if link.attrs.get("href") != "javascript:;":
+            loi.append('href phải là "javascript:;" (đang là '
+                       f'{link.attrs.get("href")!r})')
+        if "nofollow" not in (link.attrs.get("rel") or "").split():
+            loi.append('rel phải chứa nofollow (đang là '
+                       f'{link.attrs.get("rel")!r})')
+        if not loi:
+            return []
+        if loi_tot_nhat is None or len(loi) < len(loi_tot_nhat):
+            loi_tot_nhat = loi
+    return loi_tot_nhat
+
+
+def kiem_cta_cuoi_faq(kq, root):
+    # Thứ tự DOM (preorder) + khoảng subtree: CTA phải bắt đầu sau khi
+    # fv-faq-item cuối kết thúc hẳn (không nằm lồng trong mục FAQ cuối).
+    # Chỉ thẻ div thật mới thành node; CSS .fv-faq-cta trong <style> là
+    # text node nên không bị tính nhầm.
+    nodes = list(iter_nodes(root))
+    vi_tri = {id(n): i for i, n in enumerate(nodes)}
+
+    def het_subtree(node):
+        return vi_tri[id(node)] + sum(1 for _ in iter_nodes(node))
+
+    items = [n for n in nodes if "fv-faq-item" in n.classes()]
+    ctas = [n for n in nodes
+            if n.tag == "div" and "fv-faq-cta" in n.classes()]
+    if not items:
+        kq.them("FAIL", "CTA cuối FAQ",
+                "không có fv-faq-item nào trong ContentNew nên không xác "
+                "định được vị trí CTA cuối FAQ")
+        return
+    moc = het_subtree(items[-1])
+    sau_faq = [n for n in ctas if vi_tri[id(n)] > moc]
+    if not sau_faq:
+        kq.them("FAIL", "CTA cuối FAQ",
+                f"không có div.fv-faq-cta nào nằm sau fv-faq-item cuối "
+                f"(mục {len(items)}/{len(items)}) trong ContentNew; "
+                f"tổng {len(ctas)} div.fv-faq-cta trong bài (CTA giữa bài "
+                "không tính, CSS .fv-faq-cta trong <style> không tính)")
+        return
+    loi_theo_cta = [loi_link_hotline(cta) for cta in sau_faq]
+    if any(not loi for loi in loi_theo_cta):
+        kq.them("PASS", "CTA cuối FAQ",
+                f"div.fv-faq-cta nằm sau fv-faq-item cuối "
+                f"(mục {len(items)}/{len(items)}), link Fancybox hotline "
+                'nguyên mẫu (data-fancybox, data-modal="true", '
+                'data-src="#trueModal", href="javascript:;", '
+                "rel chứa nofollow)")
+    else:
+        chi_tiet = "; ".join(
+            f"CTA sau FAQ thứ {i + 1}: " + ", ".join(loi)
+            for i, loi in enumerate(loi_theo_cta))
+        kq.them("FAIL", "CTA cuối FAQ",
+                "có div.fv-faq-cta sau fv-faq-item cuối nhưng link "
+                f"Fancybox hotline sai/thiếu — {chi_tiet}")
+
+
 def kiem_toc(kq, root):
     h2s = [n for n in iter_nodes(root) if n.tag == "h2"]
     ids = [n.attrs["id"] for n in h2s if n.attrs.get("id")]
@@ -285,6 +363,7 @@ def kiem_goi(path, tu_khoa_nganh, nguong_toi_thieu):
     root = parse_html(content)
 
     kiem_faq(kq, root, du_lieu.get("SchemaNew") or "")
+    kiem_cta_cuoi_faq(kq, root)
 
     meta = (du_lieu.get("MetaDescription") or "").strip()
     muc = "PASS" if 150 <= len(meta) <= 160 else "FAIL"
