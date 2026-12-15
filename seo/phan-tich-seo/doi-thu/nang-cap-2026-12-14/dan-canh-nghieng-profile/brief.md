@@ -55,3 +55,7 @@ Crawl live lúc **2026-12-14 01:52 UTC (08:52 giờ VN)**:
 - [ ] Danh mục: nhập dòng CSV (ContentNew + MetaDescription 155 ký tự); SchemaNew giữ nguyên 8 câu; kiểm tra token showroom/tham khảo render đúng.
 - [ ] Sau đăng: mở live kiểm tra FAQ hiển thị đủ 7/7/8 câu, link hai chiều danh mục ↔ 2 trang 45/90 độ bấm được, TOC mục so sánh nhảy đúng.
 - [ ] Xác nhận mục "chờ xác nhận" số 1 (model bọc profile) để quyết định bổ sung hay giữ nguyên câu chờ.
+
+## Cập nhật 15/12/2026 — sửa lỗi cổng
+- Gỡ BOM UTF-8 khỏi `dm-may-dan-canh-13.csv` (nội dung còn lại nguyên vẹn).
+- Panel collapse sao chép từ live (`#collapseCollapsible1739005609393`, 2 anchor không trỏ tới H2) đã gỡ vỏ: tiêu đề "Chọn mua máy dán cạnh uy tín..." thành `<h4>` thường, thân panel giữ nguyên văn; preview HTML đồng bộ nguyên văn ContentNew. Kiểm chứng script cổng: hết anchor gãy.
