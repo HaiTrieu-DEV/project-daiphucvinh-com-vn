@@ -26,6 +26,7 @@ python3 kiem-tra-goi-danh-muc.py ~/workspace/your_files/chuan-hoa-cha-nham-2026-
 |---|---|---|
 | `--tu-khoa-nganh` | `chế biến gỗ` | Cụm từ khóa ngành đếm trong văn bản hiển thị của `ContentNew` (bỏ thẻ HTML, không phân biệt hoa thường) |
 | `--nguong-toi-thieu` | `4` | Số lần xuất hiện tối thiểu của cụm trên; dưới ngưỡng là FAIL |
+| `--nguong-diem-ai` | `10` | Ngưỡng điểm cổng "Dấu hiệu văn phong AI" để WARN; cổng này không bao giờ FAIL |
 
 Ví dụ đổi ngành/ngưỡng:
 
@@ -42,7 +43,7 @@ gói nào.
 
 - **PASS** — đạt chuẩn.
 - **WARN** — cảnh báo, không chặn đăng (mã thoát vẫn 0), nhưng phải đọc:
-  hiện chỉ cổng khối trả lời đầu H2 dùng mức này.
+  cổng khối trả lời đầu H2 và cổng dấu hiệu văn phong AI dùng mức này.
 - **FAIL** — vi phạm chuẩn hiện hành, phải sửa trước khi đăng.
 
 | Cổng | Chuẩn | Mức khi vi phạm |
@@ -56,6 +57,7 @@ gói nào.
 | Từ khóa ngành | Cụm `--tu-khoa-nganh` xuất hiện ít nhất `--nguong-toi-thieu` lần trong văn bản hiển thị `ContentNew` | FAIL |
 | Khối trả lời đầu H2 | Đoạn văn đầu tiên sau mỗi H2 (bỏ qua khối TOC `fv-toc`/bảng nếu đứng trước) dài 25–90 từ; H2 bị cảnh báo được liệt kê kèm số từ | WARN |
 | Token showroom | `[HE_THONG_SHOWROOM]` xuất hiện đúng 1 lần trong `ContentNew` (gói không theo chuẩn token này vẫn tính FAIL theo chuẩn hiện hành) | FAIL |
+| Dấu hiệu văn phong AI | Đếm trên văn bản hiển thị `ContentNew`: từ/cụm sáo tiếng Việt (danh sách ở mục 8A chuẩn viết repo trung tâm; "hành trình" trần là thuật ngữ kỹ thuật nên không tính), mẫu đối lập phủ định "không chỉ…mà còn"/"không phải…mà là", gán nguồn mơ hồ ("chuyên gia cho rằng", "báo cáo ngành"…), quan hệ mơ hồ ("có liên quan đến", "gắn liền với"), mật độ in đậm `<strong>`/`<b>` trên 1.000 từ, số dấu gạch dài —, placeholder `[…]` còn sót (token CMS dạng `[CHU_HOA_GACH_DUOI]` không tính), dấu vết chatbot/miễn trừ nguồn ("hy vọng bài viết", `utm_source=chatgpt`…). Điểm tổng = từ sáo/1.000 từ×2 + đối lập×2 + gán nguồn×2 + quan hệ×1 + phần in đậm vượt 10/1.000 từ + phần gạch dài vượt 4 lần×0,5 + placeholder×5 + dấu vết chatbot×5. Báo cáo liệt kê từng chỉ số và cụm nào xuất hiện mấy lần | WARN khi điểm ≥ `--nguong-diem-ai` (mặc định 10); không bao giờ FAIL — theo nguyên tắc của Wikipedia:Signs of AI writing, danh sách mô tả chứ không phải quy tắc, một dấu hiệu đơn lẻ không kết luận |
 
 Lưu ý: cổng khối trả lời áp cho mọi H2, kể cả H2 tiêu đề đầu (đoạn intro sau
 nó thường dài hơn 90 từ) và H2 FAQ (đoạn `fv-faq-sub` giới thiệu thường ngắn
@@ -66,3 +68,5 @@ sửa script, không tự nới cổng.
 > Chốt của Hải Triều 15/12/2026: giữ nguyên cổng khối trả lời áp literal cho mọi H2, kể cả H2 tiêu đề bài và H2 "Câu hỏi thường gặp" — WARN ở hai loại H2 này là chấp nhận được, không miễn trừ.
 
 > Bài học 15/12/2026: Hải Triều bắt lỗi 5/10 gói chà nhám thiếu CTA cuối FAQ dù script cổng báo xanh — cổng cũ không kiểm khối này. Từ đó thêm cổng "CTA cuối FAQ" mức FAIL ở trên để lỗi không lặp lại; chuẩn viết tương ứng ở mục 9 của `chuan-viet-noi-dung-danh-muc-va-bai-viet.md` (repo trung tâm).
+
+> Chốt 15/12/2026: thêm cổng "Dấu hiệu văn phong AI" mức WARN theo Wikipedia:Signs of AI writing (chuẩn viết mục 8A + checklist dòng 19). Baseline đo cùng ngày trên 18 gói chờ đăng (10 chà nhám + 8 dòng bổ sung từ khóa ngành): từ sáo gần như bằng 0, đối lập phủ định/gán nguồn mơ hồ/quan hệ mơ hồ đều 0; điểm chủ yếu đến từ mật độ gạch dài và in đậm; 3/18 gói vượt ngưỡng 10. WARN không chặn đăng — đọc các vị trí được liệt kê và sửa chỗ thật sự sáo, không thay từ máy móc để qua cổng.

@@ -22,6 +22,39 @@ from pathlib import Path
 
 COT_BAT_BUOC = ("MetaDescription", "ContentNew", "SchemaNew")
 TOKEN_SHOWROOM = "[HE_THONG_SHOWROOM]"
+
+# "hành trình" trần không đưa vào danh sách từ sáo: trong ngành máy nó là
+# thuật ngữ kỹ thuật (hành trình phôi/bàn máy), đo baseline 15/12 cho thấy
+# 10/10 lần xuất hiện đều là nghĩa kỹ thuật.
+# Cổng "Dấu hiệu văn phong AI" (mức WARN, chốt 15/12/2026 theo
+# Wikipedia:Signs of AI writing — danh sách mô tả, không phải quy tắc:
+# một dấu hiệu đơn lẻ không kết luận, chỉ cảnh báo khi mật độ cụm cao).
+TU_SAO = (
+    "then chốt", "vượt trội", "toàn diện", "nâng tầm", "tối ưu hóa",
+    "giải pháp hoàn hảo", "đóng vai trò quan trọng", "không thể thiếu",
+    "khẳng định vị thế", "dấu ấn", "hành trình phát triển",
+    "bức tranh toàn cảnh",
+    "đẳng cấp", "tiên phong", "đột phá", "cách mạng hóa",
+    "xu hướng tất yếu", "lựa chọn hàng đầu", "chất lượng đỉnh cao",
+    "trải nghiệm tuyệt vời", "sức mạnh vượt trội", "đồng hành cùng",
+    "kiến tạo", "bứt phá",
+)
+MAU_DOI_LAP = (
+    r"không chỉ\b[^.!?]{0,120}?\bmà còn\b",
+    r"không phải\b[^.!?]{0,120}?\bmà là\b",
+)
+CUM_GAN_NGUON_MO_HO = (
+    "chuyên gia cho rằng", "chuyên gia nhận định", "báo cáo ngành",
+    "nhiều xưởng đánh giá", "giới chuyên môn đánh giá",
+    "các chuyên gia đánh giá",
+)
+CUM_QUAN_HE_MO_HO = ("có liên quan đến", "gắn liền với", "liên quan mật thiết")
+CUM_DAU_VET_CHATBOT = (
+    "hy vọng bài viết", "hy vọng thông tin này",
+    "tính đến lần cập nhật kiến thức", "thông tin còn hạn chế",
+    "chưa được ghi nhận rộng rãi", "dựa trên thông tin hiện có",
+    "utm_source=chatgpt",
+)
 THE_RONG = {"area", "base", "br", "col", "embed", "hr", "img", "input",
             "link", "meta", "param", "source", "track", "wbr"}
 
@@ -331,7 +364,70 @@ def doan_dau_sau_h2(root):
     return ket_qua
 
 
-def kiem_goi(path, tu_khoa_nganh, nguong_toi_thieu):
+def _dem_cum(van_ban_thuong, cac_cum):
+    """[(cụm, số lần)] chỉ cụm xuất hiện, đếm không phân biệt hoa thường."""
+    ket_qua = []
+    for cum in cac_cum:
+        mau = r"\s+".join(re.escape(p) for p in cum.split())
+        so_lan = len(re.findall(mau, van_ban_thuong))
+        if so_lan:
+            ket_qua.append((cum, so_lan))
+    return ket_qua
+
+
+def kiem_dau_hieu_ai(kq, root, content, nguong_diem_ai):
+    van_ban = chuan_hoa(root.text())
+    thuong = van_ban.lower()
+    so_tu = max(len(van_ban.split()), 1)
+    theo_1000 = 1000.0 / so_tu
+
+    sao = _dem_cum(thuong, TU_SAO)
+    tong_sao = sum(n for _, n in sao)
+    doi_lap = sum(len(re.findall(mau, thuong)) for mau in MAU_DOI_LAP)
+    gan_nguon = _dem_cum(thuong, CUM_GAN_NGUON_MO_HO)
+    tong_gan_nguon = sum(n for _, n in gan_nguon)
+    quan_he = _dem_cum(thuong, CUM_QUAN_HE_MO_HO)
+    tong_quan_he = sum(n for _, n in quan_he)
+    so_dam = sum(1 for n in iter_nodes(root) if n.tag in ("strong", "b"))
+    dam_1000 = so_dam * theo_1000
+    gach_dai = van_ban.count("—")
+    # Placeholder [ ... ] còn sót; token CMS dạng [CHU_HOA_GACH_DUOI]
+    # (vd [HE_THONG_SHOWROOM]) là chuẩn, không tính.
+    placeholder = [p for p in re.findall(r"\[[^\[\]]{1,80}\]", content)
+                   if not re.fullmatch(r"\[[A-Z0-9_]+\]", p)]
+    chatbot = _dem_cum(thuong, CUM_DAU_VET_CHATBOT)
+    tong_chatbot = sum(n for _, n in chatbot)
+
+    diem = (tong_sao * theo_1000 * 2
+            + doi_lap * 2
+            + tong_gan_nguon * 2
+            + tong_quan_he * 1
+            + max(0.0, dam_1000 - 10)
+            + max(0, gach_dai - 4) * 0.5
+            + len(placeholder) * 5
+            + tong_chatbot * 5)
+
+    def liet_ke(cac_cum):
+        return ", ".join(f"{cum}×{n}" for cum, n in cac_cum) or "0"
+
+    chi_tiet = (
+        f"điểm {diem:.1f} (ngưỡng WARN {nguong_diem_ai:g}); "
+        f"từ sáo {tong_sao} lần ({tong_sao * theo_1000:.1f}/1.000 từ: "
+        f"{liet_ke(sao)}); đối lập phủ định {doi_lap}; "
+        f"gán nguồn mơ hồ {tong_gan_nguon} ({liet_ke(gan_nguon)}; "
+        "kiểm tay xem có nguồn cụ thể kèm theo không); "
+        f"quan hệ mơ hồ {tong_quan_he} ({liet_ke(quan_he)}); "
+        f"in đậm {so_dam} thẻ ({dam_1000:.1f}/1.000 từ); "
+        f"gạch dài — {gach_dai} lần; "
+        f"placeholder {len(placeholder)}"
+        + (f" ({', '.join(placeholder[:5])})" if placeholder else "")
+        + f"; dấu vết chatbot/miễn trừ {tong_chatbot} "
+        f"({liet_ke(chatbot)}); bài {so_tu} từ")
+    kq.them("WARN" if diem >= nguong_diem_ai else "PASS",
+            "Dấu hiệu văn phong AI", chi_tiet)
+
+
+def kiem_goi(path, tu_khoa_nganh, nguong_toi_thieu, nguong_diem_ai=10):
     kq = KetQua(path)
     co_bom, header, dong, loi = doc_csv(path)
     if loi:
@@ -400,6 +496,8 @@ def kiem_goi(path, tu_khoa_nganh, nguong_toi_thieu):
     kq.them("PASS" if so_token == 1 else "FAIL", "Token showroom",
             f"{TOKEN_SHOWROOM} xuất hiện {so_token} lần trong ContentNew "
             "(cần đúng 1)")
+
+    kiem_dau_hieu_ai(kq, root, content, nguong_diem_ai)
     return kq
 
 
@@ -441,6 +539,9 @@ def main(argv=None):
     parser.add_argument("--nguong-toi-thieu", type=int, default=4,
                         help="số lần tối thiểu của cụm từ khóa ngành "
                              "(mặc định: 4)")
+    parser.add_argument("--nguong-diem-ai", type=float, default=10,
+                        help="ngưỡng điểm dấu hiệu văn phong AI để WARN "
+                             "(mặc định: 10; cổng này không bao giờ FAIL)")
     args = parser.parse_args(argv)
 
     goi, bo_qua, loi = thu_thap(args.duong_dan)
@@ -454,7 +555,8 @@ def main(argv=None):
               file=sys.stderr)
         return 2
 
-    ket_qua = [kiem_goi(p, args.tu_khoa_nganh, args.nguong_toi_thieu)
+    ket_qua = [kiem_goi(p, args.tu_khoa_nganh, args.nguong_toi_thieu,
+                        args.nguong_diem_ai)
                for p in goi]
     for kq in ket_qua:
         print(f"\n=== {kq.path} ===")
