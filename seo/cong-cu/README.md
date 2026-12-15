@@ -61,3 +61,5 @@ nó thường dài hơn 90 từ) và H2 FAQ (đoạn `fv-faq-sub` giới thiệu
 hơn 25 từ), nên gói chuẩn hiện tại thường có WARN ở hai vị trí này. WARN
 không chặn đăng; nếu muốn miễn hai vị trí đó thì cần chốt lại chuẩn rồi mới
 sửa script, không tự nới cổng.
+
+> Chốt của Hải Triều 15/12/2026: giữ nguyên cổng khối trả lời áp literal cho mọi H2, kể cả H2 tiêu đề bài và H2 "Câu hỏi thường gặp" — WARN ở hai loại H2 này là chấp nhận được, không miễn trừ.
