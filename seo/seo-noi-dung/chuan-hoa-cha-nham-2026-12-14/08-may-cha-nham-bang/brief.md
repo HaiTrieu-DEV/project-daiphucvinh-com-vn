@@ -38,3 +38,13 @@ Ngày: 14/12/2026. Không sửa live, không sửa plan v5, không push GitHub.
 - `brief.md` (file này)
 
 - Cập nhật 15/12/2026 (gói 10): bổ sung link chéo danh mục máy chà nhám thùng 7 tấc mới (`/san-pham/may-cha-nham-thung-7-tac/`) vào chỗ liệt kê/phân loại khổ liên quan; CSV + preview đã đồng bộ, FAQ/meta/TOC giữ nguyên chuẩn.
+
+## Bổ sung phủ từ khóa ngành "chế biến gỗ" 15/12/2026 (nhận xét Hải Triều)
+
+- Đếm trên text hiển thị của ContentNew (bỏ thẻ HTML, không tính thuộc tính `title` của link): **trước 0 lần / 2.602 từ → sau 5 lần / 2.625 từ**. Đúng mục tiêu 4–5 lần, 5 biến thể khác nhau, mỗi vị trí sửa câu có sẵn chứ không chèn câu rời:
+  1. **Mở đầu** (đoạn dưới H2 tiêu đề): "là dòng **máy chế biến gỗ** dùng vòng băng nhám dài…" — đây là link duy nhất theo mẫu sẵn có `<a href="/san-pham/" title="Máy chế biến gỗ">máy chế biến gỗ</a>`, không thêm anchor `#` mới.
+  2. **Ứng dụng** (H2 "…vai trò trong sản xuất?", đoạn 2): "Trong **xưởng chế biến gỗ** làm cửa, bàn ghế và đồ gỗ nội thất, máy băng đứng ở khâu hoàn thiện bề mặt phẳng trước sơn…".
+  3. **Lợi ích** (H2 "Vì sao mua…?", đoạn 2): "…để máy ghép vào **dây chuyền chế biến gỗ** và vận hành ổn định ngay từ ca đầu tiên."
+  4. **FAQ** (câu 3, máy 2 mặt trên dưới cơ cấu băng): "Trong **ngành chế biến gỗ**, hai model chà nhám 2 mặt trên dưới… chà đồng thời mặt trên và mặt dưới của phôi phẳng…" — đã sửa đồng bộ SchemaNew, FAQ hiển thị 8 == schema 8 khớp nguyên văn. FAQ cầm tay/rung giữ nguyên trung thực (không có hàng).
+  5. **Kết/CTA** (H2 showroom): "mang theo chi tiết mẫu của **nhà máy chế biến gỗ** để chà thử…".
+- Giữ nguyên: meta description 153 ký tự, TOC fv-toc 10 anchor khớp H2, 0 inline style, khối trả lời đầu các H2 chính 40–60 từ, bảng 13 model + fv-spec/thông số không đổi, CSV 18 cột UTF-8 không BOM, preview khớp ContentNew nguyên văn (kiểm script 15/12/2026).

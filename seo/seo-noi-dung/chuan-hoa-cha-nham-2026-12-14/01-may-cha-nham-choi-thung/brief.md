@@ -34,3 +34,15 @@ File: `dm-may-cha-nham-choi-thung.csv` (1 dòng, đúng 18 cột plan v5) + `dm-
 - [ ] Dán SchemaNew (đã bọc thẻ script) vào trường schema.
 - [ ] Gán 21 SP theo CSV chuyển vào danh mục mới (gồm 2 máy S4R 4 hàng trục); giữ nguyên URL sản phẩm.
 - [ ] Sau đăng: kiểm tra live 0 inline style, TOC anchor 10 mục bấm nhảy đúng H2, FAQ đủ 8 câu, ảnh/video/link chéo bấm được, nút hotline mở popup; liên kết từ danh mục chính và choi-118 trỏ về danh mục mới đã sống.
+
+## Bổ sung phủ từ khóa ngành — 15/12/2026 (nhận xét của Hải Triều)
+
+- Mục tiêu: cụm “chế biến gỗ” trong văn bản hiển thị của ContentNew từ **1 lần / 3.229 từ** lên **6 lần / 3.393 từ** (đếm bằng script, strip HTML gồm TOC), viết tự nhiên theo góc riêng chổi thùng (chi tiết định hình/bề mặt cong nhẹ, linh kiện đồ gỗ dạng tấm, vị trí trong dây chuyền hoàn thiện trước sơn), không nhồi cụm trơ.
+- Vị trí đã sửa (5 điểm mới + 1 điểm có sẵn ở mục Vì sao mua — “ngành máy chế biến gỗ từ năm 2008”):
+  1. Mở đầu: thêm câu “xưởng chế biến gỗ sản xuất đồ nội thất…” về linh kiện dạng tấm có rãnh định hình, bề mặt cong nhẹ trước sơn.
+  2. Mục Phân biệt chổi thùng/drum/4 mặt/cạnh (đoạn sau bảng): viết lại thành “Trong dây chuyền chế biến gỗ… drum định chuẩn độ dày phôi trước, chổi thùng xả lót và làm mịn bề mặt định hình sau, ngay trước sơn phủ”.
+  3. Mục Ứng dụng (đoạn khổ máy cuối mục): thêm trường ngữ nghĩa “xưởng sản xuất đồ gỗ nội thất” và câu “nhà máy chế biến gỗ chạy hàng loạt cánh tủ, tấm pano… khớp khổ máy với khổ phôi gỗ… nhịp cấp phôi cho khâu sơn”.
+  4. FAQ câu 4 (phá sơn lót/xả lót): thêm câu “Trong ngành chế biến gỗ, đây là bước quyết định độ mịn của bề mặt hoàn thiện trước sơn phủ, nhất là với cánh tủ pano nhiều rãnh định hình” — đã đồng bộ nguyên văn sang SchemaNew.
+  5. Mục Vì sao mua (đoạn 2): viết lại câu tư vấn thành “Khi tư vấn một máy chế biến gỗ cho công đoạn hoàn thiện, đội ngũ kỹ sư xét theo khổ tấm, sản lượng và quy trình sơn thực tế…”.
+- Liên kết nội bộ: **không thêm link gắn cụm “máy chế biến gỗ”**. Mẫu link sẵn có trong bài là link tương đối tới danh mục/sản phẩm (`/san-pham/he-thong-may-cha-nham-11/` với anchor “máy chà nhám” đã có ở mở đầu, các danh mục họ máy và trang sản phẩm); không có mẫu link trang chủ/danh mục gốc cho cụm này nên không ép tạo link mới.
+- Kiểm chứng bằng script sau sửa: “chế biến gỗ” 6 lần; FAQ hiển thị 8 == SchemaNew 8, khớp nguyên văn từng cặp hỏi/đáp; MetaDescription giữ nguyên 152 ký tự; TOC anchor 10/10 khớp H2, không trùng id; 0 inline style; khối trả lời đầu 8 H2 nội dung giữ nguyên 49–57 từ/khối; không đổi thông số/bảng sản phẩm; CSV 18 cột, 1 dòng, UTF-8 không BOM; preview HTML chứa nguyên văn ContentNew sau sửa. Số từ ContentNew nêu ở phần trên (3.229) là số trước đợt bổ sung này.

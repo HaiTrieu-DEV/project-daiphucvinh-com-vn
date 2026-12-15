@@ -18,11 +18,19 @@ Ngày: 14/12/2026. Không sửa live, không sửa plan v5, không push GitHub.
 
 ## Kiểm chứng
 
-- Số từ ContentNew: **2.952 từ** (gồm TOC fv-toc bổ sung 15/12). FAQ hiển thị **8** == SchemaNew **8** khớp nguyên văn (kiểm tự động).
+- Số từ ContentNew: **2.968 từ** (gồm TOC fv-toc bổ sung 15/12; trước đợt phủ từ khóa ngành 15/12 là 2.952 từ). FAQ hiển thị **8** == SchemaNew **8** khớp nguyên văn (kiểm tự động).
 - MetaDescription **151 ký tự**. Khối trả lời trực tiếp 9 H2: 40–60 từ. 0 inline style; TOC fv-toc 11 anchor, không gãy/trùng (kiểm tự động). CSV 18 cột, 1 dòng dữ liệu, UTF-8 không BOM; preview khớp ContentNew nguyên văn.
 - Không bịa thông số/giá/volume.
 
 - **Rà quy ước khổ 15/12/2026:** CSV/preview không có nhắc quy ước khổ cũ nào phải sửa (ngoài ghi chú rà này) — nội dung khổ giữ nguyên; không link slug chổi thùng, không nhắc WM-1000-S4R/WM-1300-S4R; lưới đích giữ 25 SP.
+
+## Bổ sung phủ từ khóa ngành 15/12/2026 (nhận xét Hải Triều)
+
+- Đếm cụm "chế biến gỗ" trong ContentNew hiển thị: **0 lần / 2.952 từ → 5 lần / 2.968 từ**. Chỉ sửa câu, không đổi H2/TOC/meta/bảng 25 SP/thông số fv-spec, không thêm anchor `#` mới.
+- 5 vị trí: (1) mở đầu — "dòng máy chế biến gỗ chuyên chà mịn cạnh ván/tấm, cánh tủ bếp…"; (2) ứng dụng mục "Máy chà nhám cạnh là gì…" — "xưởng chế biến gỗ làm nội thất ván công nghiệp, cửa và ghế"; (3) lợi ích chọn máy (Theo nhóm chi tiết chủ lực) — "Trong ngành chế biến gỗ, máy đầu tiên đúng nhóm chi tiết chủ lực…"; (4) FAQ "Chà cạnh sau dán nẹp có cần máy riêng không?" — "máy chà cạnh chuyên dụng trong dây chuyền chế biến gỗ để cạnh mịn đều như bề mặt trước sơn", đã sửa đồng bộ SchemaNew; (5) kết/CTA showroom — "chi tiết mẫu của xưởng hoặc nhà máy chế biến gỗ".
+- Không chèn link "máy chế biến gỗ": gói hiện không có mẫu link/URL đích sẵn cho cụm này nên không ép link, tránh bịa URL (0 link dạng này, anchor `#` giữ nguyên 11 TOC).
+- Trung thực cầm tay/rung giữ nguyên (mục riêng + 2 FAQ không đổi nội dung khẳng định không có hàng cầm tay/rung).
+- Kiểm chứng script sau sửa: FAQ hiển thị 8 == SchemaNew 8 khớp nguyên văn Q/A; MetaDescription 151 ký tự; TOC 11 anchor khớp id + text H2; 0 inline style; khối trả lời đầu 9 H2 chính 52–60 từ; CSV 18 cột, 1 dòng, UTF-8 không BOM; preview chứa ContentNew nguyên văn (1 lần).
 
 ## Điểm chờ xác nhận
 

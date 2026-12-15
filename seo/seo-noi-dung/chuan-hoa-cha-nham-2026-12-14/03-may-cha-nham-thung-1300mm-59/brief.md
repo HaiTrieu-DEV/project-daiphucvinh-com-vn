@@ -43,3 +43,16 @@ Ngày lập: 14/12/2026 (chuẩn hóa cây danh mục chà nhám đã duyệt); 
 - `brief.md` (file này)
 
 - Cập nhật 15/12/2026 (gói 10): bổ sung link chéo danh mục máy chà nhám thùng 7 tấc mới (`/san-pham/may-cha-nham-thung-7-tac/`) vào chỗ liệt kê/phân loại khổ liên quan; CSV + preview đã đồng bộ, FAQ/meta/TOC giữ nguyên chuẩn.
+
+## Đợt bổ sung phủ từ khóa ngành "chế biến gỗ" — 15/12/2026 (nhận xét Hải Triều)
+- Đếm trên text hiển thị ContentNew (gồm TOC): **trước 3 lần / 5.281 từ → sau 8 lần / 5.374 từ** (mục tiêu 7–8). Chỉ sửa câu trong gói 03 (CSV + preview + brief này); không sửa live/plan/GitHub/gói khác, không thêm anchor `#` mới.
+- 5 vị trí bổ sung, mỗi vị trí một biến thể khác nhau, theo góc riêng thùng 1300mm (bề mặt rộng, ván công nghiệp/MDF, veneer/piano/trục bào, nhà máy/xưởng nội thất quy mô lớn):
+  1. Mục "Là Gì Và Khi Nào Cần Đến Khổ Lớn?" (đoạn thân): "Với **nhà máy chế biến gỗ** làm hàng tấm lớn, điểm giá trị nhất của khổ này là chà trọn chiều rộng tấm…" + "đồ gỗ nội thất cao cấp", "sẵn sàng cho cắt chia hoặc sơn phủ".
+  2. Mục "Veneer, Piano, Trục Bào Và Chà Hai Mặt" (đoạn dẫn): "Đây là nhóm **máy chế biến gỗ** chuyên dụng cho bề mặt rộng và yêu cầu hoàn thiện cao, từ lớp veneer mỏng, mặt piano đến phôi gỗ tự nhiên còn lệch dày."
+  3. Mục "Ứng Dụng Thực Tế": "**Xưởng chế biến gỗ** dùng ván công nghiệp quy mô lớn dùng máy để chà tấm MDF, plywood nguyên khổ trước khi cắt nesting, giúp bề mặt hoàn thiện trước sơn đồng nhất…"
+  4. FAQ câu 1 (khi nào đầu tư 1300mm thay vì 900mm): "…trong đơn hàng của **xưởng chế biến gỗ** - điển hình là sản xuất ván ghép nguyên tấm hoặc đồ gỗ nội thất khổ lớn…" — đã đồng bộ nguyên văn sang SchemaNew.
+  5. Kết/CTA cuối FAQ: "…tư vấn cấu hình phù hợp với **dây chuyền chế biến gỗ** của anh/chị, từ ván ghép, ván công nghiệp đến veneer và piano."
+- Chạm ngữ nghĩa không thêm cụm: mục "Vị Trí … Trong Dây Chuyền Sản Xuất" bổ sung "để bề mặt phôi gỗ phẳng đều trước sơn".
+- 3 lần sẵn có giữ nguyên: mở đầu "hệ thống máy chế biến gỗ" (link duy nhất, xem dưới), mục legacy "Hệ thống máy chế biến gỗ Đại Phúc Vinh…", mục Vì Sao Mua "ngành máy chế biến gỗ từ năm 2008".
+- Link: đã có sẵn đúng 1 link anchor "máy chế biến gỗ" → `/san-pham/` ở đoạn mở đầu theo mẫu sẵn có; đợt này **không thêm link thứ hai**, 5 lần bổ sung đều là text thường.
+- Kiểm chứng script sau sửa: FAQ hiển thị 8 == SchemaNew 8 (câu hỏi + câu trả lời khớp nguyên văn), MetaDescription 155 ký tự (không đổi), TOC 15 anchor khớp đúng thứ tự 15 H2 có id (H2 tiêu đề đầu không id), không trùng/gãy anchor, 0 inline style, khối trả lời đầu mỗi H2 nội dung 50–59 từ (không đổi), 4 bảng (gồm bảng thông số SP) nguyên vẹn theo hash so với trước sửa, CSV 18 cột/1 dòng UTF-8 không BOM (round-trip ghi lại giống hệt định dạng cũ), preview chứa nguyên văn ContentNew mới đúng 1 lần, token `[HE_THONG_SHOWROOM]` giữ nguyên.

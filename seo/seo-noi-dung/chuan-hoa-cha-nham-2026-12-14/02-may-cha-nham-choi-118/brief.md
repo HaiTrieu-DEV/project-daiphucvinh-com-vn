@@ -22,12 +22,19 @@ File: `dm-may-cha-nham-choi-118.csv` (1 dòng, đúng 18 cột plan v5) + `dm-ma
 - Bảng `fv-spec` dựng lại từ 23 SP đích (bảng sáng 15 SP đã gỡ vì lẫn chổi thùng/drum), chỉ hạng mục phủ ≥50%: chiều rộng/bản rộng 25–1.300mm (17/23), chiều dày/cao 2,5–200mm (15/23), dài ngắn nhất 150–840mm (15/23), tốc độ cấp phôi tối đa 35 m/phút (15/23), trọng lượng 63–5.500kg (17/23), kích thước máy (21/23). **Tổng công suất loại khỏi bảng** vì chỉ 10/23 model công bố (<50%) — đã ghi rõ trong bài.
 - FAQ 8 câu cập nhật theo phạm vi mới, gồm câu bo góc trả lời đúng dữ kiện và 1 câu cầm tay/rung trả lời trung thực (không có hàng cầm tay/rung cầm tay, dẫn về máy công nghiệp chổi 2 bên/trục đứng). FAQ hiển thị == SchemaNew 8, khớp nguyên văn (script).
 - Meta: bản sáng MetaDescription 154 ký tự nhưng lệch phạm vi mới (nhắc khổ tới 1300mm/nhiều cấu hình trục theo nghĩa cũ, MetaTitle ghi "2–6 Trục" không còn đúng khi có 4 mặt 8–16 trục) nên **đã sửa cả MetaTitle, MetaKeyword, MetaDescription**; meta mới 151 ký tự, vẫn trong chuẩn 150–160.
-- Khối trả lời trực tiếp đầu 8/8 H2 nội dung: 49–60 từ/khối. ContentNew 2.798 từ (strip HTML, gồm TOC; bản sáng 3.943 từ — giảm do gỡ chổi thùng/drum). 0 inline style, TOC anchor 10/10 khớp H2, token showroom 1. CSV 18 cột, 1 dòng, UTF-8 không BOM; preview đồng bộ nguyên văn ContentNew/ShortContentNew/meta.
+- Khối trả lời trực tiếp đầu 8/8 H2 nội dung: 49–60 từ/khối. ContentNew 2.862 từ sau đợt bổ sung phủ từ khóa ngành 15/12/2026 (trước bổ sung 2.798 từ; strip HTML, gồm TOC; bản sáng 3.943 từ — giảm do gỡ chổi thùng/drum). 0 inline style, TOC anchor 10/10 khớp H2, token showroom 1. CSV 18 cột, 1 dòng, UTF-8 không BOM; preview đồng bộ nguyên văn ContentNew/ShortContentNew/meta.
 
 ## Điểm chờ Hải Triều xác nhận
 
 1. Duyệt bản thu hẹp + meta mới trước khi dán live; việc chuyển lưới (chổi thùng sang danh mục mới, đưa 5 SP vào lưới, WM-S2B2 chuyển từ canh-62) theo CSV chuyển — gói này không sửa live.
 2. Anomaly dữ kiện (không dùng trong nội dung): WM-WB9 kích thước máy ghi "5750*1500*1500m" thiếu đơn vị mm (loại khỏi dải kích thước); WM-S8B4 FAQ trang sản phẩm ghi công suất 15 kW lệch bảng thông số 18 kW (không trích); GB-100 ghi "tốc độ băng nhám 0=1102m/ph" bất thường; mã WM-C2 trùng 2 trang, WM-1300-P2C2 trùng model chổi thùng 6 hàng trục ở gói 1; SL-300-8S dài ngắn nhất 840mm cao bất thường so với nhóm 4 mặt (giữ nguyên vì là số công bố, tạo đầu trên dải 150–840mm).
+
+## Đợt bổ sung phủ từ khóa ngành (15/12/2026)
+
+- Cụm “chế biến gỗ” trong văn bản hiển thị của ContentNew: **1 lần / 2.798 từ → 5 lần / 2.862 từ** (strip HTML, gồm TOC), viết theo góc riêng của gói chổi cạnh/2 bên/trục đứng/4 mặt + bắn cát/cạo cước (cạnh, chi tiết định hình, linh kiện đồ gỗ trước sơn), không chèn cụm trơ.
+- Vị trí: (1) mở đầu — “Tại **xưởng chế biến gỗ** nội thất, phào chỉ, khung cửa, chân ghế, nan gỗ…”; (2) mục Ứng dụng, đoạn sau danh sách — “Trong **dây chuyền chế biến gỗ**, khâu chà chổi nằm sau tạo hình và trước sơn lót…” kèm phôi gỗ/cạnh/bề mặt hoàn thiện/linh kiện đồ gỗ; (3) CTA mục Cách chọn — “linh kiện đồ gỗ của **nhà máy chế biến gỗ** cần chổi 2 bên, 2 cạnh hay 4 mặt?”; (4) lần có sẵn ở mục Vì sao mua — “ngành **máy chế biến gỗ** từ năm 2008”; (5) FAQ 8 — “đào tạo vận hành tại **xưởng chế biến gỗ** của anh/chị”, đã đồng bộ SchemaNew nguyên văn.
+- Không thêm link nội bộ anchor “máy chế biến gỗ”: trong ContentNew không có mẫu link sẵn về trang chủ/danh mục gốc cho anchor này (các link hiện có trỏ danh mục máy chà nhám/chổi thùng/sản phẩm), nên không ép link theo chỉ đạo.
+- Giữ nguyên dữ kiện đã chốt (chổi 4 mặt không bo góc; máy có 4 trục vát cạnh WM-4S-M4B4), thông số/bảng sản phẩm và khối trả lời đầu H2 (49–60 từ ở 8 H2 nội dung). Kiểm chứng script sau sửa: FAQ hiển thị 8 == SchemaNew 8 khớp nguyên văn từng câu; MetaDescription 151 ký tự; TOC 10/10 khớp H2, không gãy/trùng id; 0 inline style trong ContentNew; preview chứa nguyên văn ContentNew; CSV 18 cột, 1 dòng dữ liệu, UTF-8 không BOM.
 
 ## Checklist thao tác CMS
 

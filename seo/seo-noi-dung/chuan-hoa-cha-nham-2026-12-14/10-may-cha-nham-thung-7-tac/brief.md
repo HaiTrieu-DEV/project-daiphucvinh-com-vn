@@ -42,5 +42,11 @@ CSV 18 cột đúng header mẫu gói 04, 1 dòng, UTF-8 không BOM; `<div class
 4. Sau dán kiểm tra live: 0 inline style, TOC anchor nhảy đúng H2, FAQ 8 câu khớp schema, token showroom render, ảnh 3 model hiển thị, video phát được, link chéo 6/9/1300mm đúng đích.
 5. Kiểm tra lại các gói anh em 03/04/06/08 khi đăng: link 7 tấc trỏ đúng URL mới (link tương đối `/san-pham/may-cha-nham-thung-7-tac/`).
 
+## Bổ sung phủ từ khóa ngành "chế biến gỗ" (15/12/2026, theo nhận xét Hải Triều)
+- Đếm trước/sau trong ContentNew hiển thị: **0 lần / 3.002 từ → 5 lần / 3.046 từ**. Chỉ sửa câu có sẵn, không đổi thông số/bảng SP, không thổi phồng quy mô (giữ góc thùng 7 tấc/700mm khổ trung gian giữa 6 và 9 tấc, 3 model, xưởng đồ gỗ nội thất quy mô vừa).
+- 5 vị trí: (1) mở đầu — "nhóm **máy chế biến gỗ** khổ trung gian cho xưởng đồ gỗ nội thất quy mô vừa", gắn 1 link duy nhất theo mẫu sẵn có `<a href="/san-pham/" title="Máy chế biến gỗ">máy chế biến gỗ</a>`, không anchor # mới; (2) ứng dụng (đoạn 2 mục "Là gì và phù hợp với ai") — "**xưởng chế biến gỗ** nội thất quy mô vừa"; (3) lợi ích chọn khổ vừa đủ (mục so sánh 6/9 tấc/1300mm) — "trong **dây chuyền chế biến gỗ**, khổ thừa quá lớn khiến băng nhám mòn không đều"; (4) FAQ 5 "Khi nào nên lên máy 9 tấc…" — "Với nhiều xưởng thuộc **ngành chế biến gỗ**…", sửa đồng bộ SchemaNew; (5) kết/CTA cuối FAQ — "cấu hình phù hợp với quy mô **xưởng chế biến gỗ** của anh/chị".
+- Biến thể dùng: máy (1) · xưởng (2) · dây chuyền (1) · ngành (1); không dùng "nhà máy" để tránh thổi phồng quy mô danh mục 3 model/xưởng vừa. Preview cập nhật nguyên văn ContentNew mới.
+- Kiểm chứng script sau sửa: FAQ hiển thị 8 == SchemaNew 8 khớp từng câu hỏi/đáp án, MetaDescription 156 ký tự, TOC khớp H2 10/10, 0 inline style, khối trả lời đầu 9 H2 nội dung 43–60 từ, CSV 18 cột/1 dòng UTF-8 không BOM, token `[HE_THONG_SHOWROOM]` nguyên dạng.
+
 ## File gói
 - `dm-may-cha-nham-thung-7-tac.csv` (1 dòng, 18 cột, UTF-8 không BOM) · `dm-may-cha-nham-thung-7-tac-preview.html` · `brief.md`

@@ -18,9 +18,16 @@ Ngày: 14/12/2026, cập nhật theo chốt 15/12/2026 (quy ước khổ + TOC a
 - Không bảng fv-spec gộp: các lớp máy khác hẳn khổ/đầu chà/cấp phôi, gộp dải sẽ gây hiểu nhầm; thay bằng checklist kỹ sư + dẫn sang bảng thông số từng danh mục con (ghi rõ lý do trong bài).
 - Ảnh: thùng WM-52RP + chổi thùng WM-1300-S6 (HTTP 200, đã nhìn duyệt ảnh máy thật, bọc link SP + chú thích). Video: `dcMO2CQmJe4` (kênh NAM VƯƠNG - THẾ GIỚI MÁY GỖ ĐẠI PHÚC VINH CNC, kiểm oEmbed), iframe cổ điển 560×315.
 
+## Đợt bổ sung phủ từ khóa ngành 15/12/2026 (nhận xét Hải Triều)
+
+- Trước đợt này: **"chế biến gỗ" 0 lần / 3.165 từ** ContentNew. Sau đợt này: **8 lần / 3.203 từ** (đếm text hiển thị ContentNew bằng script, không tính SchemaNew/preview meta). Cột "Số từ biên tập hiện tại" trong CSV đã cập nhật 3.203; cột "Ghi chú" đã ghi đợt bổ sung.
+- 8 vị trí, sửa câu mượt tại chỗ, không thêm đoạn nhồi: (1) mở đầu "Trong **ngành chế biến gỗ**, máy chà nhám là nhóm thiết bị hoàn thiện bề mặt phôi…" kèm ván công nghiệp/MDF, ván ghép, gỗ tự nhiên, đồ gỗ nội thất; (2) khối trả lời đầu H2 bản đồ "Trong hệ **máy chế biến gỗ**, họ máy chà nhám chia theo bề mặt cần chà…" — cụm này là **link nội bộ duy nhất gắn anchor "máy chế biến gỗ" về trang chủ `/`**, theo mẫu link tương đối sẵn có trong bài (`/san-pham/…`), không tạo anchor `#` mới; (3) nguyên tắc đọc bản đồ "sản lượng lớn nhất của **xưởng chế biến gỗ**"; (4) khối trả lời đầu H2 khâu sản xuất "Trong **dây chuyền chế biến gỗ**, một chi tiết có thể qua nhiều lớp máy…"; (5) mục cầm tay/rung "Nếu **xưởng chế biến gỗ** đang chà tay toàn bộ…" (giữ nguyên khẳng định trung thực không có hàng cầm tay/rung); (6) khối trả lời đầu H2 lợi ích "giúp xưởng và **nhà máy chế biến gỗ** chọn đúng lớp máy…"; (7) FAQ 1 "Trong **ngành chế biến gỗ**, máy chà nhám công nghiệp chia theo bề mặt cần chà…" — đã sửa đồng bộ SchemaNew; (8) kết/showroom CTA "chi tiết mẫu của **xưởng chế biến gỗ** để chà thử".
+- Phân bố biến thể: ngành ×2, máy ×1 (link trang chủ; script đếm chuỗi con "máy chế biến gỗ" = 2 vì "nhà máy chế biến gỗ" chứa chuỗi con), xưởng ×3, nhà máy ×1, dây chuyền ×1. Khối trả lời đầu H2 được cân bằng số từ khi sửa (bản đồ 59→58, khâu 58→59, lợi ích 55→57) để giữ chuẩn 40–60 từ.
+- Không đổi: thông số/bảng (3 bảng), link danh mục con (26 link `/san-pham/…/`), TOC, meta, ảnh/video, token showroom. Preview đã đồng bộ nguyên văn ContentNew mới.
+
 ## Kiểm chứng
 
-- Số từ ContentNew: **3.165 từ** (đếm text ContentNew bằng script sau đợt sửa 15/12; bản trước 3.181 theo cách đếm cũ). FAQ hiển thị **8** == SchemaNew **8**, khớp nguyên văn câu hỏi + câu trả lời (kiểm tự động).
+- Số từ ContentNew: **3.203 từ** sau đợt bổ sung phủ từ khóa ngành 15/12/2026 (trước đợt: 3.165 từ, "chế biến gỗ" 0→8 lần; đếm text ContentNew bằng script). FAQ hiển thị **8** == SchemaNew **8**, khớp nguyên văn câu hỏi + câu trả lời (kiểm tự động).
 - MetaDescription **153 ký tự** (chuẩn 150–160). Khối trả lời trực tiếp đầu 8 H2 nội dung: 40–60 từ/H2 (kiểm tự động). 0 inline style. TOC `fv-toc`: **10 anchor**, mọi `href="#..."` khớp đúng 1 `id` H2, không gãy/trùng; token `[HE_THONG_SHOWROOM]` đúng 1. CSV 18 cột, 1 dòng, UTF-8 không BOM; preview đồng bộ nguyên văn ContentNew + ShortContentNew/Meta (kiểm tự động 15/12).
 - Bảo hành 12 tháng theo dữ kiện đã chốt; không bịa thông số/giá/volume (volume từ khóa không đưa vào bài).
 
