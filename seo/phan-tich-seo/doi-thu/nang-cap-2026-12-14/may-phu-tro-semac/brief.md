@@ -109,3 +109,5 @@ Meta mới trang sản phẩm:
 
 
 > Cập nhật 15/12/2026: đã bổ sung lớp từ khóa ngành "chế biến gỗ" theo chuẩn viết mới (chi tiết vị trí sửa trong brief đợt bổ sung 8 dòng). CSV + preview trong gói này là bản mới nhất để đăng CMS.
+
+> Rà soát văn phong AI 15/12/2026 (dm-may-khoan-ban-ghe-115): viết lại 14 câu gạch dài chèn giải thích bằng dấu phẩy/hai chấm/ngoặc đơn/tách câu, đồng bộ FAQ sang SchemaNew. Điểm AI 9,5 → 2,0; gạch dài 22 → 7 lần (còn lại: 2 tên model trong bảng, 1 CTA, 4 câu nhấn ý); in đậm 19 thẻ (4,4/1.000 từ) không đổi; số từ 4.326 → 4.321; cụm "chế biến gỗ" giữ 7 lần; meta/bảng/TOC/CTA/thông số không đổi. CSV + preview trong gói này là bản mới nhất để đăng CMS; chi tiết trong notes của đợt bổ sung 8 dòng.
