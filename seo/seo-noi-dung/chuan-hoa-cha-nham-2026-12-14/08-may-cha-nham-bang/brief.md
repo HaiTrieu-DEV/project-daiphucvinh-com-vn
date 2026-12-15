@@ -36,3 +36,5 @@ Ngày: 14/12/2026. Không sửa live, không sửa plan v5, không push GitHub.
 - `dm-may-cha-nham-bang.csv` (1 dòng, 18 cột)
 - `dm-may-cha-nham-bang-preview.html`
 - `brief.md` (file này)
+
+- Cập nhật 15/12/2026 (gói 10): bổ sung link chéo danh mục máy chà nhám thùng 7 tấc mới (`/san-pham/may-cha-nham-thung-7-tac/`) vào chỗ liệt kê/phân loại khổ liên quan; CSV + preview đã đồng bộ, FAQ/meta/TOC giữ nguyên chuẩn.

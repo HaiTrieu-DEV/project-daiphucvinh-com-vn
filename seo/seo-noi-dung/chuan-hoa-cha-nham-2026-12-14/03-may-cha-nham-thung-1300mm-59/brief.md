@@ -41,3 +41,5 @@ Ngày lập: 14/12/2026 (chuẩn hóa cây danh mục chà nhám đã duyệt); 
 - `dm-may-cha-nham-thung-1300mm-59.csv` (1 dòng, 18 cột đúng format plan v5, UTF-8 không BOM)
 - `dm-may-cha-nham-thung-1300mm-59-preview.html`
 - `brief.md` (file này)
+
+- Cập nhật 15/12/2026 (gói 10): bổ sung link chéo danh mục máy chà nhám thùng 7 tấc mới (`/san-pham/may-cha-nham-thung-7-tac/`) vào chỗ liệt kê/phân loại khổ liên quan; CSV + preview đã đồng bộ, FAQ/meta/TOC giữ nguyên chuẩn.

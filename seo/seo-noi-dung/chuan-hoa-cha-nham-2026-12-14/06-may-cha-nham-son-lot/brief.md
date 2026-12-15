@@ -35,3 +35,5 @@ Ngày lập: 14/12/2026; **rà soát theo chốt quy ước khổ 15/12/2026**. 
 
 ## File gói
 - `dm-may-cha-nham-son-lot.csv` (1 dòng, 18 cột, UTF-8 không BOM) · `dm-may-cha-nham-son-lot-preview.html` · `brief.md`
+
+- Cập nhật 15/12/2026 (gói 10): bổ sung link chéo danh mục máy chà nhám thùng 7 tấc mới (`/san-pham/may-cha-nham-thung-7-tac/`) vào chỗ liệt kê/phân loại khổ liên quan; CSV + preview đã đồng bộ, FAQ/meta/TOC giữ nguyên chuẩn.
