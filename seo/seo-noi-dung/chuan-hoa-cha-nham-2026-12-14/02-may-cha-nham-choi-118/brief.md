@@ -1,4 +1,4 @@
-# Brief Gói 2 — may-cha-nham-choi-118 bản thu hẹp (14/12/2026)
+# Brief Gói 2 — may-cha-nham-choi-118 bản thu hẹp (14/12/2026, rà soát chốt 15/12/2026)
 
 Trang đích: https://daiphucvinh.com.vn/san-pham/may-cha-nham-choi-118/
 Từ khóa chính: máy chà nhám chổi.
@@ -9,7 +9,7 @@ Từ khóa chính: máy chà nhám chổi.
 - Lưới live chốt 14/12/2026 23:53 + `danh-sach-chuyen-danh-muc-cha-nham.csv`: choi-118 đích **23 SP** = chổi cạnh/2 bên/trục đứng/2 mặt/3 vùng + chổi 4 mặt **8 SP** (gồm 12 trục WM-S8B4, 16 trục WM-S8B8, phay bo WM-4S-M4B4) + bắn cát xả lót WM-16PC2 + cạo cước 5 trục (Hải Triều xếp họ chổi) + cạnh 4 trục WM-S2B2 chuyển từ canh-62 + 2 trục/4 hàng trục khổ 1000–1300mm còn lại trong danh mục.
 - Thông số: fetch trực tiếp 23/23 trang sản phẩm đích ngày 14/12/2026. Chỉ dùng thông số công bố trên trang sản phẩm.
 - Dữ kiện đã chốt áp nguyên văn: **chổi 4 mặt không bo góc được**; có máy trang bị **4 trục vát cạnh** — cụ thể theo trang sản phẩm WM-4S-M4B4: 4 trục phay vát cạnh 0,75 kW, bán kính vát R1–R5, bốn trục chổi phía sau đánh bóng mặt vát; bài phân biệt rõ phay bo/vát cạnh khác chổi bo góc, không tuyên bố bo góc cho chổi ở bất kỳ model nào.
-- Chuẩn trình bày như gói 1; theo brief giao việc **không anchor link** (gỡ TOC nhảy mục của bản sáng).
+- Chuẩn trình bày như gói 1; chốt 15/12/2026 **giữ TOC anchor** — đã bổ sung block `<div class="fv-toc">` 10 link neo tới id slug bỏ dấu trên 10 H2 mục chính (trừ H2 tiêu đề đầu), text TOC khớp nguyên văn H2 (kiểm bằng script). Rà soát 15/12: link chéo sang chổi thùng đúng slug đã chốt `/san-pham/may-cha-nham-choi-thung/`; không có nhắc quy ước khổ cũ (bổ sung ghi chú 1000mm = 9 tấc theo quy ước 700→7 tấc, 1000→9 tấc; câu phân biệt cập nhật dải chổi thùng 4–12 hàng trục khổ 630–1300mm theo chốt đưa 2 máy S4R vào gói 01); lưới giữ nguyên **23 SP** (không có căn cứ đổi).
 - Video: gỡ video chổi thùng 7 trục `lcqUAAUmbAc` (chuyển sang gói chổi thùng), thay bằng `au3GcuOCNr4` — "Máy Chà Nhám Chổi 4 Mặt Tự Động - WOODMASTER - WM-506B4", kênh công ty (kiểm chứng oEmbed), lấy từ trang WM-506B4 thuộc chính danh mục.
 - Ảnh: 3 ảnh máy thật HTTP 200, đã nhìn duyệt: WM-300C2, WM-S8B4, WM-16PC2; gỡ 2 ảnh chổi thùng của bản sáng.
 
@@ -22,7 +22,7 @@ File: `dm-may-cha-nham-choi-118.csv` (1 dòng, đúng 18 cột plan v5) + `dm-ma
 - Bảng `fv-spec` dựng lại từ 23 SP đích (bảng sáng 15 SP đã gỡ vì lẫn chổi thùng/drum), chỉ hạng mục phủ ≥50%: chiều rộng/bản rộng 25–1.300mm (17/23), chiều dày/cao 2,5–200mm (15/23), dài ngắn nhất 150–840mm (15/23), tốc độ cấp phôi tối đa 35 m/phút (15/23), trọng lượng 63–5.500kg (17/23), kích thước máy (21/23). **Tổng công suất loại khỏi bảng** vì chỉ 10/23 model công bố (<50%) — đã ghi rõ trong bài.
 - FAQ 8 câu cập nhật theo phạm vi mới, gồm câu bo góc trả lời đúng dữ kiện và 1 câu cầm tay/rung trả lời trung thực (không có hàng cầm tay/rung cầm tay, dẫn về máy công nghiệp chổi 2 bên/trục đứng). FAQ hiển thị == SchemaNew 8, khớp nguyên văn (script).
 - Meta: bản sáng MetaDescription 154 ký tự nhưng lệch phạm vi mới (nhắc khổ tới 1300mm/nhiều cấu hình trục theo nghĩa cũ, MetaTitle ghi "2–6 Trục" không còn đúng khi có 4 mặt 8–16 trục) nên **đã sửa cả MetaTitle, MetaKeyword, MetaDescription**; meta mới 151 ký tự, vẫn trong chuẩn 150–160.
-- Khối trả lời trực tiếp đầu 8/8 H2 nội dung: 49–60 từ/khối. ContentNew 2.691 từ (bản sáng 3.943 từ — giảm do gỡ chổi thùng/drum). 0 inline style, 0 anchor link, token showroom 1.
+- Khối trả lời trực tiếp đầu 8/8 H2 nội dung: 49–60 từ/khối. ContentNew 2.798 từ (strip HTML, gồm TOC; bản sáng 3.943 từ — giảm do gỡ chổi thùng/drum). 0 inline style, TOC anchor 10/10 khớp H2, token showroom 1. CSV 18 cột, 1 dòng, UTF-8 không BOM; preview đồng bộ nguyên văn ContentNew/ShortContentNew/meta.
 
 ## Điểm chờ Hải Triều xác nhận
 
@@ -33,4 +33,4 @@ File: `dm-may-cha-nham-choi-118.csv` (1 dòng, đúng 18 cột plan v5) + `dm-ma
 
 - [ ] Dán ContentNew + SchemaNew + MetaTitle/MetaKeyword/MetaDescription/ShortContentNew mới từ CSV (giữ token `[HE_THONG_SHOWROOM]`, kiểm tra không còn schema FAQ cũ trùng lặp).
 - [ ] Chuyển lưới theo CSV chuyển: chổi thùng/drum ra khỏi choi-118, đưa WM-S8B4/WM-S8B8/WM-4SD8/WM-W9S/cạo cước vào lưới, WM-S2B2 từ canh-62 sang.
-- [ ] Sau đăng: kiểm tra live FAQ đủ 8 câu (gồm câu bo góc), link sang danh mục chổi thùng mới bấm được, ảnh/video/CTA hotline hoạt động, 0 inline style.
+- [ ] Sau đăng: kiểm tra live TOC anchor 10 mục bấm nhảy đúng H2, FAQ đủ 8 câu (gồm câu bo góc), link sang danh mục chổi thùng mới bấm được, ảnh/video/CTA hotline hoạt động, 0 inline style.

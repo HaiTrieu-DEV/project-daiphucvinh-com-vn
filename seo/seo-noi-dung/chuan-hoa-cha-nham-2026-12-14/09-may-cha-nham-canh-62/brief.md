@@ -6,7 +6,7 @@ Ngày: 14/12/2026. Không sửa live, không sửa plan v5, không push GitHub.
 
 - Cây đã duyệt 14/12/2026; lưới đích **25 SP** theo `danh-sach-chuyen-danh-muc-cha-nham.csv` (crawl live 14/12 23:53; lưới live hiện tại 29 SP).
 - **Chênh lệch so với brief giao việc, đã theo live/CSV:** brief nói "gỡ 3 máy băng", thực tế **4 máy băng** rời danh mục cạnh sang họ băng (băng nằm 2400/2500, băng tam giác 2400, băng đứng 1200), cộng máy cạnh 4 trục 2 băng 2 chổi WM-S2B2 chuyển sang chổi và dây chuyền chân ghế chờ xác nhận ngoài cây; đồng thời nhận cạnh cong WM-260AS (từ tròn) + WM-400ASH (đưa lại từ danh mục chính) → đích 25 SP. Bài/bảng không còn máy băng nào (kiểm tự động: không còn URL 11693/11694/băng đứng 97/băng tam giác).
-- Spec: fetch trực tiếp 25/25 trang sản phẩm thật (HTTP 200). Chuẩn trình bày + skill CKEditor-safe như gói 07; không anchor link theo brief gói.
+- Spec: fetch trực tiếp 25/25 trang sản phẩm thật (HTTP 200). Chuẩn trình bày + skill CKEditor-safe như gói 07; **cập nhật 15/12/2026:** khôi phục TOC `fv-toc` anchor link theo chốt giữ TOC cả 9 gói (11 anchor khớp id slug bỏ dấu trên từng H2 mục chính, trừ H2 tiêu đề đầu; text TOC khớp H2).
 
 ## Nội dung đã làm
 
@@ -18,9 +18,11 @@ Ngày: 14/12/2026. Không sửa live, không sửa plan v5, không push GitHub.
 
 ## Kiểm chứng
 
-- Số từ ContentNew: **2.838 từ**. FAQ hiển thị **8** == SchemaNew **8** khớp nguyên văn (kiểm tự động).
-- MetaDescription **151 ký tự**. Khối trả lời trực tiếp 9 H2: 40–60 từ. 0 inline style, 0 anchor link.
+- Số từ ContentNew: **2.952 từ** (gồm TOC fv-toc bổ sung 15/12). FAQ hiển thị **8** == SchemaNew **8** khớp nguyên văn (kiểm tự động).
+- MetaDescription **151 ký tự**. Khối trả lời trực tiếp 9 H2: 40–60 từ. 0 inline style; TOC fv-toc 11 anchor, không gãy/trùng (kiểm tự động). CSV 18 cột, 1 dòng dữ liệu, UTF-8 không BOM; preview khớp ContentNew nguyên văn.
 - Không bịa thông số/giá/volume.
+
+- **Rà quy ước khổ 15/12/2026:** CSV/preview không có nhắc quy ước khổ cũ nào phải sửa (ngoài ghi chú rà này) — nội dung khổ giữ nguyên; không link slug chổi thùng, không nhắc WM-1000-S4R/WM-1300-S4R; lưới đích giữ 25 SP.
 
 ## Điểm chờ xác nhận
 

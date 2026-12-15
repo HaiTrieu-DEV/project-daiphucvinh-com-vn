@@ -1,40 +1,43 @@
 # Brief gói 03 — Máy chà nhám thùng 1300mm (may-cha-nham-thung-1300mm-59)
 
-Ngày lập: 14/12/2026 (chuẩn hóa cây danh mục chà nhám đã duyệt). **Không sửa live, không sửa plan v5, không push GitHub** — gói chờ Hải Triều duyệt và thi công CMS.
+Ngày lập: 14/12/2026 (chuẩn hóa cây danh mục chà nhám đã duyệt); **cập nhật 15/12/2026 theo chốt khổ của Hải Triều** (700→7 tấc, 1000→9 tấc; WM-1000-S4R/WM-1300-S4R vào chổi thùng; giữ slug may-cha-nham-choi-thung; giữ TOC anchor). **Không sửa live, không sửa plan v5, không push GitHub** — gói chờ Hải Triều duyệt và thi công CMS.
 
 ## Phạm vi và nền đã dùng (live thắng)
-- Nền nội dung: dòng `may-cha-nham-thung-1300mm-59` trong plan v5 (live khớp bản chuẩn 04/12/2026, 3.971 từ) — giữ và bổ sung, không viết lại từ số 0. Hai H2 legacy "II. Cấu tạo…" và "Lưu ý an toàn…" của bài gốc được giữ nguyên.
-- Lưới đích: crawl live 14/12/2026 23:53 + `danh-sach-chuyen-danh-muc-cha-nham.csv` — **37 SP** (18 SP lưới live hiện tại + 18 SP chuyển về, chủ yếu từ may-cha-nham-thung-woodmaster, + WM-1000RK từ 9 tấc, WM-1300-S8 từ chổi, WM-1900RP đưa lại vào lưới).
-- Thông số: fetch trang sản phẩm thật của cả 37 SP đích ngày 14–15/12/2026; bảng fv-spec chỉ hạng mục phủ ≥50% SP (8 hạng mục). Không bịa thông số/giá/volume.
-- Chuẩn: CHUAN-TRINH-BAY.md + skill ckeditor_safe_category_publishing; theo brief gói này **không dùng link neo mục lục** (bỏ fv-toc của nền plan v5, bỏ id trên H2; `data-target` của khối fv-faq chuẩn Bootstrap giữ nguyên). 0 inline style, HTML ngữ nghĩa trong `<div class="dDescP">`, H2 đầu là tiêu đề bài, token `[HE_THONG_SHOWROOM]` giữ nguyên dạng token, CTA Fancybox hotline giữa bài + cuối FAQ.
+- Nền nội dung: dòng `may-cha-nham-thung-1300mm-59` trong plan v5 (live khớp bản chuẩn 04/12/2026, 3.971 từ) — giữ và bổ sung, không viết lại từ số 0. Hai H2 legacy "II. Cấu tạo…" và "Lưu ý an toàn…" của bài gốc được giữ nguyên (bảng phân loại khổ 700/1000/1300mm trong mục legacy là phân loại chung của họ máy, không phải khối giải thích quy ước cũ).
+- Lưới đích: crawl live 14/12/2026 23:53 + `danh-sach-chuyen-danh-muc-cha-nham.csv`, tính lại sau chốt 15/12/2026 — **32 SP** (lưới đích cũ trừ 5 máy thùng thường khổ 1000 chuyển sang danh mục 9 tấc: WM-1000RP, WM-40RP-TB, WM-40RP, WM-1000RK, WM-1000RP-B). Veneer/trục bào khổ 700mm (WM-700RRV, WM-700NRP) và 1000mm (WM-1000RRV, WM-1000NRP) vẫn ở danh mục này theo lưới hiện tại vì là nhóm chuyên dụng.
+- Thông số: bảng fv-spec tính lại trên **32 SP đích** (đối chiếu trang sản phẩm thật 15/12/2026; chỉ hạng mục phủ ≥50% SP — giữ 8 hạng mục). Mọi cực trị của bảng cũ đều thuộc model còn ở lại nên dải không đổi, trừ ghi chú khổ và băng nhám: khổ 700/1.000 chỉ còn ở veneer/trục bào chuyên dụng; băng nhám bổ sung khổ 1.930 × 2.200mm của WM-1900RP (bảng cũ ghi thiếu) và băng dài nhất 1.330 × 2.620mm của WM-1300RR-H. Cực trị truy vết: tổng công suất 15,24kW (WM-700RRV) – 141,5kW, motor trục 75kW, motor đưa phôi 11kW, phôi ngắn nhất tối đa 750mm (đều WM-1300RR-H); phôi ngắn nhất tối thiểu 310mm (WM-1000RRV); tốc độ 0–36m/phút (WM-52NRP 0–18, WM-1900RP 5–36); chiều dày 3–160mm (WM-700NRP/WM-1000NRP/WM-1300NRP). Không bịa thông số/giá/volume.
+- Chuẩn: CHUAN-TRINH-BAY.md + skill ckeditor_safe_category_publishing; **có TOC anchor fv-toc** (15 anchor khớp 15 H2 mục chính, trừ H2 tiêu đề đầu; id slug bỏ dấu), 0 inline style, HTML ngữ nghĩa trong `<div class="dDescP">`, H2 đầu là tiêu đề bài, token `[HE_THONG_SHOWROOM]` giữ nguyên dạng token, CTA Fancybox hotline giữa bài + cuối FAQ.
 - Khối trả lời trực tiếp 40–60 từ chèn đầu mỗi H2 nội dung (trừ H2 tiêu đề, showroom, FAQ).
-- FAQ hiển thị **8** == SchemaNew **8** (khớp nguyên văn, schema sinh từ FAQ hiển thị); MetaDescription **155 ký tự**; ContentNew **5006 từ**.
+- FAQ hiển thị **8** == SchemaNew **8** (khớp nguyên văn, schema sinh từ FAQ hiển thị); MetaDescription **155 ký tự** (32 model); ContentNew **5267 từ** (gồm text TOC). CSV 18 cột, 1 dòng, UTF-8 không BOM; preview đồng bộ CSV.
 - Ảnh mới (veneer WM-1300RRV, piano WM-1300P4, trục bào WM-52NRP, hai mặt WM-52RP-TB): URL nét cao đổi `-` cuối trước id thành `_`, HTTP 200, đã nhìn duyệt là ảnh máy thật, bọc link SP + chú thích. Video nền plan v5 giữ nguyên (iframe cổ điển 560×315).
 
 ## Thay đổi chính
 1. Từ khóa chính chuẩn hóa: **"máy chà nhám thùng 1300mm"** (thay dạng "thông tin tổng hợp về… | mới" của plan v5).
 2. Thêm H2 riêng **"Veneer, Piano, Trục Bào Và Chà Hai Mặt Trong Danh Mục 1300mm"** (4 H3 + ảnh + model thật).
-3. Bảng thông số tính lại trên lưới đích 37 SP (nền cũ: 11 SP) — dải rộng hơn vì gồm khổ 700/1.000/1.900 và nhóm chuyên dụng; ghi rõ trong bảng/intro.
-4. Link nội bộ tới danh mục Woodmaster trong bài được thay bằng câu dẫn về model Woodmaster ngay trong danh mục này (danh mục thương hiệu sẽ gộp).
-5. FAQ 5 → 8 câu (thêm veneer, trục bào, lý do có khổ 700/1.000).
+3. Bảng thông số tính lại trên lưới đích 32 SP sau chốt 15/12/2026 (nền cũ: 11 SP; bản 14/12 tính trên lưới đích cũ) — ghi rõ trong bảng/intro.
+4. Link nội bộ tới danh mục Woodmaster trong bài được thay bằng câu dẫn về model Woodmaster ngay trong danh mục này (danh mục thương hiệu sẽ gộp); thêm link chéo tới danh mục 9 tấc cho máy thùng thường khổ 1.000mm. Khổ 700mm chỉ nhắc thuộc nhóm 7 tấc, **không link** tới URL 7 tấc vì danh mục chưa chốt tạo.
+5. FAQ 5 → 8 câu (thêm veneer, trục bào, và câu khổ thực tế viết lại theo chốt mới: vì sao veneer/trục bào 700/1.000mm vẫn ở 1300mm trong khi máy thùng thường phân loại theo khổ).
+6. Bổ sung fv-toc anchor khớp từng H2 mục chính (15 anchor) theo chốt giữ TOC 15/12/2026.
 
-## Quy ước khổ đang áp (chờ Hải Triều xác nhận)
-- Khổ **700 → danh mục chính** (he-thong-may-cha-nham-11), khổ **1000 → thung-1300mm-59**; **veneer/piano/trục bào mọi khổ → thung-1300mm-59**.
-- Phương án thay thế nếu Hải Triều muốn khổ gần nhất trong 3 danh mục khổ: **700 → 6 tấc, 1000 → 9 tấc** — khi đó phải sửa lại lưới đích, bảng thông số gói 03/04/05 và đoạn quy ước trong nội dung gói 03. Điểm này ghi rõ để chốt trước khi thi công CMS.
+## Quy ước khổ đã chốt 15/12/2026 (Hải Triều)
+- Máy chà nhám thùng thường: khổ **700 → 7 tấc**, khổ **1000 → 9 tấc**. Năm máy thường khổ 1000 (WM-1000RP, WM-40RP-TB, WM-40RP, WM-1000RK, WM-1000RP-B) chuyển sang 9 tấc, không còn trong gói này (kể cả WM-40RP-TB hai mặt đã gỡ khỏi nhóm hai mặt trong nội dung).
+- **Veneer/piano/trục bào chuyên dụng vẫn tập trung tại thung-1300mm-59 theo lưới hiện tại**, kể cả veneer/trục bào khổ 700mm và 1.000mm — nội dung diễn đạt rõ đây là nhóm chuyên dụng, không mâu thuẫn quy ước khổ của máy thường.
+- Danh mục 7 tấc: nếu số lượng máy khổ 700 đủ dày thì tạo mới — **đang chờ chốt danh mục** (coordinator kiểm chứng số lượng riêng); gói này không link tới URL 7 tấc chưa tồn tại.
 
 ## Đề xuất 301 danh mục Woodmaster (dùng chung cụm thùng — Hải Triều thực hiện trong CMS)
 - **301:** `https://daiphucvinh.com.vn/san-pham/may-cha-nham-thung-woodmaster/` → `https://daiphucvinh.com.vn/san-pham/may-cha-nham-thung-1300mm-59/`
-- Lý do chọn đích 1300mm: phần lớn SP Woodmaster chuyển về nằm ở danh mục này (khổ 1.000–1.300 + veneer/trục bào/2 mặt), ý định tìm kiếm của URL cũ là máy thùng Woodmaster khổ lớn/gỗ tự nhiên; chuyển về danh mục chính generic sẽ loãng ý định, chuyển về 6/9 tấc chỉ đúng thiểu số SP. 3 máy sơn Woodmaster đã về danh mục sơn lót, 2 máy 630mm về 6 tấc — người dùng theo 301 vẫn thấy phần lớn dòng máy tại đích, và nội dung đích có khối veneer/trục bào/2 mặt.
+- Lý do chọn đích 1300mm: phần lớn SP Woodmaster chuyển về nằm ở danh mục này (khổ 1.300 + veneer/trục bào/2 mặt), ý định tìm kiếm của URL cũ là máy thùng Woodmaster khổ lớn/gỗ tự nhiên; chuyển về danh mục chính generic sẽ loãng ý định, chuyển về 6/9 tấc chỉ đúng thiểu số SP. 3 máy sơn Woodmaster đã về danh mục sơn lót, 2 máy 630mm về 6 tấc, 5 máy thường khổ 1.000mm về 9 tấc theo chốt 15/12/2026 — người dùng theo 301 vẫn thấy phần lớn dòng máy tại đích, và nội dung đích có khối veneer/trục bào/2 mặt.
 - Điều kiện: chỉ bật 301 **sau khi** đã chuyển xong SP trong CMS và đăng nội dung mới các danh mục đích; kiểm tra URL cũ trả 301 một bước, không chuỗi redirect.
-- **Link nội bộ trỏ về Woodmaster:** rà soát toàn site (nội dung danh mục, bài viết, trang SP, menu/footer nếu có) thay link `/san-pham/may-cha-nham-thung-woodmaster/` bằng link danh mục đích theo khổ của ngữ cảnh (1300mm/6 tấc/sơn lót), không để link nội bộ phụ thuộc 301. Trong 4 gói này: gói 03 đã gỡ link đó; gói 04/05/06 nền plan v5 không có link danh mục Woodmaster.
+- **Link nội bộ trỏ về Woodmaster:** rà soát toàn site (nội dung danh mục, bài viết, trang SP, menu/footer nếu có) thay link `/san-pham/may-cha-nham-thung-woodmaster/` bằng link danh mục đích theo khổ của ngữ cảnh (1300mm/9 tấc cho khổ 1.000mm thường/6 tấc/sơn lót), không để link nội bộ phụ thuộc 301. Trong các gói thùng: gói 03 đã gỡ link đó; gói 04/05/06 nền plan v5 không có link danh mục Woodmaster.
 
 ## Điểm chờ xác nhận / bất thường dữ kiện
-- Quy ước khổ 700/1000 ở trên (phương án thay thế 700→6 tấc/1000→9 tấc).
+- Danh mục 7 tấc chờ chốt tạo mới (số lượng máy khổ 700 do coordinator kiểm chứng riêng) — chưa có URL để link.
+- Độ phủ hạng mục "chiều dài phôi ngắn nhất" là biên nhất của bảng: 15/32 SP xác minh trực tiếp + WM-1300RP công bố "Chiều dài làm việc ngắn nhất 530mm" trên trang SP (coordinator kiểm chứng lại 15/12/2026) = **16/32 = 50%**, đạt ngưỡng giữ hạng mục; giá trị 530mm nằm trong dải 310–750mm đã in.
 - WM-1300RP-B: trang SP ghi chiều rộng làm việc 1000mm và băng nhám 1030×2000 (giống hệt bản 1000RP-B) trong khi tên/model là 1300mm — giá trị này không dùng để kết luận dải bảng (dải vẫn đúng nhờ các model khác); cần sửa dữ kiện trang SP.
 - Trang "máy chà nhám thùng tại Hà Nội" (không model/khổ, chờ xác nhận trong CSV chuyển) **không** đưa vào bảng/nội dung gói này.
 - SP-2130 trùng model ở danh mục sơn lót và SY-1300RP trùng 2 trang trong danh mục này: giữ nguyên theo lưới live, ghi nhận để xử lý dữ liệu sau.
 
 ## File gói
-- `dm-may-cha-nham-thung-1300mm-59.csv` (1 dòng, 18 cột đúng format plan v5)
+- `dm-may-cha-nham-thung-1300mm-59.csv` (1 dòng, 18 cột đúng format plan v5, UTF-8 không BOM)
 - `dm-may-cha-nham-thung-1300mm-59-preview.html`
 - `brief.md` (file này)
