@@ -56,3 +56,6 @@ Crawl live: **14/12/2026 ~08:52 (Asia/Bangkok)**, HTTP 200 cả 4 trang đích. 
 - Chọn cách A hay B ở mục 5.3 cho hai danh mục.
 - Đề xuất sẵn trong plan v5 về cập nhật danh sách model trong ShortContentNew của panel saw theo listing hiện tại — ngoài phạm vi gói 3, chưa làm.
 - Bài cấu tạo khoan 6 mặt: gói này chỉ sửa meta theo yêu cầu; bài hiện chưa có FAQ schema (kiểm tra live: không có FAQPage) — bổ sung FAQ cho bài này cần chỉ đạo riêng nếu anh muốn.
+
+
+> Cập nhật 15/12/2026: đã bổ sung lớp từ khóa ngành "chế biến gỗ" theo chuẩn viết mới (chi tiết vị trí sửa trong brief đợt bổ sung 8 dòng). CSV + preview trong gói này là bản mới nhất để đăng CMS.

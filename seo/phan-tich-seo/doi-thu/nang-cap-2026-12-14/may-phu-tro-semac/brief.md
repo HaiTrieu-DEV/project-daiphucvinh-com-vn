@@ -100,3 +100,12 @@ Meta mới trang sản phẩm:
 - [ ] Sau đăng: mở live kiểm tra FAQ 8/8 danh mục, 7/7 sản phẩm, link danh mục ↔
       sản phẩm bấm được, meta hiển thị đúng độ dài.
 - [ ] Trả lời mục chờ xác nhận 1–3 để quyết định mở chủ đề riêng hay giữ nguyên.
+
+
+> Cập nhật 15/12/2026: đã bổ sung lớp từ khóa ngành "chế biến gỗ" theo chuẩn viết mới (chi tiết vị trí sửa trong brief đợt bổ sung 8 dòng). CSV + preview trong gói này là bản mới nhất để đăng CMS.
+
+
+> Cập nhật 15/12/2026: đã bổ sung lớp từ khóa ngành "chế biến gỗ" theo chuẩn viết mới (chi tiết vị trí sửa trong brief đợt bổ sung 8 dòng). CSV + preview trong gói này là bản mới nhất để đăng CMS.
+
+
+> Cập nhật 15/12/2026: đã bổ sung lớp từ khóa ngành "chế biến gỗ" theo chuẩn viết mới (chi tiết vị trí sửa trong brief đợt bổ sung 8 dòng). CSV + preview trong gói này là bản mới nhất để đăng CMS.
