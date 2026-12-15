@@ -30,3 +30,22 @@ Biến thể dùng: xưởng chế biến gỗ (×3 mới), nhà máy chế bi�
 ## Kiểm chứng
 
 Đếm lại bằng Python sau khi ghi (đọc lại CSV, UTF-8 không BOM): cụm ngành 7 lần, 4.326 từ khớp cột "Số từ biên tập hiện tại"; 8/8 câu hỏi + đáp án trong SchemaNew xuất hiện nguyên văn trong văn bản hiển thị; MetaDescription không đổi; 0 inline style; id H2 và href TOC không đổi, không link gãy/trùng; 2 bảng nguyên văn; các cột khác ngoài 3 cột được phép sửa không đổi.
+
+## Rà soát giảm dấu hiệu văn phong AI (15/12/2026)
+
+Viết lại 14 câu chứa gạch dài chèn giải thích (15 dấu —, gồm 1 cặp gạch chèn ngoặc) bằng dấu hai chấm, dấu phẩy, ngoặc đơn hoặc tách câu; giữ nguyên ý, dữ kiện và thông số. Ví dụ: cặp "khâu khoan — vốn là điểm nghẽn của xưởng chế biến gỗ chuyên ghế —" thành ngoặc đơn; hai định nghĩa phân loại theo công năng dùng dấu hai chấm sau cụm in đậm; các câu giải thích dài (nguyên lý bọ eke, tải khoan, lỗi lệch lỗ, tuổi thọ mũi khoan) tách thành câu riêng. Câu FAQ "…khung tủ — đặc biệt ở các vị trí…" đổi sang dấu phẩy và đồng bộ nguyên văn sang `SchemaNew`.
+
+| Chỉ số | Trước | Sau |
+|---|---|---|
+| Điểm dấu hiệu văn phong AI | 9,5 | 2,0 |
+| Gạch dài — trong ContentNew | 22 lần | 7 lần |
+| In đậm | 19 thẻ (4,4/1.000 từ) | 19 thẻ (4,4/1.000 từ), không đổi |
+| Số từ ContentNew | 4.326 | 4.321 (−5) |
+| Cụm "chế biến gỗ" | 7 lần | 7 lần |
+| FAQ hiển thị == SchemaNew | 8 == 8 | 8 == 8 |
+
+7 gạch dài còn lại đều có lý do giữ: 2 gạch sau tên model WM-2T2A/FC-3WD trong bảng cấu hình, 1 gạch trong hộp CTA giữa bài, 4 gạch nhấn ý cuối câu đọc tự nhiên. Không đổi meta (155 ký tự), TOC anchor, 2 bảng, CTA, thông số; không thêm từ sáo (vẫn 1 lần "không thể thiếu" có sẵn). CSV UTF-8 không BOM, 18 cột.
+
+Đồng bộ: dòng tương ứng trong `8-dong-da-bo-sung.csv`, gói `dm-may-khoan-ban-ghe-115.csv` + preview HTML trong `nang-cap-doi-thu-2026-12-14/may-phu-tro-semac/` (ContentNew mới xuất hiện nguyên văn đúng 1 lần trong preview; schema trong preview cũng khớp SchemaNew, gồm sửa câu FAQ còn sót bản cũ "nhiều dòng sản phẩm trong cùng xưởng").
+
+Kiểm chứng: `kiem-tra-goi-danh-muc.py` trên file rows cho 0 FAIL (9 PASS, 1 WARN cũ về khối trả lời đầu H2 tiêu đề/FAQ, ngoài phạm vi rà soát này), điểm AI 2,0.

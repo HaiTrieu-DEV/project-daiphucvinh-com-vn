@@ -30,3 +30,13 @@ Hai lần có sẵn giữ nguyên: "máy chế biến gỗ" (anchor link `/san-p
 - Bảng thông số `fv-spec` không đổi (đối chiếu nguyên văn trước/sau khi sửa).
 - Khối trả lời đầu mỗi H2 không bị phá: các sửa đổi nằm ở mở đầu bài, cuối đoạn triển khai ứng dụng, câu bố trí mặt bằng và FAQ.
 - CSV: 18 cột, 1 dòng dữ liệu, UTF-8 không BOM; cột "Số từ biên tập hiện tại" cập nhật 3354.
+
+## Rà soát giảm dấu hiệu văn phong AI — 15/12/2026
+
+Vấn đề: điểm AI baseline 9,1 (ngưỡng WARN 10), gạch dài — 21 lần trong ContentNew, từ sáo "vượt trội" 1 lần.
+
+Cách sửa: viết lại 19 câu gạch dài chèn giải thích bằng tách câu, dấu phẩy, ngoặc đơn hoặc hai chấm (mở đầu, nguyên lý con lăn/dao xoắn, cấu hình WM-450ARD, câu dẫn + chú thích video, 2 chú thích ảnh bàn giao, ứng dụng theo loại xưởng, tiêu chí chọn khổ/hút bụi, so sánh bào cuốn, checklist khổ bào, lỗi sụt đầu/trượt phôi và 2 câu FAQ). "Năng suất vượt trội" đổi thành "năng suất cao hơn hẳn". Gạch dài ở ShortContentNew cũng đổi thành dấu phẩy. Giữ 2 gạch dài: tiêu đề H2 đầu (khớp MetaTitle) và CTA cuối FAQ (nguyên mẫu, không đổi CTA).
+
+Không đổi: thông số/bảng fv-spec, MetaTitle/MetaKeyword/MetaDescription (152 ký tự), TOC anchor 12/12, CTA, cấu trúc H2. Sửa chữ 2 câu FAQ đã đồng bộ nguyên văn sang SchemaNew (8/8 khớp). Cụm "chế biến gỗ" giữ 6 lần trong văn bản hiển thị.
+
+Kết quả kiểm chứng (`kiem-tra-goi-danh-muc.py`): 0 FAIL, 9 PASS, 1 WARN (khối trả lời đầu H2 dài sẵn theo cấu trúc bài, chấp nhận như brief giao). Điểm AI 9,1 → 0,0; gạch dài 21 → 2; từ sáo 1 → 0; in đậm 27 thẻ (8,1/1.000 từ, không đổi); số từ 3.354 → 3.350 (cột "Số từ biên tập hiện tại" cập nhật 3350). Đã đồng bộ dòng tương ứng trong `8-dong-da-bo-sung.csv` và gói zip `dm-may-bao-2-mat-33-lam-moi-2026-12-07.zip` (CSV + preview HTML chứa ContentNew mới đúng 1 lần + brief).
