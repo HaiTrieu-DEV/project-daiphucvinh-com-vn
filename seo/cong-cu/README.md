@@ -113,3 +113,8 @@ Cách trích đúng:
    thiếu là sai — ghi rõ nguồn trích (HTML gốc vs bản trích text) trong kiểm
    kê. FAQ trên trang SP không phải nguồn thông số chuẩn (có FAQ sai bản
    chất/mâu thuẫn bảng); bảng thông số + đặc điểm nổi bật mới là chuẩn.
+
+## Quy ước sitemap daiphucvinh.com.vn (Hải Triều cập nhật 17/12/2026)
+- URL có `changefreq` + `priority` = **danh mục** (gồm trang chủ + danh mục gốc + `/san-pham/<slug>/`).
+- URL có `lastmod` = **chi tiết sản phẩm và tin tức**.
+- Kiểm chứng 17/12/2026: 1.983 URL — 132 danh mục (113 `/san-pham/` + 19 gốc), 1.851 chi tiết/tin, không URL nào có cả hai nhóm thẻ. Dùng quy ước này để phân loại URL khi crawl/kiểm kê thay vì suy từ slug.
