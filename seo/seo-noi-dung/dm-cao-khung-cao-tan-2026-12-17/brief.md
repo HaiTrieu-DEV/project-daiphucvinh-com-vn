@@ -19,7 +19,7 @@ Chuẩn viết: seo-knowledge-base `seo-noi-dung/chuan-viet-noi-dung-danh-muc-va
 
 ## Fan-out đã phủ
 
-Định nghĩa ghép/ép khung cao tần (H2 đầu + FAQ 1), nguyên lý gia nhiệt, phân loại theo cấu hình, ứng dụng khung cửa/khung tranh/hộc kéo/cabinet, cách chọn theo khổ và sản lượng, thông số chính, so sánh cảo thủy lực, lỗi thường gặp, khổ tối đa (FAQ 2), loại keo (FAQ 3), thời gian chu kỳ (FAQ 4), chọn khổ cho khung cửa (FAQ 5), giá (FAQ 7), bảo hành (FAQ 8).
+Định nghĩa ghép/ép khung cao tần (H2 đầu + FAQ 1), nguyên lý gia nhiệt, phân loại theo cấu hình, ứng dụng khung cửa/cánh tủ/khung tranh/khung ảnh/hộc kéo/cabinet, từ khóa phụ đồng nghĩa máy cảo lắp ráp khung cao tần (H2 định nghĩa + FAQ 1), cách chọn theo khổ và sản lượng, thông số chính, so sánh cảo thủy lực, lỗi thường gặp, khổ tối đa (FAQ 2), loại keo (FAQ 3), thời gian chu kỳ (FAQ 4), chọn khổ cho khung cửa (FAQ 5), giá (FAQ 7), bảo hành (FAQ 8).
 
 ## Đã xác nhận 17/12/2026 (Hải Triều chốt, đã áp vào gói)
 
@@ -36,4 +36,12 @@ Chuẩn viết: seo-knowledge-base `seo-noi-dung/chuan-viet-noi-dung-danh-muc-va
 
 ## Kiểm chứng
 
-Sau cập nhật 17/12/2026: script cổng `kiem-tra-goi-danh-muc.py` 10 PASS, 0 WARN, 0 FAIL — FAQ 8==8 khớp từng câu, CTA cuối FAQ đạt, meta 154 ký tự, TOC 11/11, inline style 0, cụm ngành "chế biến gỗ" 5 lần, khối trả lời đầu H2 đạt, token showroom 1 lần, điểm dấu hiệu AI 0,0, bài 3.466 từ, CSV 18 cột UTF-8 không BOM. Mọi thông số trong bài đối chiếu với bảng thông số/đặc điểm nổi bật trang chi tiết 12 model; link/ảnh nội bộ kiểm HEAD 200 (xem báo cáo bàn giao). Preview chứa nguyên văn ContentNew.
+Sau cập nhật 17/12/2026: script cổng `kiem-tra-goi-danh-muc.py` 10 PASS, 0 WARN, 0 FAIL — FAQ 8==8 khớp từng câu, CTA cuối FAQ đạt, meta 154 ký tự, TOC 11/11, inline style 0, cụm ngành "chế biến gỗ" 5 lần, khối trả lời đầu H2 đạt, token showroom 1 lần, điểm dấu hiệu AI 0,0, bài 3.542 từ, CSV 18 cột UTF-8 không BOM. Mọi thông số trong bài đối chiếu với bảng thông số/đặc điểm nổi bật trang chi tiết 12 model; link/ảnh nội bộ kiểm HEAD 200 (xem báo cáo bàn giao). Preview chứa nguyên văn ContentNew.
+
+## Bổ sung từ khóa phụ 17/12/2026 (Hải Triều duyệt trước khi đăng)
+
+- Thêm từ khóa phụ đồng nghĩa thứ ba **"máy cảo lắp ráp khung cao tần"** trên cùng trang (không tách trang, không thay hai từ khóa chính): cụm nguyên văn vào H2 định nghĩa "Máy Ghép Khung Cao Tần, Máy Cảo Lắp Ráp Khung Cao Tần Là Gì?" (giữ id/anchor cũ, TOC cập nhật chữ) và FAQ 1 (câu hỏi + đáp án, hiển thị == SchemaNew, vẫn 8 câu). MetaKeyword nâng cụm cũ thành nguyên văn và thêm biến thể **"máy ráp khung cao tần"**; cột từ khóa phụ gợi ý cập nhật tương ứng.
+- Căn cứ đối thủ dùng thật (kiểm SERP 17/12/2026): Long Phát CNC có trang "Máy cảo lắp ráp khung cao tần hộc kéo", Song Hỷ bán "Máy cảo lắp ráp khung cao tần 2800MM", cụm Quốc Duy (mayghepgocaotan.com) dùng biến thể "máy ráp khung cao tần" trên nhiều trang sản phẩm. URL đích `/he-thong-cao-lap-rap-khung-cao-tan` đã chứa cụm này.
+- Mục ứng dụng bổ sung **cánh tủ** (cánh tủ bếp, cánh tủ quần áo) và **khung ảnh** bên cạnh khung cửa, khung tranh, hộc/ngăn kéo, cabinet.
+- Ranh giới ghép ván giữ rõ ở mục định nghĩa: ghép thanh thành tấm ván thuộc dòng máy ghép tấm cao tần (link trang ghép tấm), dòng cảo khung ghép thanh thành khung — bài không nhận ứng dụng tạo ván.
+- Kiểm chứng sau bổ sung: script cổng 10 PASS, 0 WARN, 0 FAIL; bài 3.542 từ; cụm nguyên văn "máy cảo lắp ráp khung cao tần" 6 lần trong ContentNew; cụm ngành "chế biến gỗ" 5 lần; điểm AI 0,0; meta 154 ký tự; TOC 11/11; preview chứa nguyên văn ContentNew mới.
