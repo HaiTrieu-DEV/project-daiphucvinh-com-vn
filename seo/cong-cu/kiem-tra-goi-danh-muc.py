@@ -364,6 +364,45 @@ def doan_dau_sau_h2(root):
     return ket_qua
 
 
+MO_DAU_MO_HO = ("đây là", "đây chính là", "nó ", "điều này", "việc này",
+                 "chúng ", "họ ", "cái này", "thứ này")
+
+
+def kiem_doan_trich_doc_lap(kq, root):
+    """WARN khi đoạn đầu H2 mở đầu đại từ chỉ định mơ hồ (mục 3.5, 20/12)."""
+    van_de = []
+    trang_thai = {"h2": None, "xong": True}
+
+    def duyet(node, bo_qua):
+        for child in node.children:
+            if not isinstance(child, Node):
+                continue
+            if child.tag == "h2":
+                trang_thai["h2"] = chuan_hoa(child.text())
+                trang_thai["xong"] = False
+                continue
+            skip = bo_qua or child.tag in ("table", "script", "style") \
+                or "fv-toc" in child.classes()
+            if (child.tag == "p" and not skip
+                    and trang_thai["h2"] is not None
+                    and not trang_thai["xong"]):
+                text = chuan_hoa(child.text()).lower()
+                if text.startswith(MO_DAU_MO_HO):
+                    van_de.append(trang_thai["h2"])
+                trang_thai["xong"] = True
+                continue
+            duyet(child, skip)
+
+    duyet(root, False)
+    if van_de:
+        kq.them("WARN", "Đoạn trích đứng độc lập",
+                "đoạn đầu H2 mở đầu đại từ mơ hồ, kiểm tay danh từ neo: "
+                + "; ".join(van_de))
+    else:
+        kq.them("PASS", "Đoạn trích đứng độc lập",
+                "không đoạn đầu H2 nào mở đầu đại từ chỉ định mơ hồ")
+
+
 def _dem_cum(van_ban_thuong, cac_cum):
     """[(cụm, số lần)] chỉ cụm xuất hiện, đếm không phân biệt hoa thường."""
     ket_qua = []
@@ -497,6 +536,7 @@ def kiem_goi(path, tu_khoa_nganh, nguong_toi_thieu, nguong_diem_ai=10):
             f"{TOKEN_SHOWROOM} xuất hiện {so_token} lần trong ContentNew "
             "(cần đúng 1)")
 
+    kiem_doan_trich_doc_lap(kq, root)
     kiem_dau_hieu_ai(kq, root, content, nguong_diem_ai)
     return kq
 
