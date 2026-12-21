@@ -1,0 +1,291 @@
+# C1 — Gói làm mới Top 6 máy CNC nesting (bài 2021 → 2026)
+
+- Ngày soạn: 21/12/2026. Trạng thái: gói dán sẵn sàng để Hải Triều duyệt. Chưa sửa live, chưa đăng bài, chưa push GitHub.
+- Bài cũ: https://daiphucvinh.com.vn/tin-tuc-su-kien/top-6-may-cnc-nesting-dang-dau-tu-nhat-2021.html (crawl raw HTML 21/12/2026, HTTP 200, canonical trỏ chính nó, NewsArticle datePublished/dateModified 4/1/2021, không FAQ hiển thị, không FAQPage riêng cho bài).
+- Kỷ luật freshness: năm 2026 chỉ đưa vào title/meta vì nội dung sửa thực chất (đổi 3/6 model, cập nhật thông số theo trang sản phẩm live, thêm bảng so sánh, bảng chọn theo tình huống, FAQ 8 câu khớp schema). Sau khi đăng mới cập nhật ngày hiển thị/lastmod theo lần sửa thật này.
+
+## 1. Tóm tắt thay đổi so với bài cũ
+
+| Hạng mục | Bài cũ 2021 | Gói mới 2026 |
+|---|---|---|
+| Title/H1 | TOP 6 MÁY CNC NESTING ĐÁNG ĐẦU TƯ NHẤT 2021 | Top 6 Máy CNC Nesting Đáng Đầu Tư Nhất 2026 Theo Tình Huống Xưởng |
+| Meta description | "Top 6 loại máy cnc nesting đáng đầu tư nhất 2021 , bài viết này chia sẽ..." | 157 ký tự, nêu 6 model và lợi ích so sánh |
+| Danh sách | MK4, HT-R4, PRO-1A, HT-R4F, PRO-R4F, PRO-R1V9F (toàn máy ván công nghiệp) | MK4, HT-R1M, PRO-R4F, PRO-R1V9F (ván công nghiệp) + WM-2060AI-R2D, WM-0630AI-R2D (AI lọng gỗ tự nhiên) |
+| Dữ kiện hết hạn đã gỡ | Khung năm 2021; HT-R4F đã ngừng kinh doanh; PRO-1A đã đổi mã PRO-R1AF; thông số linh kiện HT-R4 trong bài cũ (Syntec, Schneider, Eurovac khô) không khớp trang sản phẩm live (Weihong, Leadshine 750W, HONTI, hút nước 7,5 kW); địa chỉ/hotline chi nhánh cũ trong thân bài | Thông số lấy lại từ pane `#tabs-desc1`/`#tabs-tskt` trang sản phẩm live 21/12/2026; hotline qua CTA Fancybox nguyên mẫu + token `[HE_THONG_SHOWROOM]` đúng 1 lần |
+| Cấu trúc | H2/H3 lẫn cấp, link sản phẩm dạng URL trần, không TOC anchor, không bảng, không FAQ | H2 tiêu đề đầu, TOC `fv-toc` 13 anchor khớp id, bảng so sánh thường, bảng `fv-spec`, bảng chọn theo tình huống đa điều kiện, CTA giữa bài + CTA cuối FAQ, FAQ hiển thị 8 câu khớp FAQPage schema 1:1 |
+| Ảnh | Ảnh bìa cũ 2021 | 6 ảnh og:image trang sản phẩm, HTTP 200, đã nhìn kiểm tra nhãn model trên thân máy khớp từng model |
+| Slug | top-6-may-cnc-nesting-dang-dau-tu-nhat-2021 | Giữ nguyên slug cũ (xem mục Chờ xác nhận về hậu tố 2021 trong slug) |
+
+Khối dữ kiện riêng của bài: bảng so sánh 6 model + bảng `fv-spec` tổng hợp từ trang sản phẩm thật của chính Đại Phúc Vinh, kèm ghi rõ hạng mục chưa công bố (PRO-R1V9F, WM-0630AI-R2D) thay vì suy số.
+
+## 2. Phân vai từ khóa (cannibalization)
+
+| Trang | Từ khóa chính giữ | Vai trò |
+|---|---|---|
+| Danh mục https://daiphucvinh.com.vn/san-pham/may-cnc-nesting/ (93 sản phẩm trên menu, title "Máy CNC Nesting: Cắt, Khoan, Xẻ Rãnh Ván Công Nghiệp Tự Động") | máy cnc nesting | Lưới sản phẩm + định nghĩa + thông số tổng hợp của danh mục |
+| Landing https://daiphucvinh.com.vn/may-cnc-ai-nesting | máy cnc ai nesting | Giới thiệu dòng AI, lưới model AI |
+| Landing https://daiphucvinh.com.vn/may-cnc-nesting-1-2-3-4-dau | máy cnc nesting 1 2 3 4 đầu | Phân loại theo số đầu |
+| Bài C1 này | top máy cnc nesting đáng đầu tư | Góc chọn mua: so 6 model theo tình huống xưởng, dẫn link về danh mục (anchor "máy CNC nesting"), landing AI và từng trang sản phẩm; không giành từ khóa chính của danh mục |
+
+Từ khóa phụ bài C1: máy cnc nesting nào tốt; nên mua máy cnc nesting nào; máy cnc nesting 4 đầu; máy cnc nesting 1 đầu thay dao tự động; máy cnc ai nesting. Cụm ngành "chế biến gỗ" xuất hiện 7 lần dạng biến thể tự nhiên trong Content.
+
+## 3. Danh sách model mới (truy vết trang sản phẩm live 21/12/2026)
+
+Mọi thông số dưới đây lấy từ raw HTML pane `#tabs-desc1` (mã, bảo hành, giá, đặc điểm nổi bật) và `#tabs-tskt` (bảng thông số). Giá bán cả 6 model đều "Liên hệ", bảo hành đều 12 tháng trên trang sản phẩm.
+
+| # | Model | Vai trong top 6 | Thông số chính đã truy vết | Trang sản phẩm | Ảnh og:image (HTTP 200, nhãn model trên thân máy khớp) |
+|---|---|---|---|---|---|
+| 1 | MK4 | 4 đầu cơ bản, xưởng mới đầu tư | 1220x2440 mm, Z 200, dịch chuyển 40 m/phút, cắt tối đa 20 m/phút, 6 kW x 4, 18.000 vòng/phút, hút 7,5 kW bơm nước, driver Leisai, con lăn đè phôi | https://daiphucvinh.com.vn/san-pham/may-cnc-nesting-4-dau-mk4.html | https://daiphucvinh.com.vn/images/pro/may-cnc-nesting-4-dau-mk4_10391.jpg?v=8512 |
+| 2 | HT-R1M | 1 đầu ATC gọn, ván dài 2800 mm | 1250x2800 mm, Z 200, dịch chuyển 60, cắt tối đa 25 m/phút, 9 kW thay dao 12 mẫu, LNC Đài Loan, máy 4200x2300x2550 mm, ~2500 kg, tổng 26 kW | https://daiphucvinh.com.vn/may-phay-cnc-nesting-1-dau-thay-dao-tu-dong-ht-r1m | https://daiphucvinh.com.vn/images/pro/may-phay-cnc-nesting-1-dau-thay-dao-tu-dong-ht-r1m_52333.jpg?v=2073 |
+| 3 | PRO-R4F | 4 đầu full line tải nặng | 1300x2500 mm, Z 260, X/Y 80 m/phút, cắt tối đa 20, 6 kW x 4, bàn nâng thủy lực + băng tải, hút khô 250CBM, lắp đặt 9800x2600x2550 mm, 3,2 tấn | https://daiphucvinh.com.vn/san-pham/may-cnc-nesting-4-dau-full-line-tai-nang-cao-cap-pro-r4f.html | https://daiphucvinh.com.vn/images/pro/may-cnc-nesting-4-dau-full-line-tai-nang-cao-cap-pro-r4f_7292.jpg?v=9841 |
+| 4 | PRO-R1V9F | 1 đầu ATC + cụm khoan 9 mũi full line | Router 9 kW thay dao 12 mẫu, khoan đứng 9 mũi, bàn nâng + băng tải, hút khô 250CBM, Syntec; bảng thông số chưa điền khổ/tốc độ | https://daiphucvinh.com.vn/san-pham/may-cnc-nesting-full-line-thay-dao-tu-dong-router-chum-khoan-707.html | https://daiphucvinh.com.vn/images/pro/may-cnc-nesting-full-line-thay-dao-tu-dong-router-chum-khoan-707_145.jpg?v=3675 |
+| 5 | WM-2060AI-R2D | AI lọng gỗ tự nhiên, 2 bàn độc lập | Bàn 800x2000 mm x 2, phôi dày tối đa 30 mm, cắt 0-10 m/phút, motor 9 kW x 2, camera quét khuyết tật, tổng 30 kW 3 pha 380V, 7000x1900x2350 mm, 4000 kg | https://daiphucvinh.com.vn/may-phay-long-cnc-nesting-2-ban-kep-cong-nghe-ai-wm-2060ai-r2d | https://daiphucvinh.com.vn/images/pro/may-phay-long-cnc-nesting-2-ban-kep-cong-nghe-ai-wm-2060ai-r2d_52432.jpg?v=4998 |
+| 6 | WM-0630AI-R2D | AI lọng, 1 quét + 2 cắt độc lập | 1 máy quét AI, 2 máy cắt CNC độc lập, mũi cắt 6-8 mm; bảng thông số chưa điền khổ/tốc độ/công suất/trọng lượng | https://daiphucvinh.com.vn/may-cnc-nesting-long-ai-2-ban-kep-wm-0630ai-r2d | https://daiphucvinh.com.vn/images/pro/may-cnc-nesting-long-ai-2-ban-kep-wm-0630ai-r2d_52452.jpg?v=6572 |
+
+## 4. Model cũ bị loại và lý do kiểm chứng bằng crawl 21/12/2026
+
+Cả 6 URL sản phẩm trong bài cũ đều trả HTTP 200 ngày 21/12/2026, không có 404/410. Loại khỏi danh sách vì lý do dưới đây, không suy đoán ngừng bán trừ trường hợp trang sản phẩm ghi rõ:
+
+| Model cũ | URL cũ | Trạng thái live | Lý do loại khỏi top 6 mới |
+|---|---|---|---|
+| HT-R4 | https://daiphucvinh.com.vn/san-pham/may-cnc-nesting-4-dau-cat-khoan-van-ht-r4.html | 200, mã HT-R4, bảo hành 12 tháng, 1300x2500 mm, 6 kW x 4, Weihong/Leadshine | Vẫn đang bán. Trùng vai 4 đầu cấu hình thường với MK4; nhường chỗ cho vai khoan chùm PRO-R1V9F và hai máy AI lọng. Linh kiện trong bài cũ cũng đã lệch live |
+| PRO-1A | https://daiphucvinh.com.vn/san-pham/may-cnc-router-1-dau-thay-dao-tu-dong.html | 200, mã hiện tại PRO-R1AF, bảo hành 12 tháng, 1300x2500 mm, 9 kW thay dao 12 mẫu, full line lắp đặt 9800 mm | Vẫn đang bán nhưng đã đổi mã PRO-1A thành PRO-R1AF. Trùng vai 1 đầu ATC full line với PRO-R1V9F; vai 1 đầu gọn giao HT-R1M khổ dài 2800 mm |
+| HT-R4F | https://daiphucvinh.com.vn/san-pham/may-cnc-nesting-4-dau-nho-gon-gia-cong-van.html | 200, mã HT-R4F, trường bảo hành ghi "Ngừng KD" | Ngừng kinh doanh theo chính trang sản phẩm, loại bắt buộc. Vai 4 đầu full line giao PRO-R4F |
+
+Giữ lại từ danh sách cũ: MK4, PRO-R4F, PRO-R1V9F (mã PRO-R1V9F vẫn khớp trường mã sản phẩm dù H1 trang đã đổi thành "MÁY CNC NESTING IN TEM CAO TỐC - CÔNG NGHỆ 4.0").
+
+## 5. Gói dán đủ 10 cột
+
+### Slug
+```
+top-6-may-cnc-nesting-dang-dau-tu-nhat-2021
+```
+
+### Từ khóa chính
+```
+top máy cnc nesting đáng đầu tư
+```
+
+### Từ khóa phụ
+```
+máy cnc nesting nào tốt, nên mua máy cnc nesting nào, máy cnc nesting 4 đầu, máy cnc nesting 1 đầu thay dao tự động, máy cnc ai nesting, máy cnc nesting full line
+```
+
+### Tiêu đề
+```
+Top 6 Máy CNC Nesting Đáng Đầu Tư Nhất 2026 Theo Tình Huống Xưởng
+```
+
+### ShortContent
+```html
+<p><strong>Top máy CNC nesting đáng đầu tư</strong> năm 2026 gồm bốn cấu hình cắt khoan ván công nghiệp cho xưởng nội thất và hai máy AI lọng cho phôi gỗ tự nhiên có khuyết tật. Bài viết so sánh khổ làm việc, số đầu cắt, thay dao tự động và mức tự động nạp phôi của từng model để chủ xưởng chế biến gỗ chọn theo vật liệu, sản lượng và diện tích mặt bằng thực tế.</p>
+```
+
+### Content
+```html
+<div class="dDescP">
+<h2>Top 6 Máy CNC Nesting Đáng Đầu Tư Nhất 2026 Theo Tình Huống Xưởng</h2>
+<p>Top máy CNC nesting đáng đầu tư năm 2026 tại Đại Phúc Vinh CNC gồm MK4, HT-R1M, PRO-R4F, PRO-R1V9F cho ván công nghiệp và WM-2060AI-R2D, WM-0630AI-R2D cho phôi gỗ tự nhiên. Sáu model khác nhau ở đầu cắt, khổ làm việc, thay dao và nạp phôi, nên chọn đúng phải bắt đầu từ vật liệu của xưởng.</p>
+<div class="fv-toc"><p><strong>Trong bài viết này:</strong></p><ul>
+<li><a href="#may-cnc-nesting-la-gi-va-top-6-nay-chon-theo-tieu-chi-nao">Máy CNC nesting là gì và top 6 này chọn theo tiêu chí nào?</a></li>
+<li><a href="#bang-so-sanh-nhanh-6-may-cnc-nesting-dang-dau-tu">Bảng so sánh nhanh 6 máy CNC nesting đáng đầu tư</a></li>
+<li><a href="#may-cnc-nesting-4-dau-mk4-cho-xuong-moi-dau-tu">Máy CNC nesting 4 đầu MK4 cho xưởng mới đầu tư</a></li>
+<li><a href="#may-cnc-nesting-1-dau-thay-dao-tu-dong-ht-r1m">Máy CNC nesting 1 đầu thay dao tự động HT-R1M</a></li>
+<li><a href="#may-cnc-nesting-4-dau-full-line-pro-r4f">Máy CNC nesting 4 đầu full line PRO-R4F</a></li>
+<li><a href="#may-cnc-nesting-pro-r1v9f-1-dau-thay-dao-va-cum-khoan-9-mui">Máy CNC nesting PRO-R1V9F: 1 đầu thay dao và cụm khoan 9 mũi</a></li>
+<li><a href="#may-phay-long-cnc-nesting-ai-wm-2060ai-r2d-2-ban-kep">Máy phay lọng CNC nesting AI WM-2060AI-R2D 2 bàn kép</a></li>
+<li><a href="#may-cnc-nesting-long-ai-wm-0630ai-r2d-2-ban-kep">Máy CNC nesting lọng AI WM-0630AI-R2D 2 bàn kép</a></li>
+<li><a href="#chon-may-cnc-nesting-theo-tinh-huong-xuong">Chọn máy CNC nesting theo tình huống xưởng</a></li>
+<li><a href="#thong-so-ky-thuat-chinh-cua-6-may-cnc-nesting">Thông số kỹ thuật chính của 6 máy CNC nesting</a></li>
+<li><a href="#loi-thuong-gap-khi-chon-may-cnc-nesting">Lỗi thường gặp khi chọn máy CNC nesting</a></li>
+<li><a href="#he-thong-showroom-dai-phuc-vinh-cnc-tren-toan-quoc">Hệ thống showroom Đại Phúc Vinh CNC trên toàn quốc</a></li>
+<li><a href="#cau-hoi-thuong-gap-ve-top-may-cnc-nesting-dang-dau-tu">Câu hỏi thường gặp về top máy CNC nesting đáng đầu tư</a></li>
+</ul></div>
+<h2 id="may-cnc-nesting-la-gi-va-top-6-nay-chon-theo-tieu-chi-nao">Máy CNC nesting là gì và top 6 này chọn theo tiêu chí nào?</h2>
+<p>Máy CNC nesting là máy gia công tấm ván tự động theo file thiết kế: phần mềm sắp xếp chi tiết trên ván, xuất file gia công và tem nhãn, máy cắt, khoan, phay theo bản vẽ. Trong chế biến gỗ nội thất, nesting thay khâu cắt thủ công bằng cưa bàn trượt, giảm sai lệch chi tiết tủ.</p>
+<p>Bài viết này là góc chọn mua, không thay trang danh mục. Anh/chị muốn xem toàn bộ lưới máy đang bán, khổ làm việc và cấu hình cắt khoan ván công nghiệp thì vào danh mục <a href="https://daiphucvinh.com.vn/san-pham/may-cnc-nesting/">máy CNC nesting</a>; muốn tìm hiểu riêng dòng quét AI thì xem trang <a href="https://daiphucvinh.com.vn/may-cnc-ai-nesting">máy CNC AI nesting</a>. Sáu model dưới đây được chọn vì mỗi model giữ một vai khác nhau:</p>
+<ul>
+<li>Bốn máy cắt khoan ván công nghiệp: MK4 cấu hình cơ bản, HT-R1M một đầu thay dao tự động gọn, PRO-R4F bốn đầu full line, PRO-R1V9F một đầu thay dao kèm cụm khoan 9 mũi full line.</li>
+<li>Hai máy AI lọng cho phôi gỗ tự nhiên: WM-2060AI-R2D và WM-0630AI-R2D, có camera quét khuyết tật và hai bàn làm việc.</li>
+<li>Tiêu chí so sánh lấy từ trang sản phẩm thật: khổ làm việc, số đầu cắt, công suất router, tốc độ cắt, thay dao, hệ thống nạp phôi, bảo hành 12 tháng. Giá bán cả sáu model đều ghi liên hệ nên bài không xếp hạng theo giá.</li>
+</ul>
+<h2 id="bang-so-sanh-nhanh-6-may-cnc-nesting-dang-dau-tu">Bảng so sánh nhanh 6 máy CNC nesting đáng đầu tư</h2>
+<p>Bảng so sánh nhanh sáu máy CNC nesting dưới đây đặt cạnh nhau vật liệu, khổ làm việc, đầu cắt và nạp phôi của từng model. Xưởng chế biến gỗ ván công nghiệp nhìn bốn dòng đầu, xưởng lọng phôi gỗ tự nhiên nhìn hai dòng AI cuối bảng để khoanh đúng nhóm máy.</p>
+<table>
+<thead><tr><th>Model</th><th>Vật liệu chính</th><th>Khổ làm việc công bố</th><th>Đầu cắt</th><th>Nạp phôi</th></tr></thead>
+<tbody>
+<tr><td>MK4</td><td>Ván công nghiệp</td><td>1220x2440 mm</td><td>4 đầu router 6 kW</td><td>Cấu hình thường, con lăn đè phôi</td></tr>
+<tr><td>HT-R1M</td><td>Ván công nghiệp</td><td>1250x2800 mm</td><td>1 đầu 9 kW, thay dao tự động 12 mẫu</td><td>Cấu hình thường, không full line</td></tr>
+<tr><td>PRO-R4F</td><td>Ván công nghiệp</td><td>1300x2500 mm</td><td>4 đầu router 6 kW</td><td>Full line: bàn nâng thủy lực, băng tải ra phôi</td></tr>
+<tr><td>PRO-R1V9F</td><td>Ván công nghiệp</td><td>Chưa công bố trong bảng thông số</td><td>1 đầu 9 kW, thay dao 12 mẫu, cụm khoan 9 mũi</td><td>Full line: bàn nâng thủy lực, băng tải ra phôi</td></tr>
+<tr><td>WM-2060AI-R2D</td><td>Phôi gỗ tự nhiên, dày tối đa 30 mm</td><td>800x2000 mm x 2 bàn</td><td>Motor trục cắt 9 kW x 2</td><td>2 bàn độc lập, hút chân không, xi lanh kẹp cạnh</td></tr>
+<tr><td>WM-0630AI-R2D</td><td>Phôi gỗ tự nhiên</td><td>Chưa công bố trong bảng thông số</td><td>1 máy quét AI, 2 máy cắt CNC độc lập</td><td>2 bàn kép</td></tr>
+</tbody>
+</table>
+<h2 id="may-cnc-nesting-4-dau-mk4-cho-xuong-moi-dau-tu">Máy CNC nesting 4 đầu MK4 cho xưởng mới đầu tư</h2>
+<p>Máy CNC nesting 4 đầu MK4 hợp xưởng nội thất nhỏ mới chuyển từ cưa bàn trượt sang CNC với vốn đầu tư ban đầu cần cân nhắc. MK4 có khổ làm việc 1220x2440 mm, bốn đầu router 6 kW, cắt tối đa 20 m/phút, dịch chuyển trục 40 m/phút và con lăn đè phôi giữ ván.</p>
+<p><a href="https://daiphucvinh.com.vn/san-pham/may-cnc-nesting-4-dau-mk4.html"><img src="https://daiphucvinh.com.vn/images/pro/may-cnc-nesting-4-dau-mk4_10391.jpg?v=8512" alt="Máy CNC nesting 4 đầu MK4 cắt khoan ván công nghiệp cho xưởng nội thất"></a></p>
+<p><em>Máy CNC nesting 4 đầu MK4 với bốn đầu router và tủ điều khiển đi kèm.</em></p>
+<ul>
+<li>Hành trình Z 200 mm, tốc độ trục chính 18.000 vòng/phút, motor hút chân không 7,5 kW bơm nước, biến tần 7,5 kW.</li>
+<li>Hệ thống driver servo Leisai, phần mềm lập trình CAD/CAM được hướng dẫn chuyển giao miễn phí theo trang sản phẩm.</li>
+<li>Bốn đầu gắn sẵn dao cắt hoặc mũi khoan theo công đoạn lặp lại, xưởng không phải chờ thay dao giữa các chi tiết giống nhau.</li>
+</ul>
+<p>Giới hạn của MK4 nằm ở khổ ván 1220x2440 mm và tốc độ dịch chuyển 40 m/phút, thấp hơn các cấu hình 60 đến 80 m/phút trong bài. Xưởng thường xuyên chạy ván dài 2800 mm hoặc cần nhiều mẫu dao phay khác nhau nên cân nhắc HT-R1M ở mục sau. Xem chi tiết <a href="https://daiphucvinh.com.vn/san-pham/may-cnc-nesting-4-dau-mk4.html">máy CNC nesting 4 đầu MK4</a>.</p>
+<h2 id="may-cnc-nesting-1-dau-thay-dao-tu-dong-ht-r1m">Máy CNC nesting 1 đầu thay dao tự động HT-R1M</h2>
+<p>Máy CNC nesting 1 đầu thay dao tự động HT-R1M hợp xưởng ván công nghiệp cần cắt, khoan, phay pano bằng nhiều loại dao trên cùng tấm ván. HT-R1M có khổ 1250x2800 mm, đầu router 9 kW thay dao tự động 12 mẫu, cắt tối đa 25 m/phút, dịch chuyển trục 60 m/phút, kích thước máy 4200x2300x2550 mm.</p>
+<p><a href="https://daiphucvinh.com.vn/may-phay-cnc-nesting-1-dau-thay-dao-tu-dong-ht-r1m"><img src="https://daiphucvinh.com.vn/images/pro/may-phay-cnc-nesting-1-dau-thay-dao-tu-dong-ht-r1m_52333.jpg?v=2073" alt="Máy CNC nesting 1 đầu thay dao tự động HT-R1M phay cắt ván dài 2800 mm"></a></p>
+<p><em>Máy CNC nesting 1 đầu thay dao tự động HT-R1M, cấu hình gọn không kèm bàn nâng và băng tải full line.</em></p>
+<ul>
+<li>Hệ điều khiển trung tâm LNC Đài Loan, driver tải nặng 1,5 kW, vít xoắn TBI Đài Loan, linh kiện điện Schneider và Zhongchen theo trang sản phẩm.</li>
+<li>Hành trình Z 200 mm, tốc độ trục chính 0 đến 24.000 vòng/phút, hút chân không 7,5 kW giải nhiệt bằng nước, tổng công suất 26 kW, trọng lượng khoảng 2500 kg.</li>
+<li>Hệ thống công bố gồm thân máy router và máy tính điều khiển, không liệt kê bàn nâng thủy lực và băng tải ra phôi.</li>
+</ul>
+<p>HT-R1M đổi khả năng đổi dao linh hoạt lấy việc nạp và lấy phôi thủ công. Xưởng chạy sản lượng lớn, ván vào ra liên tục cả ca thì nên so thêm hai cấu hình full line PRO-R4F và PRO-R1V9F. Xem chi tiết <a href="https://daiphucvinh.com.vn/may-phay-cnc-nesting-1-dau-thay-dao-tu-dong-ht-r1m">máy CNC nesting HT-R1M</a>.</p>
+<h2 id="may-cnc-nesting-4-dau-full-line-pro-r4f">Máy CNC nesting 4 đầu full line PRO-R4F</h2>
+<p>Máy CNC nesting 4 đầu full line PRO-R4F hợp xưởng nội thất sản lượng lớn cần nạp ván và ra phôi tự động trong dây chuyền chế biến gỗ cabinet. PRO-R4F có khổ 1300x2500 mm, bốn đầu router 6 kW, di chuyển trục X/Y 80 m/phút, bàn nâng thủy lực, băng tải ra phôi và hút chân không khô 250CBM.</p>
+<p><a href="https://daiphucvinh.com.vn/san-pham/may-cnc-nesting-4-dau-full-line-tai-nang-cao-cap-pro-r4f.html"><img src="https://daiphucvinh.com.vn/images/pro/may-cnc-nesting-4-dau-full-line-tai-nang-cao-cap-pro-r4f_7292.jpg?v=9841" alt="Máy CNC nesting 4 đầu full line PRO-R4F với băng tải ra phôi cho xưởng cabinet"></a></p>
+<p><em>Máy CNC nesting 4 đầu full line PRO-R4F với băng tải cuốn phôi ra sau gia công.</em></p>
+<ul>
+<li>Hành trình Z 260 mm, tốc độ cắt tối đa 20 m/phút, tốc độ trục chính 0 đến 18.000 vòng/phút, tổng công suất 17,5 kW, trọng lượng máy 3,2 tấn.</li>
+<li>Kích thước lắp đặt tổng thể 9800x2600x2550 mm gồm bàn nâng và băng tải, xưởng cần đo mặt bằng theo chiều dài này trước khi chốt.</li>
+<li>Bàn nâng thủy lực tải tối đa 2 tấn, chiều cao nâng tối đa 1200 mm theo bảng thông số trang sản phẩm.</li>
+</ul>
+<p>PRO-R4F mạnh ở bốn đầu chạy các dao cố định và khâu nạp ra phôi tự động, nhưng không có thay dao tự động 12 mẫu như HT-R1M. Xưởng đổi mẫu dao phay thường xuyên cần cân nhắc điểm này. Xem chi tiết <a href="https://daiphucvinh.com.vn/san-pham/may-cnc-nesting-4-dau-full-line-tai-nang-cao-cap-pro-r4f.html">máy CNC nesting 4 đầu full line PRO-R4F</a>.</p>
+<div class="fv-faq-cta"><p class="fv-faq-cta-text">Xưởng của anh/chị đang cắt ván công nghiệp hay lọng phôi gỗ tự nhiên?<small>Cho đội ngũ kỹ sư biết khổ phôi lớn nhất, sản lượng mỗi ngày và diện tích mặt bằng, Đại Phúc Vinh CNC sẽ tư vấn đúng một trong sáu cấu hình và báo giá chi tiết theo model.</small></p><a data-fancybox="" data-modal="true" data-src="#trueModal" href="javascript:;" rel="nofollow" title="Hotline">Gọi ngay Hotline</a></div>
+<h2 id="may-cnc-nesting-pro-r1v9f-1-dau-thay-dao-va-cum-khoan-9-mui">Máy CNC nesting PRO-R1V9F: 1 đầu thay dao và cụm khoan 9 mũi</h2>
+<p>Máy CNC nesting PRO-R1V9F hợp xưởng tủ, kệ cần khoan nhiều lỗ trên mặt ván cùng lúc với cắt và phay. PRO-R1V9F gồm đầu router 9 kW thay dao tự động 12 mẫu, khoan đứng 9 mũi, bàn nâng thủy lực, băng tải ra phôi, máy tính điều khiển và hút chân không khô 250CBM.</p>
+<p><a href="https://daiphucvinh.com.vn/san-pham/may-cnc-nesting-full-line-thay-dao-tu-dong-router-chum-khoan-707.html"><img src="https://daiphucvinh.com.vn/images/pro/may-cnc-nesting-full-line-thay-dao-tu-dong-router-chum-khoan-707_145.jpg?v=3675" alt="Máy CNC nesting PRO-R1V9F 1 đầu thay dao tự động và cụm khoan 9 mũi full line"></a></p>
+<p><em>Máy CNC nesting PRO-R1V9F full line với băng tải ra phôi và cụm khoan đứng 9 mũi.</em></p>
+<ul>
+<li>Hệ servo, driver và điều khiển Syntec Đài Loan, ray trượt và nhông dẫn Đài Loan, linh kiện điện Schneider Pháp theo trang sản phẩm.</li>
+<li>Trang sản phẩm nêu máy đi cùng máy in và dán tem nhãn tự động để truy xuất chi tiết sau khi cắt, phục vụ khâu dán cạnh và lắp ráp.</li>
+<li>Bảng thông số trên trang sản phẩm hiện chưa điền giá trị khổ làm việc và tốc độ cắt, nên hai hạng mục này cần hỏi lại kỹ sư trước khi so với HT-R1M và PRO-R4F.</li>
+</ul>
+<p>PRO-R1V9F là cấu hình ván công nghiệp nhiều hạng mục nhất trong bốn máy đầu bài. Xưởng ít khoan lỗ lặp lại sẽ không dùng hết cụm khoan 9 mũi, khi đó HT-R1M gọn hơn là đủ. Xem chi tiết <a href="https://daiphucvinh.com.vn/san-pham/may-cnc-nesting-full-line-thay-dao-tu-dong-router-chum-khoan-707.html">máy CNC nesting PRO-R1V9F</a>.</p>
+<h2 id="may-phay-long-cnc-nesting-ai-wm-2060ai-r2d-2-ban-kep">Máy phay lọng CNC nesting AI WM-2060AI-R2D 2 bàn kép</h2>
+<p>Máy phay lọng CNC nesting AI WM-2060AI-R2D hợp xưởng chế biến gỗ tự nhiên cần loại bỏ mắt gỗ, vết nứt và vỏ cây khỏi phôi trước khi cắt. WM-2060AI-R2D có hai bàn độc lập 800x2000 mm, camera quét khuyết tật, phần mềm AI sắp xếp đường cắt theo bản vẽ và đánh dấu thủ công vùng loại trừ.</p>
+<p><a href="https://daiphucvinh.com.vn/may-phay-long-cnc-nesting-2-ban-kep-cong-nghe-ai-wm-2060ai-r2d"><img src="https://daiphucvinh.com.vn/images/pro/may-phay-long-cnc-nesting-2-ban-kep-cong-nghe-ai-wm-2060ai-r2d_52432.jpg?v=4998" alt="Máy phay lọng CNC nesting AI WM-2060AI-R2D 2 bàn kép quét khuyết tật gỗ tự nhiên"></a></p>
+<p><em>Máy phay lọng CNC nesting AI WM-2060AI-R2D với hai bàn làm việc độc lập trong cùng một thân máy.</em></p>
+<ul>
+<li>Độ dày phôi tối đa 30 mm, tốc độ cắt 0 đến 10 m/phút, motor trục cắt 9 kW x 2, tốc độ trục chính 24.000 vòng/phút.</li>
+<li>Bàn hút chân không kết hợp xi lanh kẹp cạnh và rulo giữ phôi, tổng công suất 30 kW điện 3 pha 380V, kích thước máy 7000x1900x2350 mm, trọng lượng 4000 kg.</li>
+<li>Hai bàn chạy độc lập đồng thời giúp một bàn gia công trong lúc bàn còn lại nạp phôi mới.</li>
+</ul>
+<p>Giới hạn cần nhớ của WM-2060AI-R2D là phôi dày tối đa 30 mm và khổ bàn 800x2000 mm mỗi bàn. Xưởng cắt tấm ván công nghiệp khổ 1220x2440 mm không dùng model này thay máy nesting cabinet. Xem chi tiết <a href="https://daiphucvinh.com.vn/may-phay-long-cnc-nesting-2-ban-kep-cong-nghe-ai-wm-2060ai-r2d">máy phay lọng CNC nesting AI WM-2060AI-R2D</a>.</p>
+<h2 id="may-cnc-nesting-long-ai-wm-0630ai-r2d-2-ban-kep">Máy CNC nesting lọng AI WM-0630AI-R2D 2 bàn kép</h2>
+<p>Máy CNC nesting lọng AI WM-0630AI-R2D hợp xưởng gỗ tự nhiên muốn tách khâu quét khuyết tật khỏi khâu cắt để hai máy cắt chạy liên tục. WM-0630AI-R2D gồm một máy quét AI, hai máy cắt CNC độc lập, hệ điều khiển CNC và mũi cắt 6 đến 8 mm theo trang sản phẩm Woodmaster.</p>
+<p><a href="https://daiphucvinh.com.vn/may-cnc-nesting-long-ai-2-ban-kep-wm-0630ai-r2d"><img src="https://daiphucvinh.com.vn/images/pro/may-cnc-nesting-long-ai-2-ban-kep-wm-0630ai-r2d_52452.jpg?v=6572" alt="Máy CNC nesting lọng AI WM-0630AI-R2D 2 bàn kép một máy quét hai máy cắt"></a></p>
+<p><em>Máy CNC nesting lọng AI WM-0630AI-R2D với một máy quét AI và hai máy cắt CNC độc lập.</em></p>
+<ul>
+<li>Cấu trúc một quét, hai cắt khác WM-2060AI-R2D ở chỗ khâu quét và khâu cắt là các máy riêng trong cùng hệ thống.</li>
+<li>Bảng thông số trên trang sản phẩm hiện chưa điền giá trị khổ làm việc, tốc độ cắt, công suất và trọng lượng, nên bài viết không suy các số này từ tên model.</li>
+<li>Bảo hành 12 tháng, giá bán liên hệ như năm model còn lại trong bài.</li>
+</ul>
+<p>Trước khi chốt WM-0630AI-R2D, xưởng cần hỏi kỹ sư khổ phôi lớn nhất, độ dày phôi tối đa và tốc độ cắt để đối chiếu với WM-2060AI-R2D đã công bố đủ các số này. Xem chi tiết <a href="https://daiphucvinh.com.vn/may-cnc-nesting-long-ai-2-ban-kep-wm-0630ai-r2d">máy CNC nesting lọng AI WM-0630AI-R2D</a>.</p>
+<h2 id="chon-may-cnc-nesting-theo-tinh-huong-xuong">Chọn máy CNC nesting theo tình huống xưởng</h2>
+<p>Chọn máy CNC nesting đúng tình huống phải ghép bốn điều kiện: quy mô xưởng, vật liệu, sản lượng mỗi ngày và ngân sách tương đối cho cấu hình thường hay full line. Bảng dưới đây trả lời các tổ hợp thường gặp trong xưởng chế biến gỗ, mỗi dòng chốt một model và điều kiện đổi lựa chọn.</p>
+<table>
+<thead><tr><th>Tình huống xưởng</th><th>Model nên xem trước</th><th>Điều kiện đổi lựa chọn</th></tr></thead>
+<tbody>
+<tr><td>Xưởng nhỏ mới đầu tư, ván công nghiệp 1220x2440 mm, sản lượng vừa, ngân sách ban đầu hạn chế</td><td>MK4</td><td>Chạy ván dài 2800 mm hoặc phay nhiều mẫu dao thì chuyển HT-R1M</td></tr>
+<tr><td>Xưởng vừa, ván dài tới 2800 mm, nhiều mẫu phay pano, mặt bằng không đủ cho full line</td><td>HT-R1M</td><td>Sản lượng tăng, nạp ra phôi liên tục cả ca thì so PRO-R4F, PRO-R1V9F</td></tr>
+<tr><td>Xưởng cabinet sản lượng lớn, dao cắt khoan cố định lặp lại, có mặt bằng dài khoảng 9,8 m</td><td>PRO-R4F</td><td>Đổi mẫu dao phay thường xuyên thì cân nhắc máy thay dao tự động</td></tr>
+<tr><td>Xưởng tủ kệ khoan nhiều lỗ mặt ván, cần tem nhãn truy xuất chi tiết, sản lượng lớn</td><td>PRO-R1V9F</td><td>Ít khoan lỗ lặp lại thì cụm khoan 9 mũi ít được dùng, HT-R1M đủ</td></tr>
+<tr><td>Xưởng gỗ tự nhiên phôi dày không quá 30 mm, nhiều mắt gỗ và vết nứt, cần hai bàn chạy song song</td><td>WM-2060AI-R2D</td><td>Phôi dày hơn 30 mm hoặc dài hơn 2000 mm thì phải hỏi cấu hình khác</td></tr>
+<tr><td>Xưởng gỗ tự nhiên muốn một máy quét phục vụ hai máy cắt độc lập</td><td>WM-0630AI-R2D</td><td>Chưa rõ khổ phôi và tốc độ cắt công bố thì chưa chốt, hỏi kỹ sư trước</td></tr>
+</tbody>
+</table>
+<p>Ngân sách trong bảng chỉ nói tương đối theo cấu hình: máy thường ít hạng mục hơn full line, máy có cụm khoan và tem nhãn nhiều hạng mục hơn máy một đầu đơn thuần. Giá thật phụ thuộc cấu hình chốt và cả sáu trang sản phẩm đều ghi liên hệ, nên xưởng không nên so giá giữa các model khi chưa cùng một danh mục hạng mục.</p>
+<h2 id="thong-so-ky-thuat-chinh-cua-6-may-cnc-nesting">Thông số kỹ thuật chính của 6 máy CNC nesting</h2>
+<p>Thông số kỹ thuật chính của sáu máy CNC nesting dưới đây tổng hợp từ trang sản phẩm của từng model, cập nhật tháng 12/2026. Hạng mục nào trang sản phẩm chưa điền giá trị thì bảng ghi chưa công bố, để xưởng chế biến gỗ biết số nào đã kiểm chứng, số nào cần hỏi lại.</p>
+<table class="fv-spec">
+<thead><tr><th>Hạng mục</th><th>MK4</th><th>HT-R1M</th><th>PRO-R4F</th><th>PRO-R1V9F</th><th>WM-2060AI-R2D</th><th>WM-0630AI-R2D</th></tr></thead>
+<tbody>
+<tr><th scope="row">Khổ làm việc</th><td>1220x2440 mm</td><td>1250x2800 mm</td><td>1300x2500 mm</td><td>Chưa công bố</td><td>800x2000 mm x 2 bàn</td><td>Chưa công bố</td></tr>
+<tr><th scope="row">Đầu cắt</th><td>4 đầu router 6 kW</td><td>1 đầu 9 kW, thay dao 12 mẫu</td><td>4 đầu router 6 kW</td><td>1 đầu 9 kW, thay dao 12 mẫu, khoan 9 mũi</td><td>Motor trục cắt 9 kW x 2</td><td>2 máy cắt CNC độc lập</td></tr>
+<tr><th scope="row">Tốc độ cắt tối đa</th><td>20 m/phút</td><td>25 m/phút</td><td>20 m/phút</td><td>Chưa công bố</td><td>0 đến 10 m/phút</td><td>Chưa công bố</td></tr>
+<tr><th scope="row">Hành trình Z hoặc độ dày phôi</th><td>Z 200 mm</td><td>Z 200 mm</td><td>Z 260 mm</td><td>Chưa công bố</td><td>Phôi dày tối đa 30 mm</td><td>Chưa công bố</td></tr>
+<tr><th scope="row">Bảo hành</th><td>12 tháng</td><td>12 tháng</td><td>12 tháng</td><td>12 tháng</td><td>12 tháng</td><td>12 tháng</td></tr>
+<tr><th scope="row">Giá bán trên trang sản phẩm</th><td>Liên hệ</td><td>Liên hệ</td><td>Liên hệ</td><td>Liên hệ</td><td>Liên hệ</td><td>Liên hệ</td></tr>
+</tbody>
+</table>
+<h3>Checklist kỹ sư trước khi chốt cấu hình</h3>
+<ul>
+<li>Đo khổ phôi lớn nhất và độ dày phôi thật của xưởng, đối chiếu khổ làm việc và hành trình Z trong bảng trên.</li>
+<li>Đo chiều dài mặt bằng lắp đặt: riêng PRO-R4F công bố 9800x2600x2550 mm cho cả hệ full line.</li>
+<li>Kiểm tra nguồn điện và khí nén: WM-2060AI-R2D tổng công suất 30 kW điện 3 pha 380V, các máy ván công nghiệp trong bài yêu cầu áp lực khí 0,6 Mpa ở những model có công bố.</li>
+<li>Liệt kê số mẫu dao dùng trong một tuần sản xuất để quyết định bốn đầu cố định hay một đầu thay dao tự động 12 mẫu.</li>
+</ul>
+<h2 id="loi-thuong-gap-khi-chon-may-cnc-nesting">Lỗi thường gặp khi chọn máy CNC nesting</h2>
+<p>Lỗi thường gặp khi chọn máy CNC nesting là mua theo số đầu cắt mà không ghép vật liệu, khổ phôi và nạp phôi của xưởng. Ba lỗi dưới đây có ngay trong sáu model của bài: nhầm AI lọng với máy ván cabinet, quên mặt bằng full line, chốt máy khi thông số còn thiếu.</p>
+<h3>Nhầm máy AI lọng với máy nesting ván công nghiệp</h3>
+<p>WM-2060AI-R2D và WM-0630AI-R2D quét khuyết tật phôi gỗ tự nhiên trên bàn 800x2000 mm hoặc hệ hai bàn kép, không cắt tấm ván 1220x2440 mm thành chi tiết tủ. Ngược lại, MK4, HT-R1M, PRO-R4F và PRO-R1V9F không quét mắt gỗ hay vết nứt trên phôi tự nhiên.</p>
+<h3>Quên mặt bằng và nhân công nạp phôi</h3>
+<p>Full line giảm nhân công nạp ra phôi nhưng cần chiều dài lắp đặt lớn, PRO-R4F công bố tới 9800 mm. Cấu hình thường như MK4 và HT-R1M gọn hơn nhưng xưởng phải bố trí người nạp ván, lấy chi tiết và dọn phôi thừa sau mỗi tấm.</p>
+<h3>Chốt máy khi thông số chưa công bố đủ</h3>
+<p>PRO-R1V9F và WM-0630AI-R2D còn thiếu giá trị khổ làm việc và tốc độ cắt trong bảng thông số trang sản phẩm. Xưởng nên yêu cầu kỹ sư xác nhận hai số này bằng văn bản trong báo giá, thay vì suy từ tên model hay từ máy cùng dòng.</p>
+<h2 id="he-thong-showroom-dai-phuc-vinh-cnc-tren-toan-quoc">Hệ thống showroom Đại Phúc Vinh CNC trên toàn quốc</h2>
+<p>Hệ thống showroom Đại Phúc Vinh CNC là nơi xưởng chế biến gỗ xem trực tiếp máy CNC nesting, mang mẫu phôi chạy thử và đối chiếu khổ làm việc trước khi đầu tư. Cả sáu model đều ghi bảo hành 12 tháng, giá bán liên hệ theo cấu hình trên trang sản phẩm.</p>
+<p>Anh/chị có thể đến trực tiếp showroom gần nhất để xem máy và trao đổi cấu hình với đội ngũ kỹ sư:</p>
+<p>[HE_THONG_SHOWROOM]</p>
+<div class="fv-faq"><h2 class="fv-faq-title" id="cau-hoi-thuong-gap-ve-top-may-cnc-nesting-dang-dau-tu">Câu hỏi thường gặp về top máy CNC nesting đáng đầu tư</h2><p class="fv-faq-sub">Phần hỏi đáp dưới đây trả lời các câu hỏi chọn mua máy CNC nesting theo số đầu cắt, khổ ván, nhu cầu khoan lỗ, vật liệu gỗ tự nhiên hay ván công nghiệp, giá bán và thời gian bảo hành của sáu model trong bài.</p><div class="accordion fv-faq-list" id="fvFaqAccordion"><div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead1"><button aria-controls="fvFaqBody1" aria-expanded="true" class="fv-faq-btn" data-target="#fvFaqBody1" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy CNC nesting 4 đầu hay 1 đầu thay dao tự động hợp xưởng nội thất hơn?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse show" data-parent="#fvFaqAccordion" id="fvFaqBody1"><div class="card-body fv-faq-body"><p>Máy CNC nesting 4 đầu như MK4 và PRO-R4F gắn sẵn bốn đầu router 6 kW, hợp xưởng cắt khoan ván theo các dao cố định lặp lại. Máy 1 đầu thay dao tự động như HT-R1M và PRO-R1V9F dùng một đầu 9 kW đổi 12 mẫu dao, hợp xưởng cần nhiều loại dao cho cắt, khoan, phay pano trên cùng tấm ván.</p></div></div></div><div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead2"><button aria-controls="fvFaqBody2" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody2" data-toggle="collapse" type="button"><span class="fv-faq-q">Xưởng nhỏ mới đầu tư nên chọn máy CNC nesting nào trong top 6?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody2"><div class="card-body fv-faq-body"><p>Xưởng nhỏ mới chuyển từ cưa bàn trượt sang CNC nên xem MK4 trước: khổ làm việc 1220x2440 mm, bốn đầu router 6 kW, tốc độ cắt tối đa 20 m/phút và con lăn đè phôi giữ ván. Nếu xưởng cần phay nhiều mẫu dao khác nhau trên ván dài tới 2800 mm, HT-R1M khổ 1250x2800 mm với thay dao tự động 12 mẫu là lựa chọn gọn không kèm full line.</p></div></div></div><div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead3"><button aria-controls="fvFaqBody3" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody3" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy CNC nesting full line khác cấu hình thường ở điểm nào?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody3"><div class="card-body fv-faq-body"><p>Máy CNC nesting full line như PRO-R4F và PRO-R1V9F gồm thêm bàn nâng thủy lực nạp ván và băng tải cuốn phôi ra sau gia công, ngoài thân máy và máy tính điều khiển. Cấu hình thường như MK4 và HT-R1M không liệt kê hai hạng mục này, nên xưởng cần bố trí nhân công nạp và lấy phôi, đổi lại mặt bằng lắp đặt gọn hơn.</p></div></div></div><div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead4"><button aria-controls="fvFaqBody4" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody4" data-toggle="collapse" type="button"><span class="fv-faq-q">Xưởng làm tủ bếp khoan nhiều lỗ nên chọn model nào?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody4"><div class="card-body fv-faq-body"><p>Xưởng làm tủ, kệ cần khoan nhiều lỗ trên mặt ván nên xem PRO-R1V9F: đầu router 9 kW thay dao tự động 12 mẫu đi cùng cụm khoan đứng 9 mũi, bàn nâng thủy lực và băng tải ra phôi. Cụm khoan riêng giúp khoan lỗ lặp lại mà không phải đổi dao router cho từng lỗ.</p></div></div></div><div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead5"><button aria-controls="fvFaqBody5" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody5" data-toggle="collapse" type="button"><span class="fv-faq-q">Máy CNC AI nesting lọng WM-2060AI-R2D và WM-0630AI-R2D dùng cho vật liệu nào?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody5"><div class="card-body fv-faq-body"><p>WM-2060AI-R2D và WM-0630AI-R2D là máy lọng AI cho phôi gỗ tự nhiên: camera quét kích thước và khuyết tật như mắt gỗ, vết nứt, vỏ cây, rồi phần mềm sắp xếp đường cắt theo bản vẽ. Hai model này khác bốn máy còn lại trong bài vốn cắt khoan tấm ván công nghiệp khổ lớn cho nội thất cabinet.</p></div></div></div><div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead6"><button aria-controls="fvFaqBody6" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody6" data-toggle="collapse" type="button"><span class="fv-faq-q">Khổ ván 1220x2440 mm có chạy được trên cả sáu máy không?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody6"><div class="card-body fv-faq-body"><p>Khổ ván 1220x2440 mm nằm trong khổ làm việc công bố của MK4 (1220x2440 mm), HT-R1M (1250x2800 mm) và PRO-R4F (1300x2500 mm). PRO-R1V9F và WM-0630AI-R2D chưa công bố khổ làm việc trong bảng thông số trên trang sản phẩm, còn WM-2060AI-R2D dùng hai bàn 800x2000 mm cho phôi gỗ tự nhiên, nên ba model này cần hỏi lại khổ phôi trước khi chốt.</p></div></div></div><div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead7"><button aria-controls="fvFaqBody7" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody7" data-toggle="collapse" type="button"><span class="fv-faq-q">Giá máy CNC nesting trong top 6 là bao nhiêu?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody7"><div class="card-body fv-faq-body"><p>Cả sáu model trong bài đều ghi giá bán liên hệ trên trang sản phẩm tại Đại Phúc Vinh CNC, nên bài viết không nêu con số giá. Chủ xưởng nên gửi khổ ván, vật liệu, sản lượng mỗi ngày và diện tích mặt bằng để nhận báo giá theo đúng cấu hình, gồm cả lựa chọn full line hay cấu hình thường.</p></div></div></div><div class="card fv-faq-item"><div class="card-header fv-faq-head" id="fvFaqHead8"><button aria-controls="fvFaqBody8" aria-expanded="false" class="fv-faq-btn" data-target="#fvFaqBody8" data-toggle="collapse" type="button"><span class="fv-faq-q">Mua máy CNC nesting tại Đại Phúc Vinh CNC được bảo hành bao lâu?</span><span aria-hidden="true" class="fv-faq-icon"></span></button></div><div class="collapse" data-parent="#fvFaqAccordion" id="fvFaqBody8"><div class="card-body fv-faq-body"><p>Cả sáu model MK4, HT-R1M, PRO-R4F, PRO-R1V9F, WM-2060AI-R2D và WM-0630AI-R2D đều ghi bảo hành 12 tháng trên trang sản phẩm của Đại Phúc Vinh CNC. Anh/chị có thể đến showroom xem máy, mang mẫu phôi của xưởng mình chạy thử và trao đổi cấu hình với đội ngũ kỹ sư trước khi quyết định.</p></div></div></div></div></div>
+<div class="fv-faq-cta"><p class="fv-faq-cta-text">Còn thắc mắc về top máy CNC nesting đáng đầu tư?<small>Đội ngũ kỹ sư Đại Phúc Vinh CNC sẵn sàng tư vấn cấu hình 4 đầu, 1 đầu thay dao tự động, full line hay AI lọng theo vật liệu và sản lượng của xưởng anh/chị.</small></p><a data-fancybox="" data-modal="true" data-src="#trueModal" href="javascript:;" rel="nofollow" title="Hotline">Gọi ngay Hotline</a></div>
+</div>
+```
+
+### MetaTitle
+```
+Top 6 Máy CNC Nesting Đáng Đầu Tư Nhất 2026 | Đại Phúc Vinh CNC
+```
+
+### MetaKeyword
+```
+top máy cnc nesting đáng đầu tư, máy cnc nesting nào tốt, nên mua máy cnc nesting nào, máy cnc nesting 4 đầu, máy cnc nesting 1 đầu thay dao tự động, máy cnc ai nesting, máy cnc nesting full line
+```
+
+### MetaDescription
+```
+Top máy CNC nesting đáng đầu tư 2026: MK4, HT-R1M, PRO-R4F, PRO-R1V9F và 2 máy AI lọng Woodmaster. So sánh khổ máy, đầu cắt, nạp phôi để chọn đúng cho xưởng.
+```
+(157 ký tự)
+
+### SchemaLD
+```html
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Máy CNC nesting 4 đầu hay 1 đầu thay dao tự động hợp xưởng nội thất hơn?", "acceptedAnswer": {"@type": "Answer", "text": "Máy CNC nesting 4 đầu như MK4 và PRO-R4F gắn sẵn bốn đầu router 6 kW, hợp xưởng cắt khoan ván theo các dao cố định lặp lại. Máy 1 đầu thay dao tự động như HT-R1M và PRO-R1V9F dùng một đầu 9 kW đổi 12 mẫu dao, hợp xưởng cần nhiều loại dao cho cắt, khoan, phay pano trên cùng tấm ván."}}, {"@type": "Question", "name": "Xưởng nhỏ mới đầu tư nên chọn máy CNC nesting nào trong top 6?", "acceptedAnswer": {"@type": "Answer", "text": "Xưởng nhỏ mới chuyển từ cưa bàn trượt sang CNC nên xem MK4 trước: khổ làm việc 1220x2440 mm, bốn đầu router 6 kW, tốc độ cắt tối đa 20 m/phút và con lăn đè phôi giữ ván. Nếu xưởng cần phay nhiều mẫu dao khác nhau trên ván dài tới 2800 mm, HT-R1M khổ 1250x2800 mm với thay dao tự động 12 mẫu là lựa chọn gọn không kèm full line."}}, {"@type": "Question", "name": "Máy CNC nesting full line khác cấu hình thường ở điểm nào?", "acceptedAnswer": {"@type": "Answer", "text": "Máy CNC nesting full line như PRO-R4F và PRO-R1V9F gồm thêm bàn nâng thủy lực nạp ván và băng tải cuốn phôi ra sau gia công, ngoài thân máy và máy tính điều khiển. Cấu hình thường như MK4 và HT-R1M không liệt kê hai hạng mục này, nên xưởng cần bố trí nhân công nạp và lấy phôi, đổi lại mặt bằng lắp đặt gọn hơn."}}, {"@type": "Question", "name": "Xưởng làm tủ bếp khoan nhiều lỗ nên chọn model nào?", "acceptedAnswer": {"@type": "Answer", "text": "Xưởng làm tủ, kệ cần khoan nhiều lỗ trên mặt ván nên xem PRO-R1V9F: đầu router 9 kW thay dao tự động 12 mẫu đi cùng cụm khoan đứng 9 mũi, bàn nâng thủy lực và băng tải ra phôi. Cụm khoan riêng giúp khoan lỗ lặp lại mà không phải đổi dao router cho từng lỗ."}}, {"@type": "Question", "name": "Máy CNC AI nesting lọng WM-2060AI-R2D và WM-0630AI-R2D dùng cho vật liệu nào?", "acceptedAnswer": {"@type": "Answer", "text": "WM-2060AI-R2D và WM-0630AI-R2D là máy lọng AI cho phôi gỗ tự nhiên: camera quét kích thước và khuyết tật như mắt gỗ, vết nứt, vỏ cây, rồi phần mềm sắp xếp đường cắt theo bản vẽ. Hai model này khác bốn máy còn lại trong bài vốn cắt khoan tấm ván công nghiệp khổ lớn cho nội thất cabinet."}}, {"@type": "Question", "name": "Khổ ván 1220x2440 mm có chạy được trên cả sáu máy không?", "acceptedAnswer": {"@type": "Answer", "text": "Khổ ván 1220x2440 mm nằm trong khổ làm việc công bố của MK4 (1220x2440 mm), HT-R1M (1250x2800 mm) và PRO-R4F (1300x2500 mm). PRO-R1V9F và WM-0630AI-R2D chưa công bố khổ làm việc trong bảng thông số trên trang sản phẩm, còn WM-2060AI-R2D dùng hai bàn 800x2000 mm cho phôi gỗ tự nhiên, nên ba model này cần hỏi lại khổ phôi trước khi chốt."}}, {"@type": "Question", "name": "Giá máy CNC nesting trong top 6 là bao nhiêu?", "acceptedAnswer": {"@type": "Answer", "text": "Cả sáu model trong bài đều ghi giá bán liên hệ trên trang sản phẩm tại Đại Phúc Vinh CNC, nên bài viết không nêu con số giá. Chủ xưởng nên gửi khổ ván, vật liệu, sản lượng mỗi ngày và diện tích mặt bằng để nhận báo giá theo đúng cấu hình, gồm cả lựa chọn full line hay cấu hình thường."}}, {"@type": "Question", "name": "Mua máy CNC nesting tại Đại Phúc Vinh CNC được bảo hành bao lâu?", "acceptedAnswer": {"@type": "Answer", "text": "Cả sáu model MK4, HT-R1M, PRO-R4F, PRO-R1V9F, WM-2060AI-R2D và WM-0630AI-R2D đều ghi bảo hành 12 tháng trên trang sản phẩm của Đại Phúc Vinh CNC. Anh/chị có thể đến showroom xem máy, mang mẫu phôi của xưởng mình chạy thử và trao đổi cấu hình với đội ngũ kỹ sư trước khi quyết định."}}]}</script>
+```
+
+## 6. Kết quả gate nguyên văn
+
+File gate: `c1-gate.csv` cùng thư mục (CSV 18 cột format plan v5, ContentNew = Content, SchemaNew = SchemaLD). Lệnh chạy: `python3 ~/workspace/project-daiphucvinh-com-vn/seo/cong-cu/kiem-tra-goi-danh-muc.py ~/workspace/project-daiphucvinh-com-vn/seo/goi-lam-moi-c1-c2-2026-12-21/c1-gate.csv`
+
+```text
+=== /home/hatch/workspace/project-daiphucvinh-com-vn/seo/goi-lam-moi-c1-c2-2026-12-21/c1-gate.csv ===
+[PASS] Định dạng file: UTF-8 không BOM, 18 cột, 1 dòng dữ liệu
+[PASS] FAQ hiển thị == SchemaNew: 8 fv-faq-item == 8 Question, câu hỏi khớp từng câu
+[PASS] CTA cuối FAQ: div.fv-faq-cta nằm sau fv-faq-item cuối (mục 8/8), link Fancybox hotline nguyên mẫu (data-fancybox, data-modal="true", data-src="#trueModal", href="javascript:;", rel chứa nofollow)
+[PASS] MetaDescription: 157 ký tự (cần 150–160)
+[PASS] TOC anchor: 13 anchor href="#..." đều trỏ tới id H2, 13 id H2 không trùng (14 H2, H2 tiêu đề đầu không id là đúng chuẩn)
+[PASS] Inline style: 0 lần style= trong ContentNew (cần 0)
+[PASS] Từ khóa ngành: cụm 'chế biến gỗ' xuất hiện 7 lần trong văn bản hiển thị ContentNew (ngưỡng tối thiểu 4)
+[PASS] Khối trả lời đầu H2: mọi H2 có đoạn đầu 25–90 từ
+[PASS] Token showroom: [HE_THONG_SHOWROOM] xuất hiện 1 lần trong ContentNew (cần đúng 1)
+[PASS] Đoạn trích đứng độc lập: không đoạn đầu H2 nào mở đầu đại từ chỉ định mơ hồ
+[PASS] Dấu hiệu văn phong AI: điểm 0.0 (ngưỡng WARN 10); từ sáo 0 lần (0.0/1.000 từ: 0); đối lập phủ định 0; gán nguồn mơ hồ 0 (0; kiểm tay xem có nguồn cụ thể kèm theo không); quan hệ mơ hồ 0 (0); in đậm 1 thẻ (0.3/1.000 từ); gạch dài — 0 lần; placeholder 0; dấu vết chatbot/miễn trừ 0 (0); bài 3752 từ
+=> Gói: PASS (11 PASS, 0 WARN, 0 FAIL)
+
+=== TỔNG KẾT: 1 gói, 0 gói có FAIL; cổng: 11 PASS, 0 WARN, 0 FAIL ===
+```
+
+Kiểm tay bổ sung: đoạn đầu 13 H2 nội dung (kể cả H2 tiêu đề) dài 54-60 từ, nêu thẳng thực thể, không mở đầu đại từ mơ hồ; bảng chọn theo tình huống ghép quy mô xưởng + vật liệu + sản lượng + ngân sách tương đối, không nêu giá bịa; 6 ảnh og:image HTTP 200 và đã nhìn kiểm tra nhãn model; không inline style; token showroom đúng 1 lần.
+
+## 7. Chờ xác nhận
+
+1. Slug còn hậu tố `-2021`: gói giữ nguyên URL cũ để không mất equity và không cần 301. Nếu Hải Triều muốn slug bỏ năm, cần chốt đổi slug + redirect 301 từ URL cũ, việc này ngoài gói dán này.
+2. PRO-R1V9F: bảng thông số trang sản phẩm chưa điền giá trị khổ làm việc, hành trình Z, tốc độ cắt, tổng công suất, kích thước máy. Bài ghi "chưa công bố" ở các hạng mục này. Cần kỹ sư bổ sung số thật vào trang sản phẩm, sau đó cập nhật bảng trong bài.
+3. PRO-R1V9F: trang sản phẩm nêu máy đi cùng máy in và dán tem nhãn tự động nhưng mục thông tin hệ thống không liệt kê in tem thành hạng mục riêng. Cần xác nhận in/dán tem gồm sẵn trong cấu hình hay là option thêm.
+4. WM-0630AI-R2D: bảng thông số trang sản phẩm chưa điền giá trị khổ làm việc, kích thước máy, tốc độ cắt, công suất, trọng lượng (chỉ có mũi cắt 6-8 mm). Bài không đưa các số này vào nội dung dán. Cần bổ sung số thật vào trang sản phẩm trước khi so chi tiết với WM-2060AI-R2D.
+5. PRO-R4F: meta description trang sản phẩm ghi hệ điều khiển Delta, phần đặc điểm nổi bật ghi Syntec Đài Loan. Bài tránh nêu hãng điều khiển của PRO-R4F. Cần xác nhận hãng đúng và sửa trang sản phẩm cho khớp.
+6. HT-R1M và WM-0630AI-R2D nằm ngoài lưới hiển thị đầu tiên của danh mục nesting khi crawl 21/12/2026 (danh mục 93 sản phẩm, có phân trang). Cần xác nhận hai model vẫn thuộc lưới danh mục nesting để link nội bộ từ bài về sản phẩm khớp taxonomy.
+7. Ảnh 6 model là ảnh og:image trang sản phẩm, nhãn model trên thân máy khớp khi nhìn kiểm tra, nhưng là ảnh nền trắng của trang sản phẩm, không phải ảnh showroom/bàn giao thật. Nếu có ảnh máy thật tại showroom cho từng model, nên thay khi đăng.
+8. Sau khi Hải Triều duyệt và đăng: kiểm tra live TOC anchor, popup hotline mở/đóng, FAQ hiển thị khớp schema, token showroom render, rồi bắn IndexNow và cập nhật lastmod theo ngày sửa thật.
