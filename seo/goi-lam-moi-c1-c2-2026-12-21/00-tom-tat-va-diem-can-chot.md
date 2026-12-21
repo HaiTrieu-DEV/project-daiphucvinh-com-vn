@@ -41,7 +41,13 @@ mức WARN đã chốt chấp nhận cho H2 FAQ từ 15/12/2026, ghi rõ trong g
   vai 1 đầu ATC full line với PRO-R1V9F). Cả 6 URL cũ đều còn 200.
 - Phân vai: từ khóa chính "top máy cnc nesting đáng đầu tư" (góc chọn mua),
   không giành "máy cnc nesting" của danh mục `/san-pham/may-cnc-nesting/`.
-- Bài 3.859 từ sau cập nhật model 0820, FAQ 8 == schema, MetaDescription
+- Cập nhật thông số WM-0630AI-R2D theo duyệt của Hải Triều 21/12/2026:
+  crawl lại raw HTML trang sản phẩm xác nhận khổ làm việc 3000x650x100 mm,
+  máy 12100x2700x2700 mm, cắt 10 m/phút, công suất 45 kW, 6400 kg, mũi
+  cắt 6-8 mm; đã thay mọi chỗ bài ghi "chưa công bố" cho model này (bảng
+  so sánh, `fv-spec`, mục model, bảng tình huống, checklist điện/mặt bằng,
+  FAQ khổ ván hiển thị + schema), gate chạy lại 11 PASS, 0 WARN, 0 FAIL.
+- Bài 3.918 từ sau cập nhật thông số WM-0630AI-R2D, FAQ 8 == schema, MetaDescription
   157 ký tự, "chế biến gỗ" 7 lần, gate chạy lại 11 PASS, 0 WARN, 0 FAIL.
 
 ## C2 — Tiền đề trùng lặp sai: cả hai URL đã 301 về danh mục gốc
@@ -85,10 +91,7 @@ MF-9040. Bài 3.213 từ, FAQ 8 == schema, MetaDescription 154 ký tự.
 4. **C1 slug** còn hậu tố `-2021`: giữ URL cũ (gói hiện tại) hay đổi slug
    kèm 301.
 5. Dữ kiện chờ xác nhận trong từng gói (ngoài nội dung dán): PRO-R1V9F
-   thiếu giá trị bảng thông số trên trang sản phẩm; WM-0630AI-R2D crawl lại
-   chiều 21/12 đã có thông số (3000x650x100 mm, 10 m/phút, 45 kW,
-   6400 kg) nhưng bài C1 vẫn ghi "chưa công bố" — cần duyệt cập nhật số
-   này vào bài trước khi đăng; nhãn video trên 2 trang WM-0820AI-RT/
+   thiếu giá trị bảng thông số trên trang sản phẩm; nhãn video trên 2 trang WM-0820AI-RT/
    WM-0820AI-RT2D ghi WM-0830AI-LS laser, không khớp mã router; in/dán tem
    PRO-R1V9F gồm sẵn hay option; PRO-R4F meta ghi Delta nhưng đặc điểm nổi
    bật ghi Syntec; HT-R1M/WM-0630AI-R2D thuộc lưới danh mục nesting không;
