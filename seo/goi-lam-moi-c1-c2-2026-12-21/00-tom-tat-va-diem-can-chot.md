@@ -20,13 +20,29 @@ mức WARN đã chốt chấp nhận cho H2 FAQ từ 15/12/2026, ghi rõ trong g
   dung sửa thực chất (đủ điều kiện kỷ luật freshness).
 - 6 model mới, thông số truy vết raw HTML `#tabs-desc1`/`#tabs-tskt` trang
   sản phẩm live 21/12/2026, ảnh og:image kiểm 200 và nhìn nhãn model khớp:
-  MK4, HT-R1M, PRO-R4F, PRO-R1V9F, WM-2060AI-R2D, WM-0630AI-R2D.
+  MK4, HT-R1M, PRO-R4F, PRO-R1V9F, WM-0820AI-RT2D, WM-0630AI-R2D.
+- Cập nhật chiều 21/12/2026 theo 2 model mới Hải Triều bổ sung:
+  WM-0820AI-RT (`may-phay-long-cnc-router-cong-nghe-ai-wm-0820ai-rt`, 200)
+  và WM-0820AI-RT2D
+  (`may-phay-long-cnc-router-cong-nghe-ai-2-ban-lam-viec-kep-wm-0820ai-rt2d`,
+  200), sitemap lastmod 2026-12-21. URL WM-2060AI-R2D kiểm chứng 301 →
+  trang WM-0820AI-RT2D, nên gói thay WM-2060AI-R2D bằng WM-0820AI-RT2D
+  (bàn 800x2000 mm x 2, dày tối đa 30 mm, motor 12 kW x 2, tổng 36 kW,
+  rulo kép tải nặng) trong nội dung, bảng so sánh, `fv-spec`, FAQ/schema và
+  link nội bộ; mã cũ chỉ còn nhắc dạng mã đã chuyển sang mã hiện hành.
+  WM-0820AI-RT là bản 1 bàn cùng cấu hình (3500x1900x2350 mm, 2200 kg,
+  tổng 17 kW), trùng vai AI lọng với WM-0820AI-RT2D nên không vào top 6,
+  chỉ nhắc như biến thể 1 bàn trong mục WM-0820AI-RT2D. Gói C2 không nhắc
+  WM-2060AI-R2D nên không ảnh hưởng, không sửa C2.
+- Catalogue WM-2060AI-R2D làm 18/12/2026 nay là mã cũ — ghi nhận trong gói
+  C1 mục Chờ xác nhận, chưa tự làm lại catalogue.
 - Loại khỏi danh sách cũ: HT-R4F (trang sản phẩm ghi bảo hành "Ngừng KD"),
   HT-R4 (trùng vai 4 đầu thường với MK4), PRO-1A (đã đổi mã PRO-R1AF, trùng
   vai 1 đầu ATC full line với PRO-R1V9F). Cả 6 URL cũ đều còn 200.
 - Phân vai: từ khóa chính "top máy cnc nesting đáng đầu tư" (góc chọn mua),
   không giành "máy cnc nesting" của danh mục `/san-pham/may-cnc-nesting/`.
-- Bài 3.752 từ, FAQ 8 == schema, MetaDescription 157 ký tự, "chế biến gỗ" 7 lần.
+- Bài 3.859 từ sau cập nhật model 0820, FAQ 8 == schema, MetaDescription
+  157 ký tự, "chế biến gỗ" 7 lần, gate chạy lại 11 PASS, 0 WARN, 0 FAIL.
 
 ## C2 — Tiền đề trùng lặp sai: cả hai URL đã 301 về danh mục gốc
 
@@ -68,8 +84,12 @@ MF-9040. Bài 3.213 từ, FAQ 8 == schema, MetaDescription 154 ký tự.
    0 FAQ/schema).
 4. **C1 slug** còn hậu tố `-2021`: giữ URL cũ (gói hiện tại) hay đổi slug
    kèm 301.
-5. Dữ kiện chờ xác nhận trong từng gói (ngoài nội dung dán): PRO-R1V9F và
-   WM-0630AI-R2D thiếu giá trị bảng thông số trên trang sản phẩm; in/dán tem
+5. Dữ kiện chờ xác nhận trong từng gói (ngoài nội dung dán): PRO-R1V9F
+   thiếu giá trị bảng thông số trên trang sản phẩm; WM-0630AI-R2D crawl lại
+   chiều 21/12 đã có thông số (3000x650x100 mm, 10 m/phút, 45 kW,
+   6400 kg) nhưng bài C1 vẫn ghi "chưa công bố" — cần duyệt cập nhật số
+   này vào bài trước khi đăng; nhãn video trên 2 trang WM-0820AI-RT/
+   WM-0820AI-RT2D ghi WM-0830AI-LS laser, không khớp mã router; in/dán tem
    PRO-R1V9F gồm sẵn hay option; PRO-R4F meta ghi Delta nhưng đặc điểm nổi
    bật ghi Syntec; HT-R1M/WM-0630AI-R2D thuộc lưới danh mục nesting không;
    lực ép/khổ bàn bộ ép cong WM-30HG2+WM-100TX2 (bảng trống, bài dùng dải
