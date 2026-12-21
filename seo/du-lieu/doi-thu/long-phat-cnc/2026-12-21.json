@@ -1,0 +1,4192 @@
+{
+ "entity": "long-phat-cnc",
+ "crawl_date": "2026-12-21",
+ "baseline_date": "2026-12-14",
+ "note": "Snapshot sitemap day du (URL+lastmod); chi tiet title/meta/H1/so tu cho trang chu va URL moi vao sitemap so voi 14/12. So tu tong trang gom menu/footer, uoc luong. locations.kml doi trailing-slash la artifact chuan hoa, khong tinh trang moi/xoa.",
+ "domains": {
+  "longphatcnc.com": {
+   "sitemap_url_count": 1038,
+   "baseline_count": 1038,
+   "added_vs_baseline": [
+    "https://longphatcnc.com/xe-hut-bui-day-tay-2/"
+   ],
+   "removed_from_sitemap_vs_baseline": [
+    "https://longphatcnc.com/xe-hut-bui-day-tay/"
+   ],
+   "urls": [
+    {
+     "url": "https://longphatcnc.com/",
+     "lastmod": "2026-10-26T01:47:29+00:00",
+     "status": 200,
+     "title": "Home - Long Phát CNC",
+     "meta_description": "Long Phát CNC là đơn vị chuyên tư vấn và cung cấp các giải pháp máy chế biến gỗ với hơn 10 năm kinh nghiệm đồng hành cùng các doanh nghiệp sản xuất nội thất",
+     "meta_len": 156,
+     "h1": [],
+     "h2_count": 10,
+     "word_count_est": 1871,
+     "has_faq_schema": false,
+     "has_product_schema": false
+    },
+    {
+     "url": "https://longphatcnc.com/1-em-cha-nham-thung-7-tac-ve-ngoi-nha-moi/",
+     "lastmod": "2024-01-04T10:20:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/10-loi-ich-kinh-te-khi-su-dung-may-cua-nhieu-luoi-cho-xuong-go/",
+     "lastmod": "2024-05-13T10:28:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/10-luu-y-khi-chon-go-cho-may-cua-rong/",
+     "lastmod": "2025-01-27T06:36:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/10-sai-lam-khi-su-dung-may-cua-long-cnc-can-tranh/",
+     "lastmod": "2024-05-11T14:23:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/10-sai-lam-khi-su-dung-may-danh-mong-finger-va-cach-khac-phuc/",
+     "lastmod": "2024-05-11T10:34:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/10-sai-lam-khi-su-dung-may-lam-mong-duoi-en/",
+     "lastmod": "2024-04-11T09:52:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/10-uu-diem-cua-may-ep-cao-tan-trong-nganh-che-bien-go-hien-dai/",
+     "lastmod": "2024-07-08T07:49:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/22-loi-ich-cua-may-ghep-go-khong-the-bo-qua/",
+     "lastmod": "2024-07-22T06:19:42+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/5-loi-ich-bat-ngo-khi-su-dung-may-khoan-ngang-cnc-cho-doanh-nghiep/",
+     "lastmod": "2024-07-09T07:36:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/5-loi-ich-cua-day-chuyen-son-uv-trong-san-xuat-hien-dai/",
+     "lastmod": "2024-07-22T10:05:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/6-bi-quyet-mua-may-cua-nhieu-luoi-phu-hop-cho-xuong-go-cua-ban/",
+     "lastmod": "2024-05-13T07:45:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/6-loai-vat-lieu-pho-bien-khi-su-dung-may-cua-long-cnc/",
+     "lastmod": "2024-05-11T15:23:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/6-loi-ich-cua-may-danh-mong-finger-trong-san-xuat-noi-that/",
+     "lastmod": "2024-04-11T10:20:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/6-loi-ich-cua-may-lam-mong-duoi-en-trong-san-xuat-noi-that/",
+     "lastmod": "2024-04-11T07:08:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/7-bi-quyet-bao-duong-may-lam-mong-duong-cnc-de-dat-hieu-suat-toi-uu/",
+     "lastmod": "2024-05-11T04:46:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/7-bi-quyet-bao-tri-may-cua-rong-keo-dai-tuoi-tho-va-hieu-qua/",
+     "lastmod": "2024-06-16T07:53:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/7-bi-quyet-dau-tu-may-cua-panel-hieu-qua-cho-xuong-san-xuat-moi/",
+     "lastmod": "2024-06-15T10:22:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/7-bi-quyet-nang-cao-hieu-suat-may-lam-mong-duoi-en/",
+     "lastmod": "2024-04-11T07:32:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/7-cach-nang-cao-hieu-suat-may-danh-mong-finger/",
+     "lastmod": "2024-04-11T10:55:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/7-chien-luoc-dau-tu-may-cua-rong-hieu-qua-cho-xuong-moi/",
+     "lastmod": "2024-06-21T08:34:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/7-loi-ich-vuot-troi-cua-may-lam-mong-duong-cnc-trong-nganh-noi-that/",
+     "lastmod": "2024-05-11T05:33:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/7-ung-dung-cua-may-cua-rong-trong-san-xuat-go/",
+     "lastmod": "2024-06-16T08:26:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/8-luu-y-khi-mua-may-ep-nguoi-cho-xuong/",
+     "lastmod": "2024-07-08T06:34:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/8-tinh-nang-may-cua-rong-ban-khong-the-bo-qua/",
+     "lastmod": "2024-06-15T11:03:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/9-loi-may-lam-mong-am-cnc-thuong-gap-va-cach-khac-phuc/",
+     "lastmod": "2024-04-11T03:45:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/an-toan-lao-dong-khi-su-dung-may-bao-hai-mat/",
+     "lastmod": "2024-07-11T07:33:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/an-toan-lao-dong-khi-su-dung-may-cua-ban-truot/",
+     "lastmod": "2024-06-21T10:07:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-2-anh-khach-de-thuong-di-an-may-1-dau-thay-dao-2-mat-ban/",
+     "lastmod": "2024-01-04T06:23:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-2-may-khoan-ngang-luoi-cua-lamello/",
+     "lastmod": "2024-11-20T08:43:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-anh-khach-thuan-an-may-mong-am-olvamay-cua-ripsaw-tai-nang/",
+     "lastmod": "2023-05-05T04:24:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-cho-anh-khach-dong-nai/",
+     "lastmod": "2023-04-11T09:35:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-chuyen-veneer-ve-tan-lap/",
+     "lastmod": "2023-03-15T02:41:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-hoan-thien-day-chuyen-van-cong-nghiep-a-khach-mien-tay-that-tha-chat-phat/",
+     "lastmod": "2024-01-04T08:42:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-khach-hang-may-gctt-4-dau-va-may-cua/",
+     "lastmod": "2023-04-11T09:29:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-lap-dat-hoan-thien-day-chuyen-noi-that-a-khach-hang-can-tho-vui-tinh-va-than-thien/",
+     "lastmod": "2024-03-15T08:37:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-1-dau-thay-dao-tu-dong-cum-khoan-9v-khach-o-binh-duong/",
+     "lastmod": "2023-07-28T09:57:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-4-dau-anh-khach-ruot-hay-nong-ma-de-thuong/",
+     "lastmod": "2024-01-04T09:00:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-4-dau-ban-nang-ha-va-dua-phoi-tu-dong-anh-khach-can-tho-day-chuyen-nt/",
+     "lastmod": "2024-01-04T08:34:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-bao-4-mat-6-truc-da-den-xuong-khach-phu-tho-xin-xo/",
+     "lastmod": "2024-01-04T08:43:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cat-da-nang-cho-khach-hang-tai-ben-cat/",
+     "lastmod": "2024-11-20T08:51:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cat-goc-2-ben-va-may-cua-nhieu-luoi-cty-kaiser/",
+     "lastmod": "2024-01-04T10:29:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cat-hai-dau-tu-dong-cty-dai-loan-binh-duong/",
+     "lastmod": "2024-01-04T06:29:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cha-nham-6-tac-anh-khach-khanh-binh-tan-uyen/",
+     "lastmod": "2024-01-04T08:22:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cha-nham-choi-cho-cty-khu-cong-nghiep-kim-huy-chay-don-hang-gap/",
+     "lastmod": "2024-01-04T08:28:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cha-nham-va-cua-ban-truot-2-vo-chong-quan-12/",
+     "lastmod": "2023-07-17T07:47:30+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cho-anh-khach-dong-nai/",
+     "lastmod": "2023-06-21T04:04:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cnc-1-dau-12-dao-ban-nang-ha-dua-phoi-tu-dong-khach-thach-that-ha-noi/",
+     "lastmod": "2024-01-04T10:32:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cnc-1-truc-chinh-1-cum-khoan-5-mat-va-luoi-cua-xoay-180-khach-trang-bom-dong-nai/",
+     "lastmod": "2024-03-15T09:10:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cnc-4-dau-2-ban-lam-viec-khanh-binh-tan-uyen-binh-duong/",
+     "lastmod": "2024-01-04T06:26:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cnc-chuyen-lam-ghe-sofa/",
+     "lastmod": "2024-11-20T07:40:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cnc-lam-ghe-sofa/",
+     "lastmod": "2024-01-04T10:36:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cua-nhieu-luoi-theo-yeu-cau-khach-hang/",
+     "lastmod": "2023-04-19T07:49:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cua-panel-may-cat-phay-khoan-da-nang-may-ep-van-cam-on-khach-ruot-luon-tin-tuong-va-ung-ho-long-phat-cnc/",
+     "lastmod": "2024-01-04T10:47:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-cua-ripsaw-cho-anh-khach-binh-phuoc/",
+     "lastmod": "2023-05-10T03:52:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-dan-canh-6-chuc-nang-anh-khach-can-tho-mien-tay-that-tha-chat-phat/",
+     "lastmod": "2024-01-04T06:09:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-dan-canh-6-chuc-nang-anh-khach-di-an-de-thuong/",
+     "lastmod": "2024-01-04T06:45:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-dan-canh-6-chuc-nang-vi-o-binh-duong/",
+     "lastmod": "2023-04-11T07:29:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-dan-canh-8-chuc-nang-anh-khach-tai-di-an-binh-duong/",
+     "lastmod": "2023-06-06T01:38:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-dan-canh-cong-anh-khach-vinh-cuu/",
+     "lastmod": "2023-08-01T07:26:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-duc-8-dau-khach-tan-vinh-nghia/",
+     "lastmod": "2024-11-20T07:18:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-ep-nguoi-100t-may-dan-canh-cong-may-cat-goc-2-ben/",
+     "lastmod": "2024-11-20T08:37:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-ep-nguoi-cho-anh-khach-ruot/",
+     "lastmod": "2024-01-04T09:53:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-ghep-doc-danh-mong-finger-may-cat-phay-hai-dau/",
+     "lastmod": "2024-11-20T08:22:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-ghep-doc-tu-dong-sang-gio-nho-truc-dang-len/",
+     "lastmod": "2024-01-04T08:39:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-gia-cong-trung-tam-1-dau-tu-dong-thay-dao-hai-mat-ban/",
+     "lastmod": "2023-04-19T08:05:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-gia-cong-trung-tam-4-dau-ban-nang-ha-dua-phoi-tu-dong-anh-khach-hoi-nghia/",
+     "lastmod": "2023-06-13T09:01:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-khoan-dung-hai-dau-tu-dong-khach-hang-khu-cong-nghiep-tan-binh-showroom-em-van-con-1-con-khach-den-chot-a/",
+     "lastmod": "2024-01-04T10:05:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-khoan-sau-mat-2-dau-ben-cat/",
+     "lastmod": "2024-01-04T10:40:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-khoan-sau-mat-cnc-ve-cty-kaiser/",
+     "lastmod": "2024-01-04T06:32:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-khoan-sau-mat-va-may-cua-panel-ben-cat-cty-dai-loan/",
+     "lastmod": "2024-01-04T10:43:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-khoan-xeo-6-dau-cho-khach-hang-tai-nhon-trach/",
+     "lastmod": "2024-11-20T09:00:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-lam-ban-chan-ghe-8x4-cty-dai-loan/",
+     "lastmod": "2024-03-15T09:02:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-lam-mong-am-8-dau-va-may-lam-mong-duoi-en-cty-long-an/",
+     "lastmod": "2024-01-04T10:34:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-mong-duoi-en-khach-tan-phuoc-khanh/",
+     "lastmod": "2023-07-06T03:35:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-rut-mang-co-tu-dong-ve-ben-cat-binh-duong/",
+     "lastmod": "2023-03-07T02:41:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-may-xuong-moi-khach-phu-giao/",
+     "lastmod": "2024-03-15T08:56:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-va-lap-dat-hoan-thien-2-may-cnc-4-dau-chay-hang-tet/",
+     "lastmod": "2024-03-15T07:58:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-va-lap-dat-hoan-thien-may-cat-gu-pallet-tai-tan-uyen/",
+     "lastmod": "2024-11-20T09:07:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-va-lap-dat-hoan-thien-may-cnc-1-dau-thay-dao-tai-vinh-cuu-dong-nai/",
+     "lastmod": "2024-03-15T08:05:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-va-lap-dat-hoan-thien-may-cnc-da-chuc-nang-cty-dai-loan/",
+     "lastmod": "2024-03-15T09:19:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-va-lap-dat-hoan-thien-may-dan-canh-6-chuc-nang-tai-dong-nai/",
+     "lastmod": "2024-11-20T08:04:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-va-lap-dat-hoan-thien-may-dan-canh-6-chuc-nang/",
+     "lastmod": "2024-03-15T08:52:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-va-lap-dat-hoan-thien-may-ep-nong-bang-tai-dua-phoi-tu-dong/",
+     "lastmod": "2024-11-20T07:46:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-giao-va-lap-hoan-thien-may-khoan-ngang-anh-hang-xom-cay-xang-kim-hang/",
+     "lastmod": "2024-03-15T09:15:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-hut-chan-khong-cho-may-cnc/",
+     "lastmod": "2023-07-08T07:53:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-nang-ha-3t/",
+     "lastmod": "2026-10-22T06:43:56+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-nang-ha-chu-e-3t/",
+     "lastmod": "2025-10-06T07:02:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-nang-ha-chu-e/",
+     "lastmod": "2023-02-10T06:35:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-nang-ha-chu-u/",
+     "lastmod": "2023-02-15T08:58:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-nang-ha-con-lan-nang-ha-phoi-lieu-tai-trong-1-tan/",
+     "lastmod": "2026-10-24T08:38:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-nang-ha-con-lan/",
+     "lastmod": "2026-10-24T05:40:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ban-nang-ha-thuy-luc-chu-e-1-5t/",
+     "lastmod": "2026-04-23T02:07:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bang-so-sanh-cac-loai-luoi-cua-panel-lua-chon-tot-nhat-cho-hieu-suat-cao/",
+     "lastmod": "2024-06-15T09:28:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bang-tai-ket-noi-may-dan-canh-trai-phai/",
+     "lastmod": "2024-03-22T12:40:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-duong-may-khoan-ngang-cnc-dung-cach-de-tang-tuoi-tho-may/",
+     "lastmod": "2024-07-09T10:59:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-duong-va-bao-tri-may-cnc-trung-tam-cnc/",
+     "lastmod": "2024-08-25T10:43:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-gia-chi-tiet-nhung-dong-may-khoan-go-ngang-moi-nhat-hien-nay/",
+     "lastmod": "2024-04-11T09:45:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-gia-may-cnc-go-chi-tiet-nhat-tren-thi-truong-hien-tai/",
+     "lastmod": "2024-04-24T14:00:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-gia-may-dan-canh-go-cong-nghiep/",
+     "lastmod": "2023-05-03T04:15:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-gia-may-ep-goc/",
+     "lastmod": "2023-05-03T08:35:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-gia-may-khoan-ngang-tu-dong-moi-nhat-tai-long-phat/",
+     "lastmod": "2024-04-13T10:15:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-tri-luoi-cua-rong-nang-cao-hieu-suat-va-tuoi-tho-may/",
+     "lastmod": "2024-06-21T08:51:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-tri-may-cha-nham-choi-dinh-ky-de-dam-bao-hieu-suat-toi-uu/",
+     "lastmod": "2024-07-03T14:06:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-tri-may-danh-mong-finger-bi-quyet-dam-bao-hieu-suat-toi-uu/",
+     "lastmod": "2024-07-25T08:25:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-tri-may-lam-mong-duong-cnc-5-bi-quyet-dam-bao-hieu-suat-toi-uu/",
+     "lastmod": "2024-07-24T18:52:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-tri-va-bao-duong-may-bao-4-mat-nhung-dieu-can-biet/",
+     "lastmod": "2024-07-11T08:44:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-tri-va-bao-duong-may-lam-mong-duoi-en-dung-cach/",
+     "lastmod": "2024-07-26T00:32:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bao-ve-suc-khoe-nguoi-lao-dong-voi-may-lam-mong-am-cnc/",
+     "lastmod": "2024-07-29T15:55:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-1-de-toi-uu-hoa-san-xuat-voi-may-lam-mong-duong-cnc/",
+     "lastmod": "2024-05-11T06:07:42+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-bao-duong-va-bao-tri-may-khoan-cnc-6-mat-de-tang-tuoi-tho-may/",
+     "lastmod": "2024-07-08T14:06:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-bao-tri-luoi-cua-panel/",
+     "lastmod": "2024-06-15T09:03:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-bao-tri-may-cnc-router-de-toi-uu-hieu-suat/",
+     "lastmod": "2024-06-24T04:36:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-bao-tri-va-bao-duong-may-bao-2-mat-dung-cach/",
+     "lastmod": "2024-07-11T06:37:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-chon-day-chuyen-son-uv-cho-xuong-san-xuat/",
+     "lastmod": "2024-07-22T09:07:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-nang-cao-hieu-suat-san-xuat-voi-may-ghep-go/",
+     "lastmod": "2024-08-01T14:30:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-su-dung-may-cha-nham-thung-de-be-mat-go-min-hoan-hao/",
+     "lastmod": "2024-07-05T14:28:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-su-dung-may-cua-long-cnc-hieu-qua-nhat/",
+     "lastmod": "2024-05-11T13:48:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-tiet-kiem-chi-phi-voi-may-cha-nham-choi-hieu-qua/",
+     "lastmod": "2024-07-05T05:45:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-toi-uu-quy-trinh-san-xuat-voi-may-cua-long-cnc/",
+     "lastmod": "2024-05-11T15:41:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-van-hanh-may-khoan-cnc-6-mat-hieu-qua-va-an-toan/",
+     "lastmod": "2024-07-08T13:31:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bi-quyet-xu-li-cac-loi-may-dan-canh-don-gian-tiet-kiem-thoi-gian/",
+     "lastmod": "2024-01-03T13:52:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bo-may-ep-uon-cong-160t-kich-thuoc-lon/",
+     "lastmod": "2026-12-03T09:56:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/bom-chan-khong-than-7-5kw/",
+     "lastmod": "2025-08-16T01:46:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/buoi-chieu-ban-giao-may-khoan-ngang-truc-z-dot-pha-trong-gia-cong-go-hien-dai/",
+     "lastmod": "2024-11-20T07:53:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/buoi-sang-tranh-thu-giao-may-cat-goc-hai-ben/",
+     "lastmod": "2024-10-20T07:00:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-dong-may-cat-van-cong-nghiep/",
+     "lastmod": "2023-05-03T06:56:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-dong-may-cnc-noi-that-nen-dau-tu-nhat-hien-nay/",
+     "lastmod": "2024-04-18T12:42:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-dong-may-cnc-thay-dao-tu-dong-va-nhung-hieu-biet-co-ban/",
+     "lastmod": "2023-02-09T03:41:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-loai-go-trong-noi-that/",
+     "lastmod": "2023-04-04T09:19:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-loai-may-che-bien-go/",
+     "lastmod": "2023-02-09T03:17:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-loi-may-lam-mong-duong-cnc-thuong-gap-va-cach-khac-phuc/",
+     "lastmod": "2024-07-25T19:34:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-ma-lenh-g-trong-may-phay-cnc/",
+     "lastmod": "2023-07-04T07:26:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-may-bao-4-mat-nang-suat-cao/",
+     "lastmod": "2023-04-17T02:51:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-may-bao-go-pho-bien/",
+     "lastmod": "2023-04-17T02:13:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-van-de-thuong-gap-khi-su-dung-may-ep-nguoi/",
+     "lastmod": "2024-08-30T19:13:42+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-van-de-thuong-gap-khi-su-dung-may-khoan-ngang-cnc-va-cach-khac-phuc/",
+     "lastmod": "2024-07-09T11:45:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cac-yeu-to-can-biet-khi-mua-may-cua-nhieu-luoi/",
+     "lastmod": "2025-04-19T11:50:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-bao-duong-va-bao-tri-may-ep-cao-tan-de-tang-tuoi-tho-may/",
+     "lastmod": "2024-07-08T08:56:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-bao-duong-va-bao-tri-may-gia-cong-trung-tam-cnc-hieu-qua/",
+     "lastmod": "2024-08-23T18:37:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-bao-duong-va-bao-tri-may-lam-mong-am-cnc/",
+     "lastmod": "2024-04-11T02:22:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-bao-tri-day-chuyen-son-uv-de-keo-dai-tuoi-tho/",
+     "lastmod": "2024-07-22T09:30:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-bao-tri-may-cha-nham-thung-de-dat-hieu-suat-toi-da/",
+     "lastmod": "2024-07-05T13:22:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-bao-tri-may-ghep-go-de-keo-dai-tuoi-tho/",
+     "lastmod": "2024-07-22T07:43:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-may-cha-nham-thung-phu-hop-nhu-cau-san-xuat/",
+     "lastmod": "2024-07-04T09:46:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-may-cnc-trung-tam-cnc-phu-hop-voi-doanh-nghiep/",
+     "lastmod": "2024-08-25T12:06:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-may-danh-mong-finger/",
+     "lastmod": "2024-07-25T08:42:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-may-ep-nguoi-tot-nhat-cho-xuong-go/",
+     "lastmod": "2024-07-07T17:06:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-may-ghep-cao-quay-phu-hop-cho-xuong-san-xuat-cua-ban/",
+     "lastmod": "2024-07-23T08:29:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-may-ghep-go-phu-hop-cho-nhu-cau-cua-ban/",
+     "lastmod": "2024-07-20T08:12:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-may-khoan-ngang-cnc-phu-hop-voi-quy-mo-xuong-go-cua-ban/",
+     "lastmod": "2024-07-09T08:09:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-may-lam-mong-duoi-en-phu-hop-xuong-go-cua-ban/",
+     "lastmod": "2024-08-01T04:30:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-may-lam-mong-duong-cnc-phu-hop-cho-xuong-go-cua-ban/",
+     "lastmod": "2024-07-22T13:56:24+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-may-tien-go-phu-hop-cho-xuong-san-xuat-cua-ban/",
+     "lastmod": "2024-07-22T21:01:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-mua-may-bao-2-mat-phu-hop-cho-xuong-go-cua-ban/",
+     "lastmod": "2024-07-11T07:09:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-mua-may-cha-nham-choi-phu-hop-nhu-cau-doanh-nghiep/",
+     "lastmod": "2024-07-03T13:38:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-chon-mua-may-ep-nong-phu-hop-cho-xuong-go-cua-ban/",
+     "lastmod": "2024-07-08T11:46:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-khac-phuc-loi-khi-van-hanh-may-gia-cong-trung-tam-cnc/",
+     "lastmod": "2024-08-23T18:15:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-khac-phuc-loi-may-cnc/",
+     "lastmod": "2023-06-24T04:28:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-lua-chon-luoi-cua-phu-hop-cho-may-cua-ban-truot/",
+     "lastmod": "2024-06-21T09:45:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-phan-biet-go-tu-nhien-va-cong-nghiep/",
+     "lastmod": "2023-04-04T07:54:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-su-dung-day-chuyen-son-uv-an-toan-va-hieu-qua/",
+     "lastmod": "2024-07-22T09:51:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-su-dung-may-bao-4-mat-de-dat-hieu-qua-cao-nhat/",
+     "lastmod": "2024-07-11T10:09:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-su-dung-may-cat-phay-2-dau-hieu-qua/",
+     "lastmod": "2024-08-25T13:31:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-su-dung-may-cua-nhieu-luoi-hieu-qua-va-an-toan/",
+     "lastmod": "2025-02-25T06:14:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-su-dung-may-cua-panel-hieu-qua-va-an-toan/",
+     "lastmod": "2024-04-13T11:54:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-su-dung-may-ep-nguoi-an-toan-va-hieu-qua/",
+     "lastmod": "2024-08-26T07:37:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-su-dung-may-ghep-go-an-toan-va-hieu-qua/",
+     "lastmod": "2024-07-22T08:18:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-su-dung-may-khoan-ngang-cnc-de-hieu-qua-cao-nhat/",
+     "lastmod": "2024-08-26T04:57:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-su-dung-va-bao-tri-may-ghep-doc-hieu-qua-nhat/",
+     "lastmod": "2024-07-20T06:48:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-toi-uu-hoa-hieu-suat-lam-viec-voi-may-cua-ban-truot/",
+     "lastmod": "2024-06-21T10:27:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-toi-uu-hoa-quy-trinh-san-xuat-voi-may-lam-mong-am-cnc/",
+     "lastmod": "2024-04-11T03:16:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cach-van-hanh-may-bao-4-mat-an-toan-va-hieu-qua/",
+     "lastmod": "2024-07-11T09:35:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cad-la-gi/",
+     "lastmod": "2024-09-21T05:29:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cai-thien-chat-luong-san-pham-voi-may-lam-mong-am-cnc/",
+     "lastmod": "2024-07-29T12:08:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cai-tien-hieu-suat-voi-may-cat-phay-2-dau/",
+     "lastmod": "2024-06-21T10:57:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cam-on-khach-hang-than-yeu-da-tin-tuong-long-phat-cnc/",
+     "lastmod": "2023-03-30T07:15:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cam-on-khach-hang-than-yeu-tai-dong-nai/",
+     "lastmod": "2023-03-30T07:34:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/canh-tay-robot-boc-xep/",
+     "lastmod": "2025-08-15T06:54:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cart/",
+     "lastmod": "2026-12-16T07:53:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/category/cam-nang-su-dung/",
+     "lastmod": "2025-04-19T11:50:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/category/day-chuyen-son-uv/",
+     "lastmod": "2024-07-22T19:07:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/category/du-an/",
+     "lastmod": "2024-11-20T09:07:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/category/huong-dan-may-ghep-go/",
+     "lastmod": "2024-08-01T14:30:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/category/kien-thuc/",
+     "lastmod": "2026-10-31T06:44:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/category/may-cnc/",
+     "lastmod": "2026-10-31T03:17:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/category/may-hut-bui-cong-nghiep/",
+     "lastmod": "2024-07-25T10:31:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/category/may-phun-son/",
+     "lastmod": "2024-07-25T10:01:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/category/tin-tuc/",
+     "lastmod": "2026-10-31T06:44:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/category/tuyen-dung/",
+     "lastmod": "2023-02-09T06:30:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/category/video/",
+     "lastmod": "2024-11-24T06:08:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cha-nham-bang-nam-mm2500/",
+     "lastmod": "2023-02-11T03:26:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/checkout/",
+     "lastmod": "2026-01-06T03:53:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/chi-phi-de-dau-tu-xay-dung-xuong-go-cong-nghiep-se-la-bao-nhieu/",
+     "lastmod": "2023-11-23T05:16:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/chi-tiet-cach-su-dung-may-cua-ban-truot-cho-nguoi-moi/",
+     "lastmod": "2024-03-22T09:16:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/chu-tin-la-vang-hop-tac-cung-thang-loi/",
+     "lastmod": "2023-02-09T04:03:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/chuyen-danh-finger-ghep-doc-tu-dong-jlmh800b-giai-phap-toi-uu-cho-san-xuat-go-cong-nghiep-hien-dai-10/",
+     "lastmod": "2025-12-16T02:19:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/chuyen-danh-finger-ghep-doc-tu-dong/",
+     "lastmod": "2025-11-13T08:09:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/chuyen-lan-uv-tu-dong-2-lot-1-mau/",
+     "lastmod": "2026-05-05T02:04:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/chuyen-tu-dong-khoan-6-mat/",
+     "lastmod": "2023-02-16T03:42:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/chuyen-vien-nen-1-5-2t-gio/",
+     "lastmod": "2023-02-10T08:23:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cnc-go-cong-nghiep/",
+     "lastmod": "2025-03-18T05:52:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cong-cu-ho-tro-may-lam-mong-duoi-en-cnc-giai-phap-toi-uu-cho-san-xuat-go-hien-dai/",
+     "lastmod": "2024-08-25T13:02:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cong-dung-cua-may-cua-nhieu-luoi-trong-san-xuat-go/",
+     "lastmod": "2025-04-19T10:03:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cong-dung-cua-may-phay-cnc-4-truc-16-dau/",
+     "lastmod": "2025-08-21T02:46:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cong-hang-moi-ve-toi-hom-qua-sang-som-giao-may-lien-khach-chay-hang-tet-ban-giao-may-bao-4-mat-may-lam-mong-am-da-nang-khach-dong-nai/",
+     "lastmod": "2024-01-04T10:31:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cong-nghe-day-chuyen-son-uv-dot-pha-trong-nganh-cong-nghiep-son/",
+     "lastmod": "2024-07-22T19:07:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cong-nghe-may-cha-nham-choi-hien-dai-tien-tien/",
+     "lastmod": "2024-07-05T05:33:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cong-nghe-moi-cho-may-ghep-go-trong-nganh-che-bien-go/",
+     "lastmod": "2024-10-30T08:37:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cong-nghe-moi-cua-may-dan-canh-xu-huong-nam-2025/",
+     "lastmod": "2024-04-26T06:28:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cong-nghe-san-xuat-do-go-noi-that/",
+     "lastmod": "2023-04-17T03:56:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cong-nghe-tao-van-tren-go-co-gi-dac-biet/",
+     "lastmod": "2023-04-06T06:40:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cong-nghe-tren-may-gia-cong-trung-tam-cnc-tien-tien-the-nao/",
+     "lastmod": "2024-08-23T17:42:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cuoi-ngay-ban-giao-may-cha-nham-1m-ho-tro-toi-da-cho-xuong-go-anh-hang-xom/",
+     "lastmod": "2024-11-20T07:59:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cuoi-tuan-ban-giao-may-cat-khoan-phay-nhieu-dau/",
+     "lastmod": "2024-01-04T10:08:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cuoi-tuan-ban-giao-may-ep-cuoc-khach-kcn-tam-phuoc/",
+     "lastmod": "2024-11-20T08:09:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cuoi-tuan-ban-giao-may-khoan-cat-nhieu-dau-cty-kaiser-2/",
+     "lastmod": "2024-01-04T10:25:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cuoi-tuan-loc-long-phat-cnc-ban-giao-2-may-khoan-vai-giuong/",
+     "lastmod": "2024-01-04T09:49:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cuoi-tuan-long-phat-cnc-ban-giao-khach-hang-may-khoan-ngang-cnc-may-khoan-phay-hai-phuong-may-khoan-xeo/",
+     "lastmod": "2024-01-04T10:18:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/cuoi-tuan-lp-ban-giao-may-ghep-doc-va-may-danh-mong-finger-khu-cong-nghiep-tan-binh/",
+     "lastmod": "2024-03-15T08:22:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/danh-gia-top-5-may-cha-nham-choi-dang-mua-nhat-hien-nay/",
+     "lastmod": "2024-07-05T06:03:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dao-tao-va-phat-trien-ky-nang-cho-nhan-vien-van-hanh-may-lam-mong-duong-cnc/",
+     "lastmod": "2024-08-01T03:38:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dau-gio-chieu-ban-giao-may-cha-nham-thung-1m3-tai-tan-uyen/",
+     "lastmod": "2024-11-20T07:24:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dau-gio-chieu-ban-giao-may-cua-ripsaw-khach-binh-phuoc/",
+     "lastmod": "2024-01-04T10:01:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dau-tuan-ban-giao-may-ep-van-cho-khach-hang-tai-ben-cat/",
+     "lastmod": "2024-11-20T07:12:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dau-tuan-ban-giao-may-lam-mong-duoi-en/",
+     "lastmod": "2024-11-20T08:26:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dau-tuan-ban-giao-may-tien-chan-ghe-da-nang-cho-su-may-man-ca-tuan/",
+     "lastmod": "2024-11-20T08:14:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dau-tuan-buoi-sang-long-phat-cnc-ban-giao-may-may-veneer-xuong-moi-khach-than-quen/",
+     "lastmod": "2024-01-04T10:13:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dau-tuan-ma-da-mua-la-thay-loc-den-roi-ban-giao-may-khoan-phay-hai-phuong-cty-dai-loan/",
+     "lastmod": "2024-01-04T09:51:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dau-tuan-may-man-ban-giao-may-cnc-1-dau-tu-dong-thay-dao-anh-khach-thuan-an/",
+     "lastmod": "2024-01-04T08:13:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dau-tuan-may-man-long-phat-cnc-nha-em-ban-giao-may-cha-nham-1m3-buoi-sang-tot-lanh/",
+     "lastmod": "2024-01-04T08:30:42+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/day-chuyen-ep-melamine/",
+     "lastmod": "2023-02-09T02:55:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/day-chuyen-may-lam-mong-duoi-en-tu-dong-2-dau-ket-hop-mong-am-va-mong-duong-lf-6230/",
+     "lastmod": "2026-10-24T08:37:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/day-chuyen-noi-that/",
+     "lastmod": "2026-03-12T09:13:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/day-chuyen-san-xuat-do-go-noi-that/",
+     "lastmod": "2023-04-19T04:28:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/day-chuyen-san-xuat-van-cong-nghiep-tu-dong-tai-long-phat-cnc/",
+     "lastmod": "2024-11-20T09:57:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/day-chuyen-san-xuat-vien-nen-go/",
+     "lastmod": "2023-08-10T08:44:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/day-chuyen-son-cuon/",
+     "lastmod": "2026-05-05T02:05:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/day-chuyen-vien-nen-hoan-toan-tu-dong-cong-suat-20t/",
+     "lastmod": "2023-12-01T02:43:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/demo-2/",
+     "lastmod": "2026-10-09T09:51:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/demo/",
+     "lastmod": "2026-02-07T07:28:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dich-vu/",
+     "lastmod": "2026-04-14T04:32:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/dieu-khac-go-voi-may-cnc-router-bi-quyet-cho-nghe-thuat-hoan-hao/",
+     "lastmod": "2024-06-23T02:30:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/du-an-may-cua-panel-va-may-cnc-4-dau-tai-cong-ty-fusion-vina-bac-ninh/",
+     "lastmod": "2023-03-07T02:32:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/du-an-may-gia-cong-trung-1-dau-tu-thay-dao-ban-chay-nhat-hien-nay/",
+     "lastmod": "2023-03-30T07:27:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/du-an-may-thu-cong-may-tu-dong-may-cnc/",
+     "lastmod": "2023-03-07T02:44:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/g-code/",
+     "lastmod": "2024-09-21T04:34:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/gia-cong-cnc/",
+     "lastmod": "2024-01-11T02:41:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/giai-phap-gia-cong-phuc-tap-voi-may-trung-tam-gia-cong-cnc/",
+     "lastmod": "2024-07-22T20:27:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/giai-phap-khac-phuc-loi-may-cha-nham-thung-thuong-gap-khi-su-dung/",
+     "lastmod": "2024-07-05T13:36:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/giai-phap-tu-dong-hoa-nganh-che-bien-go/",
+     "lastmod": "2023-04-19T07:07:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/giai-quyet-nhanh-cac-su-co-thuong-gap-khi-su-dung-may-cua-nhieu-luoi/",
+     "lastmod": "2024-04-13T10:06:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/giao-2-may-gia-cong-trung-tam-cho-anh-khach-vip-ben-cat/",
+     "lastmod": "2023-05-05T04:16:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/giao-may-khoan-tu-va-may-chuot/",
+     "lastmod": "2023-04-19T08:00:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/gioi-thieu/",
+     "lastmod": "2026-04-15T03:35:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/go-tu-nhien-la-gi/",
+     "lastmod": "2023-04-06T03:10:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/he-thong-vien-nen/",
+     "lastmod": "2023-02-08T09:21:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/hom-nay-la-ngay-cuoi-thang-10-may-man-anh-khach-ruot-ung-ho-con-may-360-do-lam-mong-am-duong-da-chuc-nang/",
+     "lastmod": "2024-01-04T10:09:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/hom-nay-ngay-10-10-ngay-that-la-dep-ban-giao-may-dan-canh-cong-anh-khach-ruot-bac-tan-uyen/",
+     "lastmod": "2024-01-04T09:55:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/hom-qua-chu-nhat-tang-ca-ban-giao-may-dan-canh-6-chuc-nang-lap-dat-va-huong-dan-anh-khach-ruot-chay-hang-gap-cuoi-nam/",
+     "lastmod": "2024-01-04T10:26:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/hon-la-cont-hang-vua-ve-toi-giao-kip-khach-hang-buoi-chieu-may-cha-nham-profile/",
+     "lastmod": "2024-01-04T08:36:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-bao-tri-may-cat-phay-2-dau-dung-cach/",
+     "lastmod": "2024-08-25T14:43:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-bao-tri-may-cua-ban-truot-de-keo-dai-tuoi-tho/",
+     "lastmod": "2024-06-21T09:31:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-bao-tri-may-cua-nhieu-luoi-de-dam-bao-hieu-suat/",
+     "lastmod": "2024-05-13T08:50:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-bao-tri-may-cua-panel-de-keo-dai-tuoi-tho-va-hieu-suat/",
+     "lastmod": "2024-05-13T11:27:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-bao-tri-may-ep-nguoi-dung-cach/",
+     "lastmod": "2024-07-08T06:06:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-bao-tri-may-ep-nong-de-dam-bao-tuoi-tho-va-hieu-suat/",
+     "lastmod": "2024-07-08T11:22:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-bao-tri-may-tien-go-de-dat-hieu-suat-cao/",
+     "lastmod": "2024-07-23T06:22:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-cac-buoc-van-hanh-may-cnc-an-toan-va-dat-hieu-qua-tot-nhat/",
+     "lastmod": "2024-01-15T03:11:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-cach-su-dung-may-cnc-go-chi-tiet-nhat-cho-nguoi-moi/",
+     "lastmod": "2024-04-17T11:29:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-che-tao-may-cnc/",
+     "lastmod": "2023-07-23T04:43:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-chi-tiet-cach-su-dung-may-dan-canh-hieu-qua/",
+     "lastmod": "2024-03-18T13:54:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-chi-tiet-cach-su-dung-may-ep-cao-tan-mang-lai-hieu-qua-nhat/",
+     "lastmod": "2024-02-03T07:13:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-chi-tiet-cach-su-dung-va-cach-chinh-may-bao-4-mat-go-hieu-qua/",
+     "lastmod": "2024-01-18T03:49:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-chi-tiet-mua-luoi-cua-cho-may-cua-panel/",
+     "lastmod": "2024-06-15T08:37:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-chi-tiet-tao-mau-va-gia-cong-go-bang-may-cnc-router/",
+     "lastmod": "2024-06-23T03:28:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-chon-luoi-cua-cho-may-cua-panel-phu-hop/",
+     "lastmod": "2024-07-05T06:58:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-chon-may-ghep-doc-phu-hop-cho-moi-xuong-go/",
+     "lastmod": "2024-07-20T07:29:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-lua-chon-may-dan-canh-phu-hop-cho-xuong-go-cua-ban/",
+     "lastmod": "2024-05-25T09:07:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-su-dung-may-bao-go-cam-tay/",
+     "lastmod": "2023-04-04T06:41:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-su-dung-may-bao-hai-mat-cho-xuong-go-chuyen-nghiep/",
+     "lastmod": "2024-07-10T08:22:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-su-dung-may-cha-nham-choi-hieu-qua-nhat/",
+     "lastmod": "2024-07-03T13:17:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-su-dung-may-cha-nham-thung/",
+     "lastmod": "2023-04-06T08:16:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-su-dung-may-cnc-trung-tam-cnc-cho-nguoi-moi-bat-dau/",
+     "lastmod": "2024-08-25T11:37:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-su-dung-may-cua-rong-an-toan-va-hieu-qua/",
+     "lastmod": "2024-06-16T08:52:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-su-dung-may-ep-nguoi-chi-tiet/",
+     "lastmod": "2024-08-30T19:01:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-su-dung-may-ghep-go-hieu-qua-cho-tho-moc/",
+     "lastmod": "2024-07-22T06:53:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-su-dung-may-lam-mong-am-cnc/",
+     "lastmod": "2024-04-11T02:45:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-su-dung-may-lam-mong-duoi-en-de-hieu-cho-nguoi-moi-bat-dau/",
+     "lastmod": "2024-04-11T06:44:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-su-dung-may-tien-go-cho-nguoi-moi-bat-dau/",
+     "lastmod": "2024-08-01T15:03:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-van-hanh-may-danh-mong-finger-dung-cach/",
+     "lastmod": "2024-07-25T08:02:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-van-hanh-may-ghep-doc-an-toan-va-dat-hieu-qua-tot-nhat/",
+     "lastmod": "2024-08-01T12:20:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/huong-dan-van-hanh-may-lam-mong-duong-cnc-dung-cach/",
+     "lastmod": "2024-07-24T19:25:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ke-hoach-san-xuat-12000-m3-nam/",
+     "lastmod": "2026-10-15T02:16:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ke-hoach-san-xuat-cua-xe-go-tron-3-khoi-1h/",
+     "lastmod": "2026-10-15T02:18:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/keo-dan-canh-go-cong-nghiep-mdf/",
+     "lastmod": "2023-06-21T08:57:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/khac-phuc-loi-may-cua-rong/",
+     "lastmod": "2024-06-21T08:23:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/khac-phuc-ngay-7-loi-pho-bien-may-cat-phay-2-dau-khi-su-dung/",
+     "lastmod": "2024-07-22T12:41:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/kham-pha-8-loi-ich-vuot-troi-cua-may-lam-mong-duong-cnc-trong-nganh-go/",
+     "lastmod": "2024-05-11T04:24:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/kham-pha-cong-nghe-cua-may-khoan-ngang-cnc-trong-che-bien-go/",
+     "lastmod": "2024-07-09T07:10:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/kham-pha-cong-nghe-may-gia-cong-trung-tam-cnc-buoc-dot-pha-trong-san-xuat/",
+     "lastmod": "2024-07-22T10:44:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/kham-pha-tinh-nang-cua-may-danh-mong-finger/",
+     "lastmod": "2024-07-25T06:04:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/kham-pha-tinh-nang-noi-bat-cua-may-cat-phay-2-dau/",
+     "lastmod": "2024-06-21T11:21:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/khi-nao-can-lua-chon-may-cnc-1-dau-may-cnc-nhieu-dau-va-may-cnc-thay-dao-tu-dong/",
+     "lastmod": "2025-08-20T07:02:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/kinh-nghiem-mua-may-cua-nhieu-luoi-chat-luong/",
+     "lastmod": "2025-04-05T06:27:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/kinh-nghiem-mua-may-cua-nhieu-luoi/",
+     "lastmod": "2025-07-25T07:52:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ky-thuat-vien-lap-trinh-cnc/",
+     "lastmod": "2023-02-09T06:27:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/lai-tiep-tuc-tien-1-em-di-ve-nha-moi-cty-my-may-khoan-phay-hai-phuongtrong-thang-nay-tien-het-4-em/",
+     "lastmod": "2024-01-04T10:45:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/lai-tiep-tuc-tien-em-may-lam-mong-am-duong-4-truc-16-dau/",
+     "lastmod": "2024-01-04T10:11:42+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/lam-sao-de-tang-tuoi-tho-may-ep-nguoi/",
+     "lastmod": "2024-08-30T18:47:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/lam-the-nao-de-may-khoan-cnc-6-mat-giup-tang-loi-nhuan/",
+     "lastmod": "2024-08-26T04:30:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/lam-the-nao-de-tang-nang-suat-voi-may-tien-go/",
+     "lastmod": "2024-07-23T07:48:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/lam-the-nao-de-van-hanh-may-cha-nham-go-thung-hieu-qua/",
+     "lastmod": "2023-12-27T12:11:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/lap-trinh-cnc/",
+     "lastmod": "2025-03-18T04:57:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/layout-chuyen-cua-xe-go-tron-350mm-3m/",
+     "lastmod": "2026-10-15T02:18:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/lich-su-hinh-thanh-may-cnc/",
+     "lastmod": "2023-02-09T03:48:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/lien-he/",
+     "lastmod": "2026-04-15T02:17:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loc-may-man-truoc-khi-nghi-le-ban-giao-may-cnc-4-dau/",
+     "lastmod": "2024-01-04T08:19:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-cua-may-bao-2-mat-trong-san-xuat-go-cong-nghiep/",
+     "lastmod": "2024-07-11T05:44:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-cua-may-cua-ban-truot-trong-san-xuat-noi-that/",
+     "lastmod": "2024-06-21T09:20:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-cua-may-ep-cao-tan-trong-viec-san-xuat-san-go-cong-nghiep/",
+     "lastmod": "2024-07-31T12:07:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-cua-may-ep-nong-trong-san-xuat-go-cong-nghiep/",
+     "lastmod": "2024-07-08T09:37:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-cua-may-gia-cong-trung-tam-cnc-trong-nganh-go/",
+     "lastmod": "2024-07-22T10:56:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-cua-may-lam-mong-am-cnc-trong-xuong-go/",
+     "lastmod": "2024-07-29T10:35:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-cua-viec-su-dung-may-dan-canh-trong-che-bien-go-hien-dai/",
+     "lastmod": "2024-05-25T08:33:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-khi-su-dung-may-cat-phay-2-dau/",
+     "lastmod": "2024-08-26T01:49:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-khi-su-dung-may-ep-nguoi-trong-san-xuat-go/",
+     "lastmod": "2024-07-07T17:59:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-khi-su-dung-may-tien-go-cnc-trong-che-bien-go/",
+     "lastmod": "2024-07-22T21:46:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-kinh-te-khi-su-dung-trung-tam-gia-cong-cnc/",
+     "lastmod": "2024-07-22T19:54:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-may-cha-nham-choi-cho-xuong-go-thu-cong-va-quy-mo-nho/",
+     "lastmod": "2024-07-05T06:18:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-may-lam-mong-am-cnc-trong-san-xuat-noi-that/",
+     "lastmod": "2024-04-11T02:59:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-vuot-troi-cua-may-khoan-cnc-6-mat-cho-nganh-go/",
+     "lastmod": "2024-07-09T04:56:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-ich-vuot-troi-tu-may-ghep-doc-cho-san-xuat-noi-that/",
+     "lastmod": "2024-07-20T07:08:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/loi-may-cnc-router-nguyen-nhan-va-cach-khac-phuc-nhanh-chong/",
+     "lastmod": "2024-06-23T05:14:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/long-phat-cnc-ban-giao-may-khoan-mat-uyen-hung-tp-tan-uyen/",
+     "lastmod": "2024-03-15T08:42:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/lua-chon-mua-may-dan-canh-nhu-the-nao-de-phu-hop-voi-nhu-cau/",
+     "lastmod": "2024-03-08T09:40:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/m-code/",
+     "lastmod": "2024-09-21T05:03:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ban-cat-cha-nham-son-lot-ps1300-a16/",
+     "lastmod": "2023-02-11T03:34:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-2-mat-co-the-xu-ly-nhung-loai-go-nao/",
+     "lastmod": "2024-07-11T07:52:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-4-mat-5-truc-rmm516t/",
+     "lastmod": "2026-04-17T03:44:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-4-mat-5-truc-vh-v-hold/",
+     "lastmod": "2026-04-17T03:44:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-4-mat-6-truc-rmm623/",
+     "lastmod": "2026-04-17T03:44:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-4-mat-co-the-gia-cong-nhung-loai-go-nao/",
+     "lastmod": "2024-07-11T10:42:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-4-mat-tu-dong-mb412bz/",
+     "lastmod": "2026-04-17T03:44:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-bon-mat-4-truc-vk-b416b/",
+     "lastmod": "2026-04-17T03:43:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-bon-mat-5-truc/",
+     "lastmod": "2026-07-17T02:16:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-bon-mat-6-truc/",
+     "lastmod": "2026-04-17T03:43:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-bon-mat-qcm/",
+     "lastmod": "2026-04-17T03:44:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-bon-mat-tai-trung-vh-m416/",
+     "lastmod": "2026-04-17T03:43:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-bon-mat-toc-do-cao-qmb-4018-a/",
+     "lastmod": "2026-04-17T03:43:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-bon-mat-va-xe-nhieu-luoi-dung/",
+     "lastmod": "2026-04-17T03:43:24+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-bon-mat-va-xe-nhieu-luoi-ngang/",
+     "lastmod": "2026-04-17T03:43:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-cuon-4-5-6-tac/",
+     "lastmod": "2023-02-09T07:43:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-cuon-bang-tai-tu-dong/",
+     "lastmod": "2023-11-30T02:33:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-cuon-mot-mat-kho-1m/",
+     "lastmod": "2023-06-01T08:22:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-hai-mat-600mm-dao-xoan/",
+     "lastmod": "2026-04-17T03:45:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-hai-mat-dai-loan/",
+     "lastmod": "2026-04-17T03:42:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-mot-mat-2-dao/",
+     "lastmod": "2023-02-09T07:20:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-mot-mat-mot-dao/",
+     "lastmod": "2023-02-11T02:45:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-tham-canh-tu-dong/",
+     "lastmod": "2023-02-11T02:48:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-tham-dai-loan/",
+     "lastmod": "2023-02-16T04:03:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-tu-dong-hai-mat-dao-xoan-2/",
+     "lastmod": "2026-04-17T03:41:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-bao-tu-dong-hai-mat-dao-xoan/",
+     "lastmod": "2026-04-17T03:41:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-be-me-luoi-cd/",
+     "lastmod": "2023-02-17T08:29:24+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-boc-mang-co/",
+     "lastmod": "2023-04-19T08:15:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cao-lap-rap-khung-cao-tan-hoc-keo-k25/",
+     "lastmod": "2026-10-26T06:22:42+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-2-dau-toi-uu-cho-xuong-san-xuat-go/",
+     "lastmod": "2024-07-25T09:39:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-2-phuong-cnc/",
+     "lastmod": "2026-10-15T05:50:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-bo-ghe-hinh-tam-giac/",
+     "lastmod": "2026-10-15T05:44:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-bo-ghe-hinh-thang/",
+     "lastmod": "2026-10-15T05:44:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-bon-canh-cua/",
+     "lastmod": "2026-10-15T06:10:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-bon-canh-tu-dong/",
+     "lastmod": "2026-10-15T06:10:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-chot-sieu-toc/",
+     "lastmod": "2025-11-07T08:06:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-cuc-gu-pallet-tu-dong/",
+     "lastmod": "2026-10-15T02:49:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-dau-veneer-jcmdq/",
+     "lastmod": "2023-11-30T03:12:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-go-ai/",
+     "lastmod": "2026-10-15T06:08:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-go-thong-minh/",
+     "lastmod": "2026-10-15T06:08:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-goc-v-45-do-8-luoi/",
+     "lastmod": "2026-10-15T03:04:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-goc-vuong-90-do-hai-dau/",
+     "lastmod": "2026-10-15T02:48:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-hoi-cnc-lf-j603/",
+     "lastmod": "2025-07-30T07:46:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-hoi-tai-nang/",
+     "lastmod": "2026-10-15T06:04:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-hoi-tu-dong/",
+     "lastmod": "2026-10-15T06:04:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-hoi/",
+     "lastmod": "2026-10-15T05:55:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khac-laser-y1610i/",
+     "lastmod": "2026-10-17T02:44:56+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khoan-bo-da-goc/",
+     "lastmod": "2026-10-22T09:40:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khoan-bo-thang/",
+     "lastmod": "2026-10-15T04:29:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khoan-bon-goc-tu-dong/",
+     "lastmod": "2023-02-16T04:12:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khoan-phay-ranh-hai-dau-gs-24-b/",
+     "lastmod": "2026-10-06T06:23:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khoan-va-cay-oc-gs-58/",
+     "lastmod": "2026-10-06T06:51:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khoan-va-cay-oc-hai-ben-2/",
+     "lastmod": "2026-10-06T08:24:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khoan-va-cay-oc-hai-ben-3-truc/",
+     "lastmod": "2026-10-06T08:14:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khoan-va-phay-hai-dau/",
+     "lastmod": "2026-10-06T07:34:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khoan-va-phay-ranh-khung-ghe/",
+     "lastmod": "2023-02-11T01:46:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khoan-va-phay-tu-dong-gs-62/",
+     "lastmod": "2026-10-06T08:54:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-khuc-go-tron/",
+     "lastmod": "2026-10-15T05:49:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-laser-ban-to-ong/",
+     "lastmod": "2026-10-17T02:45:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-phay-canh-hai-dau-lf-52/",
+     "lastmod": "2026-10-06T06:51:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-phay-hai-dau-1200mm/",
+     "lastmod": "2026-10-15T03:03:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-phay-hai-dau-mjx243b/",
+     "lastmod": "2026-10-15T04:28:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-phay-hai-dau-rmd6025m/",
+     "lastmod": "2026-10-15T03:03:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-phay-hai-dau-tu-dong/",
+     "lastmod": "2026-10-15T04:27:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-phay-hai-dau-xe-tang/",
+     "lastmod": "2026-10-15T04:08:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-phay-ranh-hai-ben-gs-02-1/",
+     "lastmod": "2026-10-06T08:01:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-phay-ranh-hai-ben/",
+     "lastmod": "2023-04-28T03:09:24+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-phoi-tu-dong/",
+     "lastmod": "2026-10-22T09:39:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-rut-mang-co-tu-dong/",
+     "lastmod": "2023-04-19T07:40:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-tu-dong/",
+     "lastmod": "2026-10-15T06:05:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-va-khoan-hai-dau/",
+     "lastmod": "2026-07-16T06:35:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-veneer-1m3/",
+     "lastmod": "2023-02-18T01:51:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-veneer-2m6/",
+     "lastmod": "2023-02-10T06:20:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-veneer-3m1/",
+     "lastmod": "2023-02-18T01:57:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-veneer-3m6/",
+     "lastmod": "2023-02-18T01:54:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cat-veneer-920mg/",
+     "lastmod": "2023-11-29T02:19:30+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cay-oc/",
+     "lastmod": "2026-10-02T08:13:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-1300mm-tai-trung/",
+     "lastmod": "2023-02-11T03:44:42+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-4-mat/",
+     "lastmod": "2023-02-09T09:51:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-bang-cnc/",
+     "lastmod": "2026-10-23T08:50:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-bang-dung-mm-2018/",
+     "lastmod": "2023-02-16T06:11:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-bang-dung-mm-2617/",
+     "lastmod": "2023-02-16T06:15:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-bang-nam-mm-2215/",
+     "lastmod": "2023-02-11T03:25:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-bang-tu-dong-ssa13-h2/",
+     "lastmod": "2023-11-29T05:45:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-canh-3-truc/",
+     "lastmod": "2023-02-11T03:51:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-cay-tron-1-bang/",
+     "lastmod": "2023-02-27T09:18:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-cay-tron-hai-bang/",
+     "lastmod": "2023-02-11T03:58:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-chi-tiet-mx-2310/",
+     "lastmod": "2023-02-16T09:05:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-choi-10-truc-ms/",
+     "lastmod": "2023-02-11T03:38:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-choi-2-ben-hq/",
+     "lastmod": "2026-10-22T07:46:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-choi-4-mat-sms250-w4c4/",
+     "lastmod": "2023-03-25T04:33:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-choi-4-truc-ms/",
+     "lastmod": "2023-02-09T09:49:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-choi-6-truc-dt1300-6s/",
+     "lastmod": "2023-11-29T06:25:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-choi-sxp-x1/",
+     "lastmod": "2023-02-16T06:29:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-cong-2-mat/",
+     "lastmod": "2023-12-12T12:55:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-cuoc/",
+     "lastmod": "2023-02-10T06:40:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-dai-ngang/",
+     "lastmod": "2023-02-16T06:20:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-hai-dau-sq1200p/",
+     "lastmod": "2023-02-11T03:16:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-kim-loai-r-r630/",
+     "lastmod": "2023-11-30T04:29:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-profile/",
+     "lastmod": "2023-04-06T09:48:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-son-2-truc/",
+     "lastmod": "2023-02-16T06:46:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-son-6-tac-3-truc/",
+     "lastmod": "2023-02-11T03:40:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-son-sqg1300/",
+     "lastmod": "2023-05-10T07:17:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-thung-6-tac-sr-rp630/",
+     "lastmod": "2023-02-16T09:01:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-thung-7-tac-2-truc-i-srp700-giai-phap-cha-nham-go-tu-nhien-hieu-qua/",
+     "lastmod": "2026-10-31T06:44:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-thung-7-tac-2-truc-i/",
+     "lastmod": "2026-10-30T03:49:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-thung-7-tac/",
+     "lastmod": "2026-10-30T03:48:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-thung-hai-mat-tu-dong/",
+     "lastmod": "2023-12-11T12:31:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-thung-lp-700rrp/",
+     "lastmod": "2023-11-29T09:10:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-tron-cay-cong/",
+     "lastmod": "2023-02-11T03:54:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-truc-bao-1300mm-bsg2313t-r-r/",
+     "lastmod": "2023-11-30T04:07:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-truc-choi-lf-600/",
+     "lastmod": "2024-11-24T05:25:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-truc-dung/",
+     "lastmod": "2023-02-16T09:12:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-truc-mut/",
+     "lastmod": "2023-02-16T09:14:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-veneer-1300r-rp/",
+     "lastmod": "2024-04-13T09:44:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cha-nham-veneer/",
+     "lastmod": "2025-11-15T09:08:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chep-hinh-mam-tu-dong-mx/",
+     "lastmod": "2023-02-15T08:23:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chep-hinh-trong-cnc/",
+     "lastmod": "2023-02-10T04:31:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chep-hinh-trong-tu-dong/",
+     "lastmod": "2026-07-16T08:19:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chep-hinh-tu-dong-dx-7225b/",
+     "lastmod": "2024-11-23T14:35:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chep-hinh-tu-dong-mx-7225/",
+     "lastmod": "2026-07-16T08:22:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chuot-cay-tron-mc9050c/",
+     "lastmod": "2023-02-10T02:57:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chuot-cay-tron-mc9060/",
+     "lastmod": "2023-02-17T08:02:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chuot-cay-tron-mc9080b/",
+     "lastmod": "2023-02-17T08:04:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chuot-chot-tai-nang/",
+     "lastmod": "2025-10-14T09:32:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chuot-chot-toc-do-cao-mb9010t/",
+     "lastmod": "2023-02-08T07:46:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chuot-song-tron/",
+     "lastmod": "2023-02-10T02:48:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-chuot-tron-cay-cong-zd-16-60-3w/",
+     "lastmod": "2023-02-17T07:59:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-1-dau-cat-tua-lung-ghe-cong/",
+     "lastmod": "2026-10-26T04:11:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-1-dau-thay-12-dao-tu-dong-truc-cua-da-huong/",
+     "lastmod": "2026-10-22T09:30:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-1-dau-thay-dao-lam-go-cong-nghiep-tang-nang-suat/",
+     "lastmod": "2024-11-20T11:03:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-2-dau-thay-12-dao-tu-dong-giai-phap-toi-uu-cho-gia-cong-go/",
+     "lastmod": "2026-09-15T03:37:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-3d/",
+     "lastmod": "2026-10-17T02:56:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-4-truc-16-dau-jx-sm-5200-4x4-ben-kep-lat-servo/",
+     "lastmod": "2026-10-22T08:34:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-4-truc-thay-dao-tu-dong/",
+     "lastmod": "2026-10-26T04:11:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-5-truc-2-dau-lam-viec-dong-thoi-lf-wz2-4d-2z/",
+     "lastmod": "2026-12-08T02:16:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-5-truc-2-dau/",
+     "lastmod": "2026-10-17T02:42:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-5-truc-4-ban-lam-viec-lf54sm-gia-cong-tua-ghe/",
+     "lastmod": "2024-11-24T05:08:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-5-truc-4-ban-lam-viec/",
+     "lastmod": "2026-10-28T03:38:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-5-truc-4-dau/",
+     "lastmod": "2026-11-07T08:51:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-bi-quyet-thanh-cong-cua-doanh-nghiep-go/",
+     "lastmod": "2024-07-27T04:53:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-cat-go-chuyen-lam-thung-loa-tu/",
+     "lastmod": "2026-10-17T10:00:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-la-gi/",
+     "lastmod": "2023-02-08T09:00:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-nesting-1-dau-thay-dao-truc-cua-da-huong-2-mat-ban/",
+     "lastmod": "2026-11-10T02:30:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-nesting-1-dau-thay-dao-truc-cua-da-huong/",
+     "lastmod": "2026-10-22T09:27:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-nesting-4-dau/",
+     "lastmod": "2026-10-17T02:41:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-nganh-go-2/",
+     "lastmod": "2026-11-20T09:37:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-nganh-go/",
+     "lastmod": "2026-12-02T09:15:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-router-5-truc-2-dau-lp-wz2-2a/",
+     "lastmod": "2026-10-17T02:43:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-router-5-truc-4-dau-model-ts-smwz-4d/",
+     "lastmod": "2026-11-10T08:15:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-router-va-may-cat-laser-lua-chon-nao-phu-hop-cho-doanh-nghiep-cua-ban/",
+     "lastmod": "2024-06-23T08:04:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-tien-go-co-nhung-uu-va-nhuoc-diem-gi-trong-san-xuat/",
+     "lastmod": "2023-12-24T11:14:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc-trung-tam-2-ban-tai-nang/",
+     "lastmod": "2026-11-09T08:38:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cnc/",
+     "lastmod": "2023-08-13T09:04:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-ban-truot-nc-sw-400nc/",
+     "lastmod": "2026-10-15T03:05:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-ban-truot-tu-dong-mj6132a/",
+     "lastmod": "2026-10-15T03:02:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-beam-saw/",
+     "lastmod": "2026-10-15T05:53:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-du/",
+     "lastmod": "2026-10-15T06:03:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-go-nho-loai-thu-cong/",
+     "lastmod": "2026-10-15T06:09:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-go-nho-mj-250/",
+     "lastmod": "2026-10-15T06:03:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-khuyet-tat/",
+     "lastmod": "2026-10-15T06:04:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-cnc-mdd-1200/",
+     "lastmod": "2026-10-07T06:04:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-dao-router/",
+     "lastmod": "2026-10-15T05:46:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-dung-mj-345b/",
+     "lastmod": "2026-10-15T05:48:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-mui-router-cnc/",
+     "lastmod": "2026-11-21T03:54:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-mui-router-thich-hop-cho-go-tu-nhien-va-van-ep/",
+     "lastmod": "2026-10-07T06:03:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-ngang-2-5-tac/",
+     "lastmod": "2026-10-15T06:09:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-ngang-3-tac/",
+     "lastmod": "2026-10-15T03:02:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-ngang-4-tac-mj/",
+     "lastmod": "2026-10-15T06:09:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-ngang-luoi-tren/",
+     "lastmod": "2026-10-15T05:46:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-ngang-nhieu-luoi/",
+     "lastmod": "2026-10-15T05:50:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-tam-nhieu-luoi/",
+     "lastmod": "2026-10-15T05:47:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-long-thut/",
+     "lastmod": "2026-10-15T05:53:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-nghieng-ban/",
+     "lastmod": "2026-10-15T05:55:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-nghieng-truc/",
+     "lastmod": "2026-10-15T06:04:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-nhieu-luoi-320mm-1432/",
+     "lastmod": "2026-10-15T05:48:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-nhieu-luoi-truc-duoi-hay-truc-tren/",
+     "lastmod": "2025-04-19T11:18:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-panel-co-the-cat-duoc-nhung-loai-go-nao/",
+     "lastmod": "2024-05-13T12:19:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-panel-mj-1220/",
+     "lastmod": "2026-10-15T05:53:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-panel-mj-330/",
+     "lastmod": "2026-10-15T05:46:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-panel-mj6226a/",
+     "lastmod": "2026-10-15T05:54:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-panel-va-ung-dung-trong-nganh-che-bien-go/",
+     "lastmod": "2024-05-13T11:41:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-ripsaw-tai-trung/",
+     "lastmod": "2026-10-15T05:44:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-rong-tai-trung/",
+     "lastmod": "2026-10-15T02:50:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-xe-go-hop/",
+     "lastmod": "2026-10-15T06:09:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-cua-xe-go-tron-lmj3990x900/",
+     "lastmod": "2026-10-15T06:05:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-6-chuc-nang-tu-dong-hkj-368/",
+     "lastmod": "2026-04-17T03:59:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-6-chuc-nang-tu-dong/",
+     "lastmod": "2026-04-17T04:03:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-7-chuc-nang-hkj-468/",
+     "lastmod": "2026-04-17T04:00:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-7-chuc-nang-sde/",
+     "lastmod": "2026-04-17T04:03:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-7-chuc-nang-tu-dong-keo-eva-pur/",
+     "lastmod": "2026-09-07T08:54:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-7-chuc-nang-tu-dong/",
+     "lastmod": "2026-04-17T04:04:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-8-chuc-nang/",
+     "lastmod": "2026-04-17T04:00:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-cong-tu-dong-keo-eva-pur/",
+     "lastmod": "2024-04-13T09:21:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-cong/",
+     "lastmod": "2023-02-13T03:07:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-doi-tu-dong-se-2105/",
+     "lastmod": "2026-04-17T04:04:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-mini-frt-717/",
+     "lastmod": "2023-02-28T04:05:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-nghieng-45-do-tu-dong-lf-368d/",
+     "lastmod": "2026-12-07T09:35:24+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-nghieng-ban-tu-dong-qr320/",
+     "lastmod": "2023-02-09T09:12:24+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-nghieng-frt/",
+     "lastmod": "2026-10-26T04:26:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-nghieng-thang-tu-dong-lf-570/",
+     "lastmod": "2026-12-05T06:33:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-nghieng-thang-tu-dong/",
+     "lastmod": "2026-12-03T10:06:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-nghieng-thu-cong/",
+     "lastmod": "2026-10-26T04:26:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-nghieng-tu-dong-hm/",
+     "lastmod": "2023-02-09T08:15:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-nhom-to-ong-va-go/",
+     "lastmod": "2026-09-04T09:52:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-thang-10-chuc-nang-tu-dong-hkj-368jfp/",
+     "lastmod": "2026-09-14T08:59:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-thang-10-chuc-nang-tu-dong/",
+     "lastmod": "2026-09-09T03:21:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-thang-6-chuc-nang-phoi-hep/",
+     "lastmod": "2026-04-17T03:59:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-thong-minh-sde105a/",
+     "lastmod": "2026-04-17T04:03:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-thu-cong-mxh-f350/",
+     "lastmod": "2026-10-26T04:25:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-tu-dong-7-chuc-nang/",
+     "lastmod": "2026-04-17T04:01:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-tu-dong-8-chuc-nang/",
+     "lastmod": "2026-04-17T04:00:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-tu-dong-md-368/",
+     "lastmod": "2026-04-17T04:01:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dan-canh-tu-dong-nghieng-45-do/",
+     "lastmod": "2023-07-31T01:30:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-danh-bong-chan-ghe-tu-dong/",
+     "lastmod": "2025-09-17T02:28:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-danh-mong-da-nang-mot-dau/",
+     "lastmod": "2023-02-17T06:30:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-danh-mong-finger-lan-keo-mxb5012-1/",
+     "lastmod": "2023-02-15T07:19:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dong-dai-tu-dong/",
+     "lastmod": "2023-06-13T08:51:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dong-lo-xo-ban-tu-dong/",
+     "lastmod": "2026-04-20T09:54:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-dua-phoi-4-banh/",
+     "lastmod": "2023-02-15T08:53:30+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-duc-go-cnc-12-dau/",
+     "lastmod": "2026-10-17T02:44:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-duc-go-mini/",
+     "lastmod": "2026-10-17T02:44:30+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-duc-lo-da-cnc-5-truc-800x1200/",
+     "lastmod": "2026-09-14T03:42:30+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-duc-lo-da/",
+     "lastmod": "2026-11-10T02:51:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-duc-mong-vuong/",
+     "lastmod": "2023-02-17T07:54:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-cao-tan-45t/",
+     "lastmod": "2026-10-15T06:20:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-cao-tan-kho-nho/",
+     "lastmod": "2026-10-15T06:20:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-cao-tan-trong-san-xuat-cac-san-pham-go-uon-cong/",
+     "lastmod": "2024-08-26T05:56:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-hut-chan-khong-can-mang-pvc/",
+     "lastmod": "2026-10-15T06:27:24+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-hut-chan-khong/",
+     "lastmod": "2026-10-15T06:20:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-khung-2-mat/",
+     "lastmod": "2026-10-15T06:48:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-khung-cao-tan-kieu-chu-a-mh2324b/",
+     "lastmod": "2026-10-26T06:22:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-mang-chan-khong-3d/",
+     "lastmod": "2026-10-22T07:48:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-nguoi-2-thot/",
+     "lastmod": "2026-10-15T06:40:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-nguoi-co-uu-diem-gi-noi-bat/",
+     "lastmod": "2024-08-26T06:57:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-nong-100t-1-khe/",
+     "lastmod": "2026-10-15T06:26:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-nong-120t-3-khe-plc/",
+     "lastmod": "2026-10-15T06:23:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-nong-3-khe-100t/",
+     "lastmod": "2026-10-15T06:25:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-nong-5-tang/",
+     "lastmod": "2026-10-15T06:27:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-nong-nap-xuat-phoi-tu-dong-dt1-v68-3-20/",
+     "lastmod": "2026-10-15T06:22:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-van-600t-8-khe/",
+     "lastmod": "2026-10-15T06:25:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ep-van-go-la-gi-nguyen-li-hoat-dong-cua-may-ep-van-go/",
+     "lastmod": "2024-03-26T10:36:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gap-phoi-tu-dong-2/",
+     "lastmod": "2024-01-17T07:54:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gap-phoi-tu-dong/",
+     "lastmod": "2023-02-15T08:56:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-cao-tan-cgpb/",
+     "lastmod": "2026-10-15T07:05:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-cao-tan-duoc-ung-dung-nhu-the-nao-trong-che-bien-go/",
+     "lastmod": "2024-01-08T02:09:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-doc-thu-cong-mh1225/",
+     "lastmod": "2026-10-15T07:00:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-doc-tu-dong-mh1225-b/",
+     "lastmod": "2026-10-15T07:00:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-khung-cao-tan/",
+     "lastmod": "2026-10-26T06:22:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-ngang-hoi-my2500-10b/",
+     "lastmod": "2026-10-15T07:03:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-ngang-hoi/",
+     "lastmod": "2026-10-15T07:03:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-ngang-thuy-luc/",
+     "lastmod": "2026-10-15T07:03:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-tam-cao-tan/",
+     "lastmod": "2026-10-15T06:46:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-thuy-luc-4-mat-mh1362-4/",
+     "lastmod": "2026-10-15T07:01:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-veeneer-tai-nang/",
+     "lastmod": "2024-04-13T09:13:30+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-ghep-veneer-bang-nhiet/",
+     "lastmod": "2023-02-15T08:47:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gia-cong-trung-tam-1-dau-thay-dao-tu-dong-toc-do-cao/",
+     "lastmod": "2024-11-20T11:13:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gia-cong-trung-tam-cnc-2-ban-di-chuyen/",
+     "lastmod": "2026-10-26T04:11:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gia-cong-trung-tam-cnc-3-truc/",
+     "lastmod": "2026-10-17T09:59:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gia-cong-trung-tam-cnc-5-truc/",
+     "lastmod": "2026-11-25T04:08:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gia-cong-trung-tam-cnc-dct2412-hz/",
+     "lastmod": "2026-10-17T02:54:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gia-cong-trung-tam-cnc-dct2412-hzj/",
+     "lastmod": "2026-10-26T04:13:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gia-cong-trung-tam-cnc-hai-mat-ban/",
+     "lastmod": "2026-11-09T09:57:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gia-cong-trung-tam-cnc-jx-zx1000-4x4-2/",
+     "lastmod": "2026-10-17T02:42:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gia-cong-trung-tam-cnc-jx-zx1000-4x4/",
+     "lastmod": "2026-10-17T02:57:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-gia-cong-trung-tam-mat-ban-di-chuyen/",
+     "lastmod": "2026-10-17T10:00:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-hut-bui-2-thung/",
+     "lastmod": "2023-02-15T09:10:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-hut-bui-cong-nghiep-cnc/",
+     "lastmod": "2024-07-25T10:31:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-hut-bui-loc-xoay/",
+     "lastmod": "2025-08-15T06:57:56+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-hut-bui/",
+     "lastmod": "2026-05-05T02:05:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-hut-chan-khong-3d/",
+     "lastmod": "2026-10-22T07:44:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-hut-chan-khong-tu-dong/",
+     "lastmod": "2026-10-22T08:46:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khac-laser-2/",
+     "lastmod": "2026-10-17T02:44:42+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khac-laser-ls-1930/",
+     "lastmod": "2023-02-10T06:46:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-2-dau-xoay-do/",
+     "lastmod": "2026-10-02T08:14:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-3-hang/",
+     "lastmod": "2023-05-27T03:07:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-6-mat-cnc-da-6r-giai-phap-khoan-phay-tu-dong-cho-xuong-san-xuat-noi-that/",
+     "lastmod": "2026-10-31T06:15:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ban-le-5-dau/",
+     "lastmod": "2023-05-19T02:34:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ban-le-bon-dau/",
+     "lastmod": "2023-02-11T01:56:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ban-le-hai-dau/",
+     "lastmod": "2023-02-11T01:50:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ban-le-mot-dau/",
+     "lastmod": "2023-02-11T01:53:24+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ban/",
+     "lastmod": "2026-10-02T08:12:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-bo-3-goc-hinh-thang/",
+     "lastmod": "2023-02-16T04:14:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-bon-hang-tu-dong/",
+     "lastmod": "2026-10-02T08:07:56+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-cam-tu-dong-jy2/",
+     "lastmod": "2026-10-02T08:14:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-cay-oc-2-ben-lung-tua-ghe-tu-dong/",
+     "lastmod": "2023-02-11T01:42:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-cay-oc-lung-ghe-tu-dong/",
+     "lastmod": "2023-02-16T04:05:24+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-cay-oc-lung-ghe/",
+     "lastmod": "2023-02-16T03:55:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-dung-12-dau-thuy-luc/",
+     "lastmod": "2026-10-02T08:13:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-gian-18-dau/",
+     "lastmod": "2026-10-02T08:13:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-hai-chieu-mat-tren-duoi-mzb73022/",
+     "lastmod": "2026-10-27T09:53:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-hai-phuong-hang-vua-ve-khach-da-dat-giao-ngay/",
+     "lastmod": "2024-11-20T07:32:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ket-hop-cua-long-tu-dong-cnc-1325a/",
+     "lastmod": "2026-10-07T06:03:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-khung-me-ghe/",
+     "lastmod": "2023-02-16T03:48:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-lien-ket-hai-dau/",
+     "lastmod": "2026-10-02T08:07:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-lien-ket-mz73212d/",
+     "lastmod": "2023-02-11T02:05:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-mong-go-tam-giac/",
+     "lastmod": "2023-04-28T03:03:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ngang-1-dau/",
+     "lastmod": "2026-10-02T08:15:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ngang-4-dau/",
+     "lastmod": "2026-10-02T08:14:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ngang-6-dau/",
+     "lastmod": "2026-10-02T08:14:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ngang-cay-oc-tu-dong/",
+     "lastmod": "2026-10-02T08:15:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ngang-hai-dau-ckz-340/",
+     "lastmod": "2026-10-27T09:37:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-ngang-hai-dau-cnc-ckz-350/",
+     "lastmod": "2026-10-27T09:35:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-nghieng-4-dau/",
+     "lastmod": "2023-05-19T02:27:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-phay-14-dau/",
+     "lastmod": "2026-10-02T08:15:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-phay-hai-phuong-vua-nong-vua-thoi-ve-con-nao-la-het-con-do/",
+     "lastmod": "2024-03-15T08:12:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-phun-keo-dong-chot-go-lf-19a/",
+     "lastmod": "2026-10-26T04:19:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-sau-hang-tu-dong/",
+     "lastmod": "2023-02-09T06:56:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-sau-mat-2-dau/",
+     "lastmod": "2023-02-16T03:15:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-sau-mat-cnc-2-cum-dau-khoan/",
+     "lastmod": "2026-10-23T10:17:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-sau-mat-cnc-hai-truc/",
+     "lastmod": "2023-06-01T08:12:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-sau-mat-cnc-skd-6l/",
+     "lastmod": "2023-02-08T07:51:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-sau-mat-cnc/",
+     "lastmod": "2026-04-22T09:25:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-sau-mat-hai-ban-lam-viec/",
+     "lastmod": "2023-02-08T06:44:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-sau-mat-phay-canh-cnc/",
+     "lastmod": "2023-02-16T03:09:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-xeo-6-dau/",
+     "lastmod": "2024-03-14T10:32:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-xeo-hai-dau-tu-dong/",
+     "lastmod": "2025-12-09T07:10:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-khoan-xeo-tu-dong-hai-ben/",
+     "lastmod": "2026-07-16T06:41:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lac-mong-am-gs/",
+     "lastmod": "2026-10-22T07:45:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-am-8-dau/",
+     "lastmod": "2023-02-10T02:45:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-am-cnc-10-dau/",
+     "lastmod": "2025-09-27T08:50:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-am-cnc-4-dau/",
+     "lastmod": "2026-11-21T06:03:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-am-ms-3112/",
+     "lastmod": "2023-02-17T06:22:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-am-oval-2m-jx-sc2200/",
+     "lastmod": "2023-11-29T09:44:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-am-oval-4-dau/",
+     "lastmod": "2026-04-22T09:24:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-da-nang-hai-phuong-lf-2800/",
+     "lastmod": "2026-10-27T09:41:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-da-nangthong-so-ky-thuat-thong-so-ky-thuat/",
+     "lastmod": "2023-02-10T02:26:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-duoi-en-2-dau-tu-dong/",
+     "lastmod": "2026-10-26T06:19:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-duong-1-dau/",
+     "lastmod": "2023-02-17T04:34:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-duong-2-dau-6-dao/",
+     "lastmod": "2023-02-15T07:19:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-duong-2-dau-cnc-lp-813/",
+     "lastmod": "2026-10-26T06:18:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-duong-2-dau-cnc-msk-2218a/",
+     "lastmod": "2026-10-26T06:18:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-duong-2-dau/",
+     "lastmod": "2026-10-26T06:15:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-duong-cnc-hai-dau/",
+     "lastmod": "2023-02-10T02:15:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-duong-cnc/",
+     "lastmod": "2025-10-06T07:21:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lam-mong-duong-hai-dau-cnc-gs-26/",
+     "lastmod": "2023-02-17T04:30:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lan-keo-hai-mat-1300mm/",
+     "lastmod": "2026-05-05T02:10:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lan-son-uv-mot-truc/",
+     "lastmod": "2026-05-05T02:05:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-lan-uv-2-truc/",
+     "lastmod": "2026-05-05T02:10:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-long-dung/",
+     "lastmod": "2026-10-15T05:47:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-da-nang-mf2718b-i/",
+     "lastmod": "2023-02-17T08:23:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-da-nang/",
+     "lastmod": "2025-10-21T06:28:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-dao-da-nang-mf-2718d/",
+     "lastmod": "2023-02-17T08:34:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-dao-da-nang-thu-cong-mf2718c-iii/",
+     "lastmod": "2026-10-22T05:49:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-dao-manh-tu-dong-mf250/",
+     "lastmod": "2023-02-17T08:09:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-dao-thang-thu-cong-mf207/",
+     "lastmod": "2023-02-17T08:32:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-dao-thang-tu-dong-mf2518/",
+     "lastmod": "2023-02-10T03:02:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-dao-tubi-tu-dong/",
+     "lastmod": "2026-06-23T08:34:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-luoi-cua-long-mf6220/",
+     "lastmod": "2023-02-10T03:12:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-luoi-cua-long-tu-dong/",
+     "lastmod": "2025-11-11T09:19:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-luoi-cua-mam-tu-dong/",
+     "lastmod": "2025-10-07T04:02:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-luoi-cua-tu-dong-mf127-mf127c/",
+     "lastmod": "2023-02-17T08:25:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mai-luoi-dao-tu-dong-mf-2510cnc/",
+     "lastmod": "2024-11-24T05:33:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-may-veneer-bang-chi-mh-1114/",
+     "lastmod": "2023-02-15T08:39:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-may-veneer-bang-chi/",
+     "lastmod": "2023-02-15T08:42:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-may-veneer-tu-dong-boi-keo/",
+     "lastmod": "2026-10-22T06:02:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-may-veneer-tu-dong-s-1800/",
+     "lastmod": "2023-02-15T08:32:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-may-veneer-tu-dong-s-980/",
+     "lastmod": "2023-02-15T08:35:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-mong-am-10-dau/",
+     "lastmod": "2023-02-15T07:19:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-nang-ha-con-lan-lf-2-5t/",
+     "lastmod": "2025-11-12T05:49:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-nen-khi-cong-nghiep/",
+     "lastmod": "2024-08-02T11:53:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-noi-veneer/",
+     "lastmod": "2023-02-10T06:18:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-panel-saw-cmj-330/",
+     "lastmod": "2026-10-15T02:48:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-panel-saw-cnc-sk/",
+     "lastmod": "2026-10-15T05:55:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-panel-saw-co-ban-nang-van-tu-dong/",
+     "lastmod": "2026-10-15T06:04:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-panel-saw-la-gi-huong-dan-su-dung-may-panel-saw-hieu-qua-nhat/",
+     "lastmod": "2024-02-13T07:59:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-bo-goc-r/",
+     "lastmod": "2023-02-17T07:46:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-cnc-5-truc-1-dau-thay-dao-tu-dong-ts-wz2-8d/",
+     "lastmod": "2026-11-04T06:52:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-cnc-5-truc-3-dau-thay-dao-tu-dong/",
+     "lastmod": "2026-10-28T02:49:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-cnc-8-truc-32-dao-jx/",
+     "lastmod": "2026-10-22T07:42:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-cnc-la-gi-nhung-thong-tin-chi-tiet-cua-may-phay-cnc-nen-biet/",
+     "lastmod": "2024-02-07T07:20:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-cnc-lam-chan-ghe-4-truc-16-dao-jx-zx1000-4x4/",
+     "lastmod": "2026-04-22T09:26:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-cnc-lam-mong-am-duong-da-chuc-nang-4-truc-16-dau-quay-360-do/",
+     "lastmod": "2026-10-17T02:44:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-cnc/",
+     "lastmod": "2023-07-20T03:28:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-dinh-hinh-khoan-va-cay-oc-chan-ghe-tu-dong/",
+     "lastmod": "2023-02-16T04:09:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-khoan-cay-oc-chan-ghe/",
+     "lastmod": "2023-05-06T08:50:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-mong-khung-cua-da-nang/",
+     "lastmod": "2023-08-01T08:08:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-ranh-hoc-tu-ngan-keo/",
+     "lastmod": "2023-02-15T07:19:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-ranh-mong-bo-eke-ghe/",
+     "lastmod": "2023-02-15T07:19:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-router-chep-hinh-tu-dong-mx7216d/",
+     "lastmod": "2023-02-15T08:19:30+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-router-luoi-tren/",
+     "lastmod": "2023-02-17T11:57:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-router-nam/",
+     "lastmod": "2023-02-17T11:55:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-tien-chan-ghe-cnc-mcj13020p/",
+     "lastmod": "2026-11-07T09:15:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-tien-cnc-5-truc/",
+     "lastmod": "2026-10-31T08:53:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-tien-cnc-8-truc-32-dao-lf-zx1000-4x8-nang-cap-8-servo-tien-phay-go-tu-nhien-toc-do-cao/",
+     "lastmod": "2026-10-24T10:17:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-tien-cnc-8-truc-40-dao/",
+     "lastmod": "2026-10-17T06:35:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-tien-go/",
+     "lastmod": "2026-11-18T09:10:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-tubi-2-mat-cnc-2-truc/",
+     "lastmod": "2023-02-15T07:19:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-tubi-chep-hinh-tu-dong/",
+     "lastmod": "2023-02-15T07:19:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phay-tubi-cnc-4-dao/",
+     "lastmod": "2026-04-27T03:50:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phu-bu/",
+     "lastmod": "2026-05-05T02:05:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phun-keo/",
+     "lastmod": "2023-02-10T06:28:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phun-son-va-ung-dung-trong-day-chuyen-son-uv/",
+     "lastmod": "2024-07-25T10:01:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phun-tu-dong-cap-day-dai-kho/",
+     "lastmod": "2023-04-05T09:40:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-phun-tu-dong/",
+     "lastmod": "2023-04-05T09:36:56+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-quet-3d-cam-tay-nkscan-w/",
+     "lastmod": "2026-10-22T09:17:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-rap-khung-tu-cabinet/",
+     "lastmod": "2026-10-15T06:48:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-rap-khung-tu-tu-dong/",
+     "lastmod": "2026-10-15T07:04:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-router-2-phuong-thay-dao-tu-dong/",
+     "lastmod": "2026-10-26T06:27:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-router-go-uon-cong/",
+     "lastmod": "2026-10-17T02:41:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-say-uv-2-den-2/",
+     "lastmod": "2026-05-05T02:09:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-say-uv-2-den/",
+     "lastmod": "2026-05-05T02:09:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-son-canh-uv-tu-dong/",
+     "lastmod": "2026-05-05T02:09:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-sua-canh-bo-goc/",
+     "lastmod": "2026-10-26T04:27:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tan-dinh/",
+     "lastmod": "2023-06-06T02:34:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tao-van-go-hai-mat-nong-2/",
+     "lastmod": "2024-04-26T08:32:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tao-van-go-hai-mat-nong/",
+     "lastmod": "2024-04-26T08:28:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tao-van-go-mot-mat/",
+     "lastmod": "2023-02-10T06:43:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-cnc-giai-phap-gia-cong-chinh-xac-hieu-qua/",
+     "lastmod": "2025-03-12T06:35:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-go-cnc-4-truc-l623ax/",
+     "lastmod": "2023-02-17T11:11:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-go-cnc-nap-phoi-tu-dong-2/",
+     "lastmod": "2026-07-16T09:25:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-go-cnc315s/",
+     "lastmod": "2023-02-10T03:32:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-go-hai-dau-cnc/",
+     "lastmod": "2023-02-17T11:05:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-go-mc3035x/",
+     "lastmod": "2023-02-10T03:34:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-go-thu-cong-tien-go-thu-cong-bang-tay/",
+     "lastmod": "2023-02-08T09:03:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-go-thu-cong/",
+     "lastmod": "2023-02-17T11:18:30+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-nap-phoi-tu-dong-truc-choi-danh-bong/",
+     "lastmod": "2023-02-17T11:14:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-num-tay-nam-hoc-keo/",
+     "lastmod": "2023-02-10T03:36:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-phay-cnc-4-truc-cha-nham/",
+     "lastmod": "2026-10-17T04:19:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-phay-khoan-cnc-by-112/",
+     "lastmod": "2026-10-17T08:59:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tien-toc-do-cao/",
+     "lastmod": "2023-02-17T11:29:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tu-dong-mong-duong-mdk_3113b/",
+     "lastmod": "2023-03-29T10:09:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tubi-1-truc/",
+     "lastmod": "2026-10-26T06:26:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tubi-2-truc/",
+     "lastmod": "2026-10-26T06:26:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tubi-ban-truot-1-truc/",
+     "lastmod": "2026-10-26T06:26:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tubi-hai-truc-mx53110/",
+     "lastmod": "2026-10-26T06:26:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-tubi-nghieng-truc/",
+     "lastmod": "2026-10-26T06:27:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-xe-nan-cong-nhieu-luoi/",
+     "lastmod": "2026-10-15T06:08:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-xep-thanh-pallet-tu-dong-loai-lon/",
+     "lastmod": "2024-01-04T11:00:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-xep-thanh-pallet-tu-dong-loai-nho/",
+     "lastmod": "2024-01-04T11:20:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/may-xep-thanh-pallet-tu-dong-loai-trung/",
+     "lastmod": "2024-01-04T11:15:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/meo-tiet-kiem-chi-phi-khi-su-dung-may-cha-nham-thung/",
+     "lastmod": "2024-07-05T14:05:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/mo-ta-chuong-trinh-robot-phun-son-3d/",
+     "lastmod": "2023-04-05T06:50:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/mo-xuong-can-nhung-dong-may-gi/",
+     "lastmod": "2023-07-27T07:13:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/mo-xuong-san-xuat-noi-that-go-cong-nghiep-can-nhung-dong-may-gi/",
+     "lastmod": "2023-05-10T09:56:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/mong-am-oval-4-dau-2m-ve-nha-anh-hang-xom/",
+     "lastmod": "2024-01-04T09:56:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/mot-so-luu-y-khi-chon-lua-go-noi-that/",
+     "lastmod": "2023-04-06T09:21:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/my-account/",
+     "lastmod": "2026-01-06T03:53:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nang-cao-chat-luong-san-pham-voi-may-cat-phay-2-dau/",
+     "lastmod": "2024-08-25T13:39:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nang-cao-hieu-suat-san-xuat-voi-may-cha-nham-thung-tu-dong/",
+     "lastmod": "2024-07-05T13:00:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nen-mua-may-cua-ban-truot-loai-nao/",
+     "lastmod": "2023-04-04T03:25:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhan-vien-kinh-doanh/",
+     "lastmod": "2023-02-09T06:30:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhan-vien-van-hanh-may-phay-cnc/",
+     "lastmod": "2023-02-09T06:18:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhu-cau-lua-chon-su-dung-may-cnc-nesting-hien-nay-nhu-the-nao/",
+     "lastmod": "2023-12-30T13:21:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-cai-tien-cong-nghe-moi-trong-may-ep-nguoi/",
+     "lastmod": "2024-08-30T18:30:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-cau-hoi-thuong-gap-khi-su-dung-may-khoan-cnc-6-mat/",
+     "lastmod": "2024-08-26T04:20:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-dieu-ban-can-biet-ve-may-cua-nhieu-luoi/",
+     "lastmod": "2024-05-13T08:29:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-dieu-can-biet-khi-mua-may-ep-cao-tan-cho-nha-may-san-xuat-go/",
+     "lastmod": "2024-07-08T09:15:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-dieu-can-biet-ve-may-khoan-cnc-6-mat-truoc-khi-dau-tu/",
+     "lastmod": "2024-08-26T04:05:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-dieu-can-biet-ve-may-khoan-tu-dong/",
+     "lastmod": "2023-02-08T09:09:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-dong-may-ep-go-nao-duoc-dung-nhieu-nhat-hien-nay/",
+     "lastmod": "2024-03-27T12:24:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-dong-may-khoan-nam-duoc-ung-dung-nhieu-nhat-hien-nay/",
+     "lastmod": "2024-04-01T06:17:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-dong-may-khoan-ngang-nhieu-dau-pho-bien-nhat-hien-nay/",
+     "lastmod": "2024-04-10T09:15:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-loi-may-cua-ban-truot-thuong-gap-va-cach-khac-phuc/",
+     "lastmod": "2024-06-21T10:39:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-loi-thuong-gap-khi-su-dung-may-bao-4-mat-va-cach-khac-phuc/",
+     "lastmod": "2024-07-11T10:20:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-loi-thuong-gap-khi-su-dung-may-ghep-go-va-cach-khac-phuc/",
+     "lastmod": "2024-08-01T13:45:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-loi-thuong-gap-khi-su-dung-may-tien-go-va-cach-khac-phuc/",
+     "lastmod": "2024-07-23T08:09:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-luu-y-khi-su-dung-may-khoan-ngang-tu-dong-de-dat-hieu-qua-cao/",
+     "lastmod": "2024-01-26T04:39:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-luu-y-quan-trong-khi-su-dung-may-bao-4-mat/",
+     "lastmod": "2024-07-11T10:56:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/nhung-tinh-nang-noi-bat-cua-may-cua-panel-ma-ban-nen-biet/",
+     "lastmod": "2024-05-13T11:07:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/phan-biet-may-cua-nhieu-luoi-va-may-cua-rong/",
+     "lastmod": "2025-04-19T10:25:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/phu-kien-may-cua-ban-truot/",
+     "lastmod": "2023-07-30T07:43:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/phu-kien-quan-trong-cho-may-ghep-go-ban-nen-biet/",
+     "lastmod": "2024-10-30T08:07:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/product/may-cnc-chep-hinh-tu-dong-lp-7225a/",
+     "lastmod": "2026-12-04T07:48:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/quan-trong-cac-tieu-chi-chon-mua-may-khoan-cnc-6-mat/",
+     "lastmod": "2024-07-09T04:36:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/quy-trinh-san-xuat-vien-nen-mun-cua-tai-long-phat-cnc/",
+     "lastmod": "2023-02-09T02:20:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/robot-khoan-tua-ghe/",
+     "lastmod": "2023-08-01T09:49:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/robot-sau-truc/",
+     "lastmod": "2023-06-13T09:19:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/san-pham/",
+     "lastmod": "2026-10-28T09:37:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/san-xuat-do-go-noi-that/",
+     "lastmod": "2023-04-17T03:27:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/sang-som-ban-giao-may-chep-hinh-chi-khach-de-thuong-ben-cat/",
+     "lastmod": "2024-01-04T10:23:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/sang-som-tinh-mo-long-phat-cnc-ban-giao-may-cnc-1-dau-thay-dao/",
+     "lastmod": "2024-01-04T09:58:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/set-up-xuong-cho-mot-vi-khach-dac-biet-tai-tan-uyen/",
+     "lastmod": "2023-03-30T06:58:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/set-up-xuong-moi-cho-1-vi-khach-hang-nguoi-quen-gioi-thieu/",
+     "lastmod": "2023-03-30T08:01:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/shop/",
+     "lastmod": "2026-01-06T03:53:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-do-dieu-khien-may-cnc/",
+     "lastmod": "2023-07-27T06:44:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-cac-dong-may-cha-nham-thung-pho-bien-hien-nay/",
+     "lastmod": "2024-07-04T10:11:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-cac-dong-may-ghep-doc-tot-nhat-hien-nay/",
+     "lastmod": "2024-08-01T13:18:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-cac-loai-may-bao-2-mat-tren-thi-truong-hien-nay/",
+     "lastmod": "2024-07-11T06:11:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-cac-loai-may-ghep-go-uu-va-nhuoc-diem/",
+     "lastmod": "2024-10-30T07:36:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-may-cha-nham-choi-voi-cac-phuong-phap-cha-nham-truyen-thong/",
+     "lastmod": "2024-07-03T13:29:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-may-cnc-trung-tam-cnc-va-may-tien-truyen-thong-tinh-nang-va-hieu-suat/",
+     "lastmod": "2024-08-25T11:02:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-may-cua-nhieu-luoi-va-may-cua-truyen-thong/",
+     "lastmod": "2024-08-01T05:01:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-may-dan-canh-tu-dong-va-may-dan-canh-ban-tu-dong/",
+     "lastmod": "2025-01-24T15:56:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-may-ep-cao-tan-voi-cac-phuong-phap-ep-truyen-thong/",
+     "lastmod": "2024-07-31T12:45:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-may-ep-nong-va-may-ep-nguoi-lua-chon-nao-tot-hon/",
+     "lastmod": "2024-07-08T12:46:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-may-khoan-cnc-6-mat-voi-cac-loai-may-khoan-khac/",
+     "lastmod": "2024-07-09T05:18:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-may-khoan-ngang-cnc-voi-may-khoan-truyen-thong/",
+     "lastmod": "2024-07-09T10:45:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-may-lam-mong-duong-cnc-voi-phuong-phap-truyen-thong/",
+     "lastmod": "2024-07-25T18:58:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/so-sanh-may-tien-go-thu-cong-va-may-tien-go-cnc/",
+     "lastmod": "2024-07-23T06:47:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/su-kien-trien-lam-fifawood-thang-8-2023/",
+     "lastmod": "2024-01-04T05:53:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tai-sao-may-danh-mong-finger-duoc-cac-xuong-go-ua-chuong/",
+     "lastmod": "2024-10-13T17:06:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tai-sao-may-khoan-ngang-cnc-la-su-lua-chon-hoan-hao-cho-xuong-go-cua-ban/",
+     "lastmod": "2024-07-09T06:38:51+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tai-sao-nen-dau-tu-may-bao-4-mat-cho-xuong-go-cua-ban/",
+     "lastmod": "2024-07-11T09:53:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tai-sao-nen-dau-tu-may-ep-nguoi-cho-xuong-go/",
+     "lastmod": "2024-08-26T06:35:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tang-nang-suat-may-cua-nhieu-luoi-hien-dai-cho-xuong-go/",
+     "lastmod": "2024-05-13T08:04:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tham-du-trien-lam-quoc-te-sky-expo/",
+     "lastmod": "2023-07-06T03:24:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/thu-moi-tham-du-hoi-cho-trien-lam-quoc-te-lan-thu-12/",
+     "lastmod": "2023-02-09T04:00:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/thu-moi-trien-lam-bifa-wood-2022/",
+     "lastmod": "2023-02-09T02:51:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/thuat-ngu-trong-nganh-go-cnc/",
+     "lastmod": "2024-09-21T05:54:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tien-em-may-khoan-phay-hai-phuong-ve-ngoi-nha-moi/",
+     "lastmod": "2024-01-04T09:46:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tien-hai-anh-em-sinh-doi-qua-nha-moi-ban-giao-may-lam-mong-am-oval-4-dau/",
+     "lastmod": "2024-01-04T10:16:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tiep-tuc-dau-gio-chieu-tranh-thu-giao-may-khoan-phay-hai-phuong-khach-hang/",
+     "lastmod": "2024-03-15T08:31:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tiet-kiem-chi-phi-voi-may-ghep-doc-chat-luong-cao/",
+     "lastmod": "2024-08-01T11:56:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tieu-chuan-nhap-khau-vien-nen-mun-cua-cua-mot-so-nuoc-tren-the-gioi/",
+     "lastmod": "2024-02-19T09:26:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tim-hieu-chi-tiet-cac-dong-may-khoan-ban-ngang-moi-nhat-hien-nay/",
+     "lastmod": "2024-04-09T08:45:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tim-hieu-may-cat-phay-2-dau-hieu-qua-tai-long-phat-cnc/",
+     "lastmod": "2024-08-25T17:13:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tim-hieu-nguyen-nhan-va-cach-khac-phuc-loi-khi-van-hanh-may-cua-rong-ripsaw/",
+     "lastmod": "2024-01-29T07:04:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tim-hieu-ve-vien-nen-mun-cua/",
+     "lastmod": "2023-02-08T09:57:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tin-tuc/",
+     "lastmod": "2026-03-18T10:14:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tinh-nang-noi-bat-cua-may-tien-go-hien-dai/",
+     "lastmod": "2024-07-23T07:09:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tinh-nang-vuot-troi-cua-may-lam-mong-duoi-en-long-phat-cnc/",
+     "lastmod": "2024-04-11T09:33:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/toi-uu-hoa-chi-phi-san-xuat-voi-may-ghep-go/",
+     "lastmod": "2026-04-14T04:27:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/toi-uu-hoa-quy-trinh-san-xuat-noi-that-voi-may-lam-mong-am-cnc/",
+     "lastmod": "2024-07-29T11:11:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/toi-uu-nang-suat-san-xuat-go-voi-may-ep-cao-tan/",
+     "lastmod": "2024-11-03T08:47:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/toi-uu-quy-trinh-san-xuat-go-voi-may-cnc-trung-tam-cnc-tot-1/",
+     "lastmod": "2024-08-25T12:22:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tong-hop-5-may-cnc-go-duoc-nhieu-doanh-nghiep-lua-chon/",
+     "lastmod": "2024-04-26T13:44:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tong-hop-5-may-dan-canh-tu-dong-pho-bien-nhat-hien-nay/",
+     "lastmod": "2024-03-13T11:59:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tong-hop-cac-dong-may-lam-go-cong-nghiep/",
+     "lastmod": "2023-05-03T02:58:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-3-dong-may-khoan-6-mat-duoc-su-dung-nhieu-nhat-tren-thi-truong/",
+     "lastmod": "2024-04-02T11:41:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-3-dong-may-khoan-nam-ngang-duoc-lua-chon-su-dung-nhieu-nhat/",
+     "lastmod": "2024-04-12T09:47:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-3-may-ep-nong-go-duoc-nhieu-doanh-nghiep-lua-chon-nhat/",
+     "lastmod": "2024-03-25T09:39:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-3-may-lam-mong-am-cnc-ban-chay-nhat-cua-long-phat/",
+     "lastmod": "2024-04-11T02:36:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-3-may-lam-mong-duong-cnc-ban-chay-nhat-cua-long-phat/",
+     "lastmod": "2024-08-01T03:56:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-4-dong-may-khoan-ngang-cnc-duoc-lua-chon-nhieu-nhat-hien-nay/",
+     "lastmod": "2024-04-03T12:05:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-4-may-cnc-go-cong-nghiep-tot-nhat-tren-thi-truong-hien-nay/",
+     "lastmod": "2024-04-19T13:22:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-4-ung-dung-cua-may-ep-nguoi-trong-cong-nghiep/",
+     "lastmod": "2024-07-08T07:09:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-5-dong-may-ua-chuong-nhat-hien-nay/",
+     "lastmod": "2023-02-09T02:33:42+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-5-loai-may-khoan-cnc-nen-dau-tu-trong-xuong-san-xuat/",
+     "lastmod": "2024-04-04T12:38:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-5-may-bao-go-4-mat-duoc-nhieu-doanh-nghiep-lua-chon-su-dung/",
+     "lastmod": "2023-12-22T10:17:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-5-may-cha-nham-thung-duoc-ua-chuong-nhat-nam-2024/",
+     "lastmod": "2024-07-04T10:08:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-5-may-cua-ban-truot-gia-re-duoc-su-dung-pho-bien-nhat-hien-nay/",
+     "lastmod": "2024-03-20T07:48:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-5-may-dan-canh-gia-re-tot-nhat-duoc-nhieu-doanh-nghiep-lua-chon/",
+     "lastmod": "2024-03-09T10:28:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-5-may-dan-canh-tot-nhat-cho-xuong-go-nho-va-vua/",
+     "lastmod": "2024-05-23T19:31:45+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-5-may-ep-nguoi-chat-luong-cao-hien-nay/",
+     "lastmod": "2024-07-07T17:39:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-6-loi-may-cua-panel-thuong-gap-va-cach-khac-phuc-hieu-qua/",
+     "lastmod": "2024-06-15T10:02:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-6-ung-dung-cua-may-ep-cao-tan-trong-san-xuat-noi-that/",
+     "lastmod": "2024-07-08T08:39:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-cac-dong-may-gia-cong-noi-that-go-duoc-lua-chon-nhieu-nhat/",
+     "lastmod": "2024-02-16T09:00:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-cac-may-cua-rong-pho-bien/",
+     "lastmod": "2023-05-03T07:44:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/top-may-cua-ban-truot-pho-bien/",
+     "lastmod": "2023-04-17T04:24:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/trien-lam-bifa-wood-2022/",
+     "lastmod": "2023-02-09T02:36:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/trien-lam-bifa-wood-viet-nam-2023/",
+     "lastmod": "2023-07-25T08:31:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/trien-lam-quoc-te-vietbuild-ha-noi-2022-lan-1/",
+     "lastmod": "2023-02-09T03:02:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/trien-lam-tp-ho-chi-minh-10-2015/",
+     "lastmod": "2023-02-09T03:58:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tu-tin-van-hanh-may-lam-mong-duong-cnc-huong-dan-danh-cho-nguoi-moi/",
+     "lastmod": "2024-05-11T05:04:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tuong-lai-nganh-san-xuat-go-voi-cong-nghe-may-cnc-router/",
+     "lastmod": "2024-06-23T07:03:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/tuyen-dung-nhan-vien-vao-ve/",
+     "lastmod": "2023-02-09T04:31:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ung-dung-cua-may-cua-nhieu-luoi-trong-san-xuat-go/",
+     "lastmod": "2025-02-25T05:22:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ung-dung-cua-may-tien-go-trong-san-xuat-noi-that/",
+     "lastmod": "2024-07-23T07:29:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ung-dung-may-cha-nham-choi-trong-san-xuat-noi-that-cao-cap/",
+     "lastmod": "2024-07-03T14:36:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ung-dung-may-cha-nham-thung-trong-che-bien-go-cong-nghiep/",
+     "lastmod": "2024-07-05T13:52:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ung-dung-may-cnc-router-bi-quyet-tao-nen-noi-that-hoan-hao/",
+     "lastmod": "2024-06-23T04:27:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ung-dung-may-cnc-trung-tam-cnc-trong-nganh-go/",
+     "lastmod": "2024-08-25T11:32:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ung-dung-may-ep-cao-tan-trong-san-xuat-tam-op-tuong/",
+     "lastmod": "2026-10-02T06:53:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ung-dung-may-ep-nong-trong-san-xuat-do-noi-that/",
+     "lastmod": "2024-07-08T12:11:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ung-dung-may-gia-cong-trung-tam-cnc-trong-nganh-go/",
+     "lastmod": "2024-08-01T22:02:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/ung-dung-may-khoan-ngang-go-cong-nghiep-trong-nganh-san-xuat-noi-that/",
+     "lastmod": "2024-04-05T12:58:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/uu-diem-cua-may-dan-canh-go-cong-nghiep-trong-nganh-che-bien-go/",
+     "lastmod": "2024-03-07T08:35:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/uu-diem-cua-may-ghep-go-trong-nganh-che-bien-go/",
+     "lastmod": "2024-08-01T14:04:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/uu-diem-noi-bat-cua-may-khoan-cnc-6-mat-trong-che-bien-go/",
+     "lastmod": "2024-07-09T04:17:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/uu-diem-va-ung-dung-may-cnc-router-trong-nganh-quang-cao/",
+     "lastmod": "2024-06-23T05:59:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/uu-nhuoc-diem-cua-van-cong-nghiep-trong/",
+     "lastmod": "2023-06-27T07:36:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/vai-tro-cua-phan-mem-trong-viec-van-hanh-may-lam-mong-am-cnc/",
+     "lastmod": "2024-05-11T03:31:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-ban-khach-5-nam-may-dan-canh-6-chuc-nang-van-dan-duoc-50mm-nhu-ngay-nao/",
+     "lastmod": "2023-12-26T06:20:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-cha-nham-4-mat-cho-phoi-nho/",
+     "lastmod": "2023-02-22T02:55:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-chuyen-phu-mat-veneer-day-chuyen-ep-phu-veneer-tu-dong/",
+     "lastmod": "2024-11-24T06:15:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-day-chuyen-cua-xe-go-tron-hien-dai/",
+     "lastmod": "2023-12-26T10:41:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-day-chuyen-cua-xe-go-tron-toi-uu-hoa-tu-dong-hien-dai-long-phat-cnc/",
+     "lastmod": "2023-12-26T14:03:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-day-chuyen-finger-ghep-doc-cong-suat-lon-long-phat-cnc/",
+     "lastmod": "2023-12-26T09:35:42+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-day-chuyen-san-xuat-go-cong-nghiep-hien-dai/",
+     "lastmod": "2023-12-26T13:32:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-day-chuyen-son-uv-gia-re/",
+     "lastmod": "2023-12-26T07:05:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-day-chuyen-vien-nen-hien-dai/",
+     "lastmod": "2023-12-26T09:37:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-he-thong-san-xuat-vien-nen-long-phat-cnc/",
+     "lastmod": "2023-12-26T10:36:56+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-1-dau-tu-dong-thay-dao/",
+     "lastmod": "2023-07-27T07:40:24+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-5-truc-thay-dao-tu-dong-long-phat-cnc/",
+     "lastmod": "2023-12-26T13:24:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-bao-4-mat-6-truc-toc-do-cao/",
+     "lastmod": "2023-12-26T07:48:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-bao-4-mat-toc-do-cao/",
+     "lastmod": "2023-05-20T03:55:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cao-cuoc/",
+     "lastmod": "2023-12-26T09:56:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cat-hoi-tai-nang-long-phat-cnc-2/",
+     "lastmod": "2024-11-20T10:52:26+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cat-hoi-tai-nang-long-phat-cnc/",
+     "lastmod": "2023-12-26T13:49:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cat-khoan-2-dau-khung-giuong/",
+     "lastmod": "2023-07-27T07:03:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cat-khoan-nhieu-dau/",
+     "lastmod": "2024-11-20T10:44:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cat-phay-hai-dau-tu-dong/",
+     "lastmod": "2024-11-22T07:52:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cat-tao-mong-lien-ket/",
+     "lastmod": "2023-07-26T09:47:24+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cat-veneer-long-phat-cnc/",
+     "lastmod": "2024-11-22T08:23:56+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cha-nham-choi-6-truc-toc-do-cao/",
+     "lastmod": "2023-12-26T09:19:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cha-nham-choi-cha-canh-cua/",
+     "lastmod": "2024-11-20T10:21:18+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cha-nham-choi-thung-4-truc/",
+     "lastmod": "2023-02-22T02:54:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cha-nham-choi-thung/",
+     "lastmod": "2023-12-26T10:02:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cha-nham-choi/",
+     "lastmod": "2023-04-05T06:28:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cha-nham-profile-may-cha-nham-bien-dang-long-phat-cnc/",
+     "lastmod": "2023-12-26T14:06:57+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cha-nham-thung-1m-tai-nang-long-phat-cnc/",
+     "lastmod": "2024-11-22T08:11:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cha-nham-thung-6-tac-long-phat-cnc/",
+     "lastmod": "2023-12-26T10:50:16+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-chep-hinh-go-mini/",
+     "lastmod": "2023-02-22T03:00:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-chep-hinh-ngoai-phoi-tu-dong/",
+     "lastmod": "2023-12-26T06:24:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-chep-hinh-trong-hai-truc-dua-phoi-tu-dong/",
+     "lastmod": "2023-12-26T06:08:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-1-dau-thay-dao-tu-dong-van-cong-nghiep/",
+     "lastmod": "2023-12-26T07:03:11+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-2-dau-ghe-sofa/",
+     "lastmod": "2023-12-26T10:48:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-4-dau-tong-hop-catkhoanphaychay-ranh/",
+     "lastmod": "2023-12-26T10:05:41+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-4-dau/",
+     "lastmod": "2023-03-29T10:23:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-4-truc-16-dau-kep-sevo/",
+     "lastmod": "2023-12-26T10:19:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-4-truc-san-pham-uon-cong/",
+     "lastmod": "2024-11-24T06:08:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-5-truc-2-dau/",
+     "lastmod": "2023-12-26T06:59:56+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-5-truc-quay-360-do/",
+     "lastmod": "2023-12-26T09:13:50+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-5-truc/",
+     "lastmod": "2023-12-26T08:02:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-da-chuc-nang/",
+     "lastmod": "2023-12-26T06:49:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-da-nang-giai-phap-hoan-hao-cho-san-xuat-noi-that/",
+     "lastmod": "2024-11-20T09:32:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-dau-cat-van-cong-nghiep/",
+     "lastmod": "2023-12-26T09:40:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-full-chuc-nang/",
+     "lastmod": "2023-07-27T07:26:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-gap-phoi-ra-tu-dong/",
+     "lastmod": "2023-05-20T03:42:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-gia-cong-trung-tam-tu-dong-thay-dao/",
+     "lastmod": "2023-05-20T03:39:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-hai-dau-xoay-ban-lam-viec-180-do/",
+     "lastmod": "2024-11-20T12:52:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-hai-mat-ban-di-chuyen-da-chuc-nang/",
+     "lastmod": "2023-05-20T03:47:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-lam-chan-ghe-48-dau-nang-cao-nang-suat-san-xuat/",
+     "lastmod": "2024-11-20T09:37:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-lam-mong-am-duong-da-chuc-nang-4-truc-16-dau-xoay-360-do/",
+     "lastmod": "2023-07-27T07:50:30+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-nesting-cap-phoi-tu-dong/",
+     "lastmod": "2023-03-29T10:00:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-router-1-dau-thay-dao/",
+     "lastmod": "2023-02-22T02:57:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-router-2-dau-lam-hang-uon-cong-2/",
+     "lastmod": "2024-11-24T06:02:36+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-router-2-dau-lam-hang-uon-cong/",
+     "lastmod": "2024-11-22T08:39:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-router-4-dau/",
+     "lastmod": "2024-11-20T13:07:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-router-hai-dau-tu-dong/",
+     "lastmod": "2024-11-20T12:45:01+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-trung-tam-tai-nang-hai-dau/",
+     "lastmod": "2024-11-20T12:23:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cnc-tu-dong-thay-dao/",
+     "lastmod": "2023-05-20T03:51:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cua-ban-truot-tu-dong-thiet-ke-ban-kep/",
+     "lastmod": "2023-07-27T07:06:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cua-nhieu-luoi-tai-nang-toc-do-cao/",
+     "lastmod": "2023-12-26T09:47:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cua-nhieu-luoi/",
+     "lastmod": "2023-07-27T07:36:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cua-panel-mj-290-toc-do-cao/",
+     "lastmod": "2023-12-26T06:33:55+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cua-panel-mj330/",
+     "lastmod": "2023-12-26T10:39:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cua-panel/",
+     "lastmod": "2023-03-29T10:19:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cua-xe-go-tron-tu-dong/",
+     "lastmod": "2023-12-26T09:50:25+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-cua-xe-go-tron/",
+     "lastmod": "2023-07-27T07:31:46+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-6-chuc-nang-cnc/",
+     "lastmod": "2023-03-29T10:30:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-6-chuc-nang-md_368/",
+     "lastmod": "2023-03-29T10:06:48+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-6-chuc-nang-ngoai-dan-chi-veneer-may-con-co-the-dan-chi-pvc/",
+     "lastmod": "2023-07-27T07:16:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-6-chuc-nang/",
+     "lastmod": "2023-03-07T01:24:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-7-chuc-nang-phay-truoc-khach-su-dung-5-nam/",
+     "lastmod": "2023-12-26T10:03:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-7-chuc-nang-sde107a/",
+     "lastmod": "2023-02-22T03:02:03+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-8-chuc-nang-phay-canh-truoc-khi-dan/",
+     "lastmod": "2023-07-27T07:19:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-cong-2/",
+     "lastmod": "2023-12-26T06:26:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-cong-tu-dong-long-phat-cnc/",
+     "lastmod": "2023-12-26T14:10:07+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-cong/",
+     "lastmod": "2023-07-27T07:10:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-go-cong-nghiep-long-phat-cnc/",
+     "lastmod": "2024-11-22T08:01:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-nghieng/",
+     "lastmod": "2023-07-26T09:50:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-canh-thu-cong-gia-re-danh-cho-xuong-nho/",
+     "lastmod": "2023-03-29T10:12:04+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dan-chi-van-cong-nghiep/",
+     "lastmod": "2023-12-26T09:59:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-dong-tan-long-phat-cnc/",
+     "lastmod": "2023-12-26T10:24:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-ep-nong-5-khe-giai-phap-gia-cong-hien-dai-tai-long-phat-cnc/",
+     "lastmod": "2024-11-20T11:19:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-gia-cong-cnc-chuyen-so-luong-nhieu-va-chi-tiet-nho/",
+     "lastmod": "2023-04-05T04:25:35+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-gia-cong-trung-tam-1-dau-tu-dong/",
+     "lastmod": "2023-07-27T07:21:15+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-gia-cong-trung-tam-2-mat-ban-di-chuyen/",
+     "lastmod": "2023-03-29T10:02:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-gia-cong-trung-tam-4-dau-full-line/",
+     "lastmod": "2023-07-27T07:28:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-gia-cong-trung-tam-5-truc-da-nang/",
+     "lastmod": "2023-07-27T07:38:00+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-gia-cong-trung-tam-cnc-full-chuc-nang/",
+     "lastmod": "2023-07-27T07:45:54+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-gia-cong-trung-tam-ptp-san-xuat-cua-tu/",
+     "lastmod": "2023-04-06T09:58:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-gia-cong-trung-tam-tu-dong-thay-dao-full-chuc-nang/",
+     "lastmod": "2023-05-20T03:54:34+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-chot-cam-toc-do-cao/",
+     "lastmod": "2023-12-26T09:32:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-cnc-hai-dau/",
+     "lastmod": "2023-05-20T03:45:40+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-cnc-hai-phuong-thay-dao-tu-dong-da-nang/",
+     "lastmod": "2024-11-20T11:29:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-ngang-ban-chot-tu-dong/",
+     "lastmod": "2023-12-26T09:18:28+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-ngang-toc-do-cao-2/",
+     "lastmod": "2023-07-27T07:48:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-ngang-toc-do-cao/",
+     "lastmod": "2023-07-27T07:23:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-phay-canh-hai-phuong-lam-mong-am-khoan-chay-ranh/",
+     "lastmod": "2023-12-26T13:57:09+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-phay-cnc-hai-phuong/",
+     "lastmod": "2023-03-29T09:55:21+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-sau-mat-cnc-3-o-khoan-2-truc-chinh/",
+     "lastmod": "2023-12-26T08:03:59+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-sau-mat-cnc-thay-dao-tu-dong/",
+     "lastmod": "2023-07-27T07:43:19+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-sau-mat-cnc/",
+     "lastmod": "2023-04-05T04:21:49+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-khoan-sau-mat-thay-dao-tu-dong/",
+     "lastmod": "2023-05-20T03:49:39+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-lac-mong-am/",
+     "lastmod": "2023-05-20T03:56:17+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-lam-mong-am-10-dau-toi-da-hoa-hieu-suat-san-xuat-go/",
+     "lastmod": "2024-11-20T11:38:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-lam-mong-am-4-dau-12-truc-suc-manh-toi-uu-cho-gia-cong-go/",
+     "lastmod": "2024-11-20T12:05:37+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-lam-mong-am-4-dau/",
+     "lastmod": "2023-12-26T10:27:12+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-lam-mong-am-duong-toc-do-cao-4-ban-lam-viec/",
+     "lastmod": "2024-11-20T12:17:29+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-lam-mong-am-duong/",
+     "lastmod": "2023-07-26T09:53:20+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-lam-mong-da-nang-toc-do-cao/",
+     "lastmod": "2023-12-26T09:22:31+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-lam-mong-duong-hai-dau-toc-do-cao/",
+     "lastmod": "2024-11-20T13:02:27+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-lan-son-canh-uv-long-phat-cnc/",
+     "lastmod": "2024-11-22T08:31:38+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-may-veneer/",
+     "lastmod": "2023-12-26T05:43:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-mong-am-4-dau-toc-do-cao/",
+     "lastmod": "2023-12-26T09:45:05+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-mong-duoi-en-tu-dong/",
+     "lastmod": "2023-07-27T07:30:14+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-mong-duong-hai-dau-gs-26/",
+     "lastmod": "2023-05-20T03:48:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-mong-duong-hai-dau-lp-813/",
+     "lastmod": "2023-05-20T03:44:22+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-phay-tien-chan-ghe-4-truc-16-dao-gia-re-1-ban-lam-viec/",
+     "lastmod": "2024-11-20T09:49:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-tien-cnc-da-chuc-nang-long-phat-cnc/",
+     "lastmod": "2023-12-26T13:27:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-tien-go-cnc-mcx-150/",
+     "lastmod": "2023-02-22T02:59:43+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-tien-go-cnc-toc-do-cao-long-phat-cnc/",
+     "lastmod": "2024-11-20T09:12:44+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-tien-go-cnc-trung-tam-da-nang-long-phat-cnc/",
+     "lastmod": "2023-12-26T14:01:02+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-tien-go-toc-do-cao-gia-re/",
+     "lastmod": "2024-11-20T12:35:08+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-trung-tam-mot-ban-di-chuyen/",
+     "lastmod": "2023-03-29T09:58:06+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-trung-tam-tu-dong-thay-dao/",
+     "lastmod": "2023-03-29T10:13:52+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-may-xe-go-nhieu-luoi/",
+     "lastmod": "2023-02-22T02:58:10+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-nhung-dong-may-lam-ghe-sofa-long-phat-cnc/",
+     "lastmod": "2023-12-26T13:29:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-robot-ket-hop-khoan-sau-mat-long-phat-cnc/",
+     "lastmod": "2023-12-26T05:53:32+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-robot-khoan-sau-mat/",
+     "lastmod": "2023-12-26T10:17:53+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-su-ket-hop-hoan-hao-giua-may-cat-phay-hai-dau-va-may-bao-4-mat/",
+     "lastmod": "2024-11-20T09:22:33+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-su-kien-trien-lam-bifa-wood-gian-hang-tai-long-phat-cnc/",
+     "lastmod": "2023-12-26T05:57:30+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-tong-hop-may-cat-khoan-bo/",
+     "lastmod": "2023-12-26T06:56:13+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/video-trai-nghiem-thuc-te-voi-may-cat-phay-hai-dau-tu-dong/",
+     "lastmod": "2024-11-20T10:05:58+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/xe-hut-bui-day-tay-2/",
+     "lastmod": "2026-12-16T07:53:40+00:00",
+     "status": 200,
+     "title": "XE HÚT BỤI ĐẨY TAY",
+     "meta_description": "Thông số kỹ thuật của máy:",
+     "meta_len": 26,
+     "h1": [
+      "XE HÚT BỤI ĐẨY TAY"
+     ],
+     "h2_count": 8,
+     "word_count_est": 881,
+     "has_faq_schema": false,
+     "has_product_schema": true
+    },
+    {
+     "url": "https://longphatcnc.com/xu-huong-cong-nghe-may-tien-go-cnc-hien-nay-giai-phap-nang-cao-nang-suat-va-chat-luong-san-xuat/",
+     "lastmod": "2026-10-31T03:17:23+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/xu-huong-phat-trien-trong-may-gia-cong-trung-tam-cnc-trong-tuong-lai/",
+     "lastmod": "2024-08-23T17:57:47+00:00"
+    },
+    {
+     "url": "https://longphatcnc.com/xuong-go-nen-trang-bi-may-cua-nhieu-luoi-trong-day-chuyen/",
+     "lastmod": "2025-04-19T10:41:13+00:00"
+    }
+   ]
+  }
+ }
+}
