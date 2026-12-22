@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Cổng kiểm tra gói danh mục (CSV 1 dòng, 18 cột, format plan v5).
 
-Gồm cổng CTA cuối FAQ: bắt buộc có div.fv-faq-cta thật (không tính CSS
+Gồm cổng CTA cuối FAQ và các cổng WARN cấu trúc A–K (chốt 22/12/2026:
+định nghĩa/phân định, ma trận không-phù-hợp, yếu tố báo giá, nguồn dữ
+kiện/ảnh bàn giao, bảng không gộp ô, trần độ dài — WARN, không FAIL
+ngược gói cũ). Cổng CTA cuối FAQ: bắt buộc có div.fv-faq-cta thật (không tính CSS
 .fv-faq-cta trong <style>) nằm sau fv-faq-item cuối, kèm link Fancybox
 hotline nguyên mẫu.
 
@@ -466,6 +469,52 @@ def kiem_dau_hieu_ai(kq, root, content, nguong_diem_ai):
             "Dấu hiệu văn phong AI", chi_tiet)
 
 
+def kiem_cau_truc_ak(kq, root, content):
+    """Cổng WARN cấu trúc A–K (22/12/2026); không bao giờ FAIL."""
+    van_ban = chuan_hoa(root.text()).lower()
+    h2s = [chuan_hoa(n.text()).lower() for n in iter_nodes(root)
+           if n.tag == "h2"]
+    # A: khối định nghĩa/phân định trước TOC — dấu hiệu: "là gì" hoặc
+    # "khác" + "ở" trong 800 từ đầu, hoặc H2 chứa "là gì".
+    dau = " ".join(van_ban.split()[:800])
+    co_dinh_nghia = ("là gì" in dau or any("là gì" in h for h in h2s))
+    kq.them("PASS" if co_dinh_nghia else "WARN",
+            "Định nghĩa + phân định (A)",
+            "có dấu hiệu khối định nghĩa đầu bài" if co_dinh_nghia else
+            "chưa thấy khối định nghĩa/phân định đầu bài (mục 2.1 khối 1b)")
+    # B: ma trận không-phù-hợp
+    co_b = "không phù hợp" in van_ban
+    kq.them("PASS" if co_b else "WARN", "Ma trận không-phù-hợp (B)",
+            "có cột/mục không-phù-hợp" if co_b else
+            "chưa thấy 'không phù hợp khi/loại trừ' trong bảng so sánh")
+    # C: yếu tố báo giá
+    co_c = "báo giá" in van_ban
+    kq.them("PASS" if co_c else "WARN", "Yếu tố báo giá (C)",
+            "có nội dung yếu tố báo giá" if co_c else
+            "chưa thấy khối yếu tố cấu thành báo giá (khối 10b)")
+    # D: nguồn dữ kiện + ảnh bàn giao caption
+    co_nguon = "nguồn dữ kiện" in van_ban or "kiểm chứng" in van_ban
+    kq.them("PASS" if co_nguon else "WARN", "Nguồn dữ kiện (D)",
+            "có khối nguồn dữ kiện/kiểm chứng" if co_nguon else
+            "chưa thấy khối nguồn dữ kiện cuối bài (mục 4.1)")
+    if any("bàn giao" in h for h in h2s):
+        imgs = [n for n in iter_nodes(root) if n.tag == "img"]
+        thieu_alt = [n for n in imgs if not (n.attrs.get("alt") or "").strip()]
+        kq.them("WARN" if thieu_alt else "PASS", "Ảnh bàn giao (D)",
+                f"có mục bàn giao; {len(imgs)} ảnh, {len(thieu_alt)} ảnh "
+                "thiếu alt — kiểm tay caption model + địa phương, ≤3 ảnh "
+                "bàn giao thật")
+    # E: bảng không gộp ô
+    gop = len(re.findall(r"rowspan|colspan", content, flags=re.I))
+    kq.them("PASS" if gop == 0 else "WARN", "Bảng không gộp ô (E)",
+            f"{gop} lần rowspan/colspan trong ContentNew (chuẩn: 0)")
+    # K: trần độ dài — WARN khi vượt 4.500 từ (brief ghi khoảng dự kiến)
+    so_tu = len(van_ban.split())
+    kq.them("WARN" if so_tu > 4500 else "PASS", "Trần độ dài (K)",
+            f"bài {so_tu} từ" + (" — vượt 4.500, brief phải ghi lý do dữ "
+            "kiện (mục 2)" if so_tu > 4500 else ""))
+
+
 def kiem_goi(path, tu_khoa_nganh, nguong_toi_thieu, nguong_diem_ai=10):
     kq = KetQua(path)
     co_bom, header, dong, loi = doc_csv(path)
@@ -538,6 +587,7 @@ def kiem_goi(path, tu_khoa_nganh, nguong_toi_thieu, nguong_diem_ai=10):
 
     kiem_doan_trich_doc_lap(kq, root)
     kiem_dau_hieu_ai(kq, root, content, nguong_diem_ai)
+    kiem_cau_truc_ak(kq, root, content)
     return kq
 
 
