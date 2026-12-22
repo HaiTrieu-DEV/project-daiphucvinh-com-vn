@@ -21,7 +21,7 @@ Hải Triều yêu cầu 21/12/2026. Gói B trong cặp hai gói cắt ván, đ�
 | panel saw khác CNC nesting, bàn trượt | Bảng so sánh ba dòng + FAQ 5 |
 | sản lượng bao nhiêu nên đầu tư panel saw | H2 cách chọn + FAQ 6 |
 | giá máy cưa panel saw phụ thuộc yếu tố nào | H2 yếu tố báo giá + FAQ 7 (không nêu giá số, toàn bộ SP giá Liên hệ) |
-| bảo hành, xem máy ở đâu | H2 vì sao mua + showroom token + FAQ 8 |
+| giao hàng, lắp đặt, bảo hành, xem máy ở đâu | H2 vì sao mua + showroom token + FAQ 8 |
 | Câu hỏi đa điều kiện: sản lượng vừa + mặt bằng hẹp + ván mỏng dưới 55mm; sản lượng thấp + kích thước thay đổi liên tục | Đoạn tổng hợp cuối H2 cách chọn |
 
 ## Dữ kiện riêng của bài
@@ -41,6 +41,12 @@ Hải Triều yêu cầu 21/12/2026. Gói B trong cặp hai gói cắt ván, đ�
 5. **Content-home Holztek**: holztek.com.vn chưa cập nhật; .com.vn là nhà nội dung chính cho "máy cưa panel saw". Trang panel của Holztek sau này phải viết khác nguyên văn gói này.
 6. Áp lực khí nén HT-700CRS ghi 6-8Mpa trong pane, nghi sai đơn vị; bài không dùng thông số này, anh xác nhận để sửa trang sản phẩm.
 
+## Bổ sung 22/12/2026 (chốt Hải Triều, theo nhận xét so sánh bản A/B)
+
+1. **Video**: nhúng lại YouTube `ZcYBXP2gt3w` (video đang có trên trang live và bản plan 07/12) vào cuối mục "Nguyên Lý Hoạt Động Của Máy Cắt Ván Panel Saw", iframe cổ điển 560×315, 0 inline style, chỉ 1 video trong bài. Kiểm chứng tiêu đề video qua oEmbed ngày 22/12/2026 không trả tiêu đề nên caption trung tính: "Video máy cưa panel saw vận hành cắt ván theo chương trình." Không khẳng định model trong video.
+2. **FAQ giao hàng/lắp đặt**: thay FAQ 8 cũ "Mua máy cưa panel saw tại Đại Phúc Vinh CNC được bảo hành bao lâu?" (câu ít giá trị nhất vì bảo hành đã nêu ở H2 vì sao mua) bằng "Mua máy cưa panel saw có được giao hàng, lắp đặt và hướng dẫn vận hành không?" Trả lời chỉ dùng dữ kiện đã xác nhận: hỗ trợ giao/lắp/hướng dẫn theo thỏa thuận báo giá, thời gian giao và chi phí vận chuyển xác nhận khi tư vấn theo model/địa điểm (không bịa thời gian giao, không lấy claim miễn phí vận chuyển/giao trong ngày của bản A), bảo hành 12 tháng giữ trong câu trả lời, xem máy tại showroom, hotline 0918 744 343. FAQ hiển thị và SchemaNew cập nhật đồng bộ khớp 1:1; token [HE_THONG_SHOWROOM] vẫn đúng 1 lần. Dòng giới thiệu FAQ (fv-faq-sub) cập nhật chủ đề tương ứng.
+3. Preview cập nhật nguyên văn ContentNew + SchemaNew mới. Số từ bài: 3.662 → 3.713 từ.
+
 ## Kiểm chứng
 
-Script `kiem-tra-goi-danh-muc.py` trên thư mục gói: 11 PASS, 0 WARN, 0 FAIL. FAQ hiển thị 8 == SchemaNew 8 khớp từng câu, meta 159 ký tự, TOC 11/11, cụm ngành "chế biến gỗ" 5 lần, điểm dấu hiệu AI 0,0, 0 inline style, token showroom 1 lần, CTA giữa bài + cuối FAQ nguyên mẫu Fancybox. Thông số đối chiếu kiểm kê 63 SP; link và ảnh HTTP 200.
+Script `kiem-tra-goi-danh-muc.py` trên thư mục gói (chạy lại 22/12/2026 sau bổ sung): 11 PASS, 0 WARN, 0 FAIL. FAQ hiển thị 8 == SchemaNew 8 khớp từng câu, meta 159 ký tự, TOC 11/11, cụm ngành "chế biến gỗ" 5 lần, điểm dấu hiệu AI 0,0, 0 inline style, token showroom 1 lần, CTA giữa bài + cuối FAQ nguyên mẫu Fancybox, bài 3.713 từ. Thông số đối chiếu kiểm kê 63 SP; link và ảnh HTTP 200 (kiểm 21/12, bổ sung 22/12 không thêm link/ảnh).
