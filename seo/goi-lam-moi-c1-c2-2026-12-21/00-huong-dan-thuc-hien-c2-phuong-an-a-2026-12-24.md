@@ -6,10 +6,23 @@ tức, gỡ URL sản phẩm khỏi sitemap. File này là hướng dẫn thực
 CMS — **đọc file này trước**, nội dung dán nằm ở mục 4 của
 `c2-top-10-may-che-bien-go.md` trong cùng zip.
 
-Zip này (`goi-c2-top-10-phuong-an-a-2026-12-24.zip`) thay phần C2 trong zip
-gói C1/C2 đã gửi trước đó; nội dung bài C2 không đổi so với bản soạn
-21/12/2026 (gate 10 PASS, 1 WARN, 0 FAIL), chỉ bổ sung hướng dẫn thực hiện
-theo phương án đã chốt. Gói C1 không nằm trong zip này và không thay đổi.
+Zip này (`goi-c2-top-10-phuong-an-a-2026-12-24-v2.zip`, bản v2) **thay bản
+zip C2 phương án A đã gửi 13:30 ngày 24/12/2026**
+(`goi-c2-top-10-phuong-an-a-2026-12-24.zip`) — anh dùng bản v2 này để đăng,
+không dùng bản gửi 13:30. Khác biệt duy nhất: nội dung bài cập nhật 6 thay
+đổi sản phẩm theo yêu cầu của anh 24/12/2026 (HT-R1V9M thay PRO-R1V9F,
+TECTRA-290F thay HT-320E, HT-6SD-M2HA thay HT-6SD-1H, PRO-720M thêm bản
+keo PUR PRO-720MB, bộ hấp mềm WM-BL2200 + ép uốn cong WM-3180BW thay
+WM-30HG2+WM-100TX2, WM-600FJL thay FC-2500AT), thông số lấy từ trang sản
+phẩm live crawl 24/12/2026, gate chạy lại 13 PASS, 4 WARN, 0 FAIL (3 WARN
+cấu trúc A–K có từ bản soạn 21/12, chi tiết mục 6 gói C2). Các bước thực
+hiện phương án A không đổi. Gói C1 không nằm trong zip này và không thay đổi.
+
+Lưu ý mục 7 của bài đổi bản chất: bộ WM-BL2200 + WM-3180BW là hấp mềm rồi
+ép uốn cong gỗ tự nhiên (solid), không phải ép cong cao tần ván ép/MDF;
+tiêu đề mục, bảng tình huống, FAQ và meta đã sửa theo. Keo PUR trên live là
+mã riêng PRO-720MB, bài ghi là bản keo PUR của dòng PRO-720M kèm link trang
+riêng.
 
 ## Trạng thái live kiểm chứng 24/12/2026
 
@@ -86,12 +99,13 @@ Giữ nguyên loại 301, không tạo chuỗi redirect trung gian.
 
 ## Điểm còn chờ xác nhận (ngoài nội dung dán)
 
-Chi tiết ở mục 7 của `c2-top-10-may-che-bien-go.md`, gồm: lực ép/khổ bàn
-bộ ép cong WM-30HG2+WM-100TX2 (bảng trang sản phẩm trống, bài dùng dải
-danh mục và nói rõ), FAQ trang sản phẩm HT-320E mâu thuẫn bảng thông số
-(5,5 kW vs 11 kW, bài dùng bảng), ảnh og:image nền trắng không phải ảnh
-showroom thật. Các điểm này không chặn đăng bài; anh xác nhận được điểm
-nào thì HAKU cập nhật gói/bài tương ứng.
+Chi tiết ở mục 7 của `c2-top-10-may-che-bien-go.md`, gồm: trang HT-R1V9M
+không công bố kích thước máy tổng/tổng công suất (bài nói rõ), PRO-720MB là
+mã riêng bản keo PUR (xác nhận cách gọi option nếu bán theo option), FAQ
+trang bộ WM-BL2200 + WM-3180BW ghi bảo hành 24 tháng mâu thuẫn đầu trang 12
+tháng (bài dùng 12 tháng), ảnh og:image chưa nhìn duyệt đầy đủ. Các điểm
+này không chặn đăng bài; anh xác nhận được điểm nào thì HAKU cập nhật
+gói/bài tương ứng.
 
 ## Zip gồm gì
 

@@ -70,11 +70,13 @@ Gói C2 vẫn soạn trọn cho **phương án A (đề xuất)**: khôi phục 
 làm bài top-10, URL sản phẩm giữ 301 đổi đích về bài tin tức, bỏ URL sản
 phẩm khỏi sitemap. Phân vai: danh mục `/san-pham/` giữ từ khóa đầu "máy chế
 biến gỗ", bài giữ "top 10 máy chế biến gỗ" góc chọn theo tình huống xưởng,
-xếp theo công đoạn, không tuyên bố thứ hạng bán chạy. Top-10: CNC nesting
-PRO-R1V9F, panel saw HT-320E, dán cạnh PRO-720M, khoan CNC 6 mặt HT-6SD-1H,
-chà nhám thùng WM-1300RRP, bào 4 mặt WM-516GH, ép cong cao tần
-WM-30HG2+WM-100TX2, sơn sấy UV WM-313D, ghép dọc FC-2500AT, hút bụi
-MF-9040. Bài 3.213 từ, FAQ 8 == schema, MetaDescription 154 ký tự.
+xếp theo công đoạn, không tuyên bố thứ hạng bán chạy. Top-10 bản v2
+(cập nhật model 24/12/2026 theo yêu cầu Hải Triều): CNC nesting HT-R1V9M,
+panel saw TECTRA-290F, dán cạnh PRO-720M + bản keo PUR PRO-720MB, khoan CNC
+6 mặt HT-6SD-M2HA, chà nhám thùng WM-1300RRP, bào 4 mặt WM-516GH, hấp mềm
+ép uốn cong gỗ solid WM-BL2200 + WM-3180BW, sơn sấy UV WM-313D, phay finger
+ghép dọc WM-600FJL, hút bụi MF-9040. Bài 3.560 từ, FAQ 8 == schema,
+MetaDescription 160 ký tự, gate 13 PASS, 4 WARN, 0 FAIL.
 
 ## Điểm cần Hải Triều chốt
 
@@ -82,8 +84,9 @@ MF-9040. Bài 3.213 từ, FAQ 8 == schema, MetaDescription 154 ký tự.
    khôi phục URL tin tức làm bài top-10 như gói đã soạn, URL sản phẩm giữ
    301 đổi đích về bài tin tức, gỡ URL sản phẩm khỏi sitemap. Hướng dẫn
    thực hiện từng bước:
-   `00-huong-dan-thuc-hien-c2-phuong-an-a-2026-12-24.md`; zip bàn giao
-   `goi-c2-top-10-phuong-an-a-2026-12-24.zip`. Kiểm live 24/12/2026: cả
+   `00-huong-dan-thuc-hien-c2-phuong-an-a-2026-12-24.md`; zip bàn giao bản
+   v2 (cập nhật 6 model 24/12/2026, thay bản gửi 13:30 cùng ngày)
+   `goi-c2-top-10-phuong-an-a-2026-12-24-v2.zip`. Kiểm live 24/12/2026: cả
    hai URL vẫn 301 → `/san-pham/`, sitemap (1.988 URL) vẫn khai cả hai.
    Việc còn lại phía Hải Triều: đối chiếu GSC trước khi gỡ 301, đăng bài,
    đổi đích 301, cập nhật sitemap, IndexNow + request index, báo HAKU
@@ -97,12 +100,11 @@ MF-9040. Bài 3.213 từ, FAQ 8 == schema, MetaDescription 154 ký tự.
    0 FAQ/schema).
 4. **C1 slug** còn hậu tố `-2021`: giữ URL cũ (gói hiện tại) hay đổi slug
    kèm 301.
-5. Dữ kiện chờ xác nhận trong từng gói (ngoài nội dung dán): PRO-R1V9F
-   thiếu giá trị bảng thông số trên trang sản phẩm; nhãn video trên 2 trang WM-0820AI-RT/
-   WM-0820AI-RT2D ghi WM-0830AI-LS laser, không khớp mã router; in/dán tem
-   PRO-R1V9F gồm sẵn hay option; PRO-R4F meta ghi Delta nhưng đặc điểm nổi
-   bật ghi Syntec; HT-R1M/WM-0630AI-R2D thuộc lưới danh mục nesting không;
-   lực ép/khổ bàn bộ ép cong WM-30HG2+WM-100TX2 (bảng trống, bài dùng dải
-   danh mục và nói rõ); FAQ trang SP HT-320E mâu thuẫn bảng thông số
-   (5,5 kW vs 11 kW, bài dùng bảng); ảnh og:image nền trắng, không phải ảnh
-   showroom thật.
+5. Dữ kiện chờ xác nhận trong từng gói (ngoài nội dung dán): nhãn video
+   trên 2 trang WM-0820AI-RT/WM-0820AI-RT2D ghi WM-0830AI-LS laser, không
+   khớp mã router; PRO-R4F meta ghi Delta nhưng đặc điểm nổi bật ghi
+   Syntec; HT-R1M/WM-0630AI-R2D thuộc lưới danh mục nesting không;
+   HT-R1V9M không công bố kích thước máy tổng/tổng công suất; PRO-720MB là
+   mã riêng bản keo PUR, xác nhận cách gọi option; FAQ trang bộ
+   WM-BL2200 + WM-3180BW ghi bảo hành 24 tháng mâu thuẫn đầu trang 12 tháng
+   (bài dùng 12); ảnh og:image chưa nhìn duyệt đầy đủ.
