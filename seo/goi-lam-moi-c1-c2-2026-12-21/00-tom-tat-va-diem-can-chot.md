@@ -78,13 +78,20 @@ MF-9040. Bài 3.213 từ, FAQ 8 == schema, MetaDescription 154 ký tự.
 
 ## Điểm cần Hải Triều chốt
 
-1. **C2 chọn phương án nào**: A khôi phục URL tin tức (đề xuất, gói sẵn) /
-   B giữ cả hai 301 chỉ gỡ sitemap / C khôi phục URL sản phẩm (gói dùng
-   nguyên văn, đổi slug) / D khôi phục cả hai hai góc (không khuyến nghị).
-   Chi tiết căn cứ + rủi ro từng phương án trong file C2.
-2. Nếu A: đích 301 của URL sản phẩm về bài tin tức hay giữ `/san-pham/`;
-   ai gỡ 301/sửa sitemap; lastmod = ngày đăng thật. Nên đối chiếu GSC trước
-   khi gỡ 301.
+1. ~~**C2 chọn phương án nào**~~ — **ĐÃ CHỐT phương án A ngày 24/12/2026**:
+   khôi phục URL tin tức làm bài top-10 như gói đã soạn, URL sản phẩm giữ
+   301 đổi đích về bài tin tức, gỡ URL sản phẩm khỏi sitemap. Hướng dẫn
+   thực hiện từng bước:
+   `00-huong-dan-thuc-hien-c2-phuong-an-a-2026-12-24.md`; zip bàn giao
+   `goi-c2-top-10-phuong-an-a-2026-12-24.zip`. Kiểm live 24/12/2026: cả
+   hai URL vẫn 301 → `/san-pham/`, sitemap (1.988 URL) vẫn khai cả hai.
+   Việc còn lại phía Hải Triều: đối chiếu GSC trước khi gỡ 301, đăng bài,
+   đổi đích 301, cập nhật sitemap, IndexNow + request index, báo HAKU
+   nghiệm thu live.
+2. ~~Nếu A: đích 301 của URL sản phẩm về bài tin tức hay giữ `/san-pham/`~~
+   — đã chốt trong phương án A 24/12/2026: đích 301 về bài tin tức,
+   `lastmod` = ngày đăng thật, đối chiếu GSC trước khi gỡ 301 (bước 1
+   trong file hướng dẫn).
 3. Có mở việc riêng sửa title sáo "Giải Pháp Toàn Diện Nâng Tầm" của danh
    mục gốc `/san-pham/` không (trang giữ từ khóa đầu, không canonical,
    0 FAQ/schema).
