@@ -2,8 +2,12 @@
 
 Bổ sung khối B theo chuẩn A–K cho gói C1 Top 6 CNC nesting bản 21/12/2026
 (`~/workspace/project-daiphucvinh-com-vn/seo/goi-lam-moi-c1-c2-2026-12-21/`).
-Bản 23/12/2026 này thay bản gói C1 ngày 21/12/2026. Chưa sửa live, chưa đăng
-bài, chưa push GitHub — chờ Hải Triều duyệt và chốt các điểm ở cuối brief.
+Bản 23/12/2026 này thay bản gói C1 ngày 21/12/2026. Cập nhật 24/12/2026 theo
+chốt của Hải Triều: thay PRO-R1V9F bằng HT-R1V9M (thông số kiểm live 24/12/2026
+trên trang sản phẩm HT-R1V9M), bỏ khẳng định in/dán tem nhãn của model cũ vì
+trang HT-R1V9M không nêu, ghi rõ kích thước máy tổng và tổng công suất chưa
+công bố. Chưa sửa live, chưa đăng bài — chờ Hải Triều duyệt và chốt các điểm
+ở cuối brief.
 
 Đọc file nào trước: brief này, rồi `c1-top-6-cnc-nesting.md` (gói dán đủ 10
 cột, giữ nguyên format file gốc); `c1-gate.csv` là bản CSV 18 cột để chạy cổng
@@ -16,13 +20,14 @@ và dán, ContentNew khớp nguyên văn Content trong file bài.
    chuẩn: dòng máy; phù hợp nhất khi; không phù hợp khi; đánh đổi chính; model
    tiêu biểu. Sáu dòng khớp sáu model: 4 đầu cấu hình thường (MK4), 1 đầu thay
    dao tự động gọn (HT-R1M), 4 đầu full line (PRO-R4F), 1 đầu thay dao và cụm
-   khoan 9 mũi full line (PRO-R1V9F), AI lọng 2 bàn độc lập (WM-0820AI-RT2D),
+   khoan 9 mũi full line (HT-R1V9M), AI lọng 2 bàn độc lập (WM-0820AI-RT2D),
    AI lọng 1 quét và 2 cắt độc lập (WM-0630AI-R2D). Điều kiện phù hợp/loại trừ
    đều đo được và lấy từ dữ kiện đã có trong bài: khổ bàn 1220x2440 /
    1250x2800 / 1300x2500 / 800x2000x2 / 3000x650x100 mm, số đầu cắt, thay dao
    12 mẫu, khoan 9 mũi, quét khuyết tật AI, phôi dày tối đa 30 mm, sản lượng,
    mặt bằng lắp đặt 9800 mm (PRO-R4F) và 12100 mm (WM-0630AI-R2D), hạng mục
-   khổ/tốc độ cắt chưa công bố của PRO-R1V9F. Không thêm thông số mới.
+   kích thước máy và tổng công suất chưa công bố của HT-R1V9M. Thông số
+   HT-R1V9M lấy từ trang sản phẩm live 24/12/2026.
 2. **Bảng 2 — chọn nhanh đa điều kiện:** bảng chọn theo tình huống xưởng của
    bản 21/12 đã có sẵn tổ hợp điều kiện nhưng thiếu cột lý do và chưa đúng tên
    cột chuẩn; bản này nâng thành 4 cột điều kiện của xưởng, lựa chọn, lý do,
@@ -55,12 +60,12 @@ bản gốc. Diff ContentNew chỉ chạm đoạn dẫn, caption và hai bảng 
    không cần redirect, trong khi tiêu đề/meta đã là khung 2026. Nếu anh muốn bỏ
    năm khỏi slug thì cần chốt slug mới kèm redirect 301 từ URL cũ, việc này
    ngoài gói dán và chưa làm.
-2. PRO-R1V9F: bảng thông số trang sản phẩm chưa điền khổ làm việc, hành trình
-   Z, tốc độ cắt, tổng công suất, kích thước máy; bài và ma trận B ghi chưa
-   công bố, cần kỹ sư bổ sung số thật rồi cập nhật bài.
-3. PRO-R1V9F: máy in và dán tem nhãn tự động gồm sẵn trong cấu hình hay là
-   option thêm; bài hiện nêu theo trang sản phẩm, ma trận B ghi nhu cầu tem
-   nhãn truy xuất ở điều kiện phù hợp.
+2. HT-R1V9M: trang sản phẩm đã công bố khổ làm việc 1250x2800 mm, hành trình
+   Z 200 mm, tốc độ cắt tối đa 25 m/phút nhưng chưa công bố kích thước máy
+   tổng và tổng công suất; bài ghi rõ chưa công bố, cần kỹ sư bổ sung số thật
+   rồi cập nhật bài.
+3. In/dán tem nhãn: đã bỏ khỏi bài vì trang HT-R1V9M không nêu; nếu thực tế
+   có option này, cần Hải Triều xác nhận rồi mới bổ sung.
 4. PRO-R4F: meta trang sản phẩm ghi hệ điều khiển Delta, đặc điểm nổi bật ghi
    Syntec Đài Loan; bài tránh nêu hãng điều khiển, cần xác nhận hãng đúng.
 5. HT-R1M và WM-0630AI-R2D có thuộc lưới danh mục máy CNC nesting không, để
@@ -82,10 +87,11 @@ này nên không lặp lại tại đây.
 
 ## Kiểm chứng
 
-Script `kiem-tra-goi-danh-muc.py` trên `c1-gate.csv` ngày 23/12/2026:
-**17 PASS, 0 WARN, 0 FAIL**. FAQ hiển thị 8 == schema 8 khớp từng câu,
-MetaDescription 157 ký tự (khoảng 150–160), TOC 13/13 anchor, cụm ngành
-"chế biến gỗ" 7 lần, điểm dấu hiệu văn phong AI 0,0 (ngưỡng WARN 10),
-0 inline style, token showroom đúng 1 lần, ma trận không-phù-hợp (B) PASS,
-trần độ dài (K) PASS với bài 4.353 từ. Kết quả gate nguyên văn nằm ở mục 6
+Script `kiem-tra-goi-danh-muc.py` trên `c1-gate.csv` chạy lại ngày 24/12/2026
+sau khi đổi HT-R1V9M: **17 PASS, 0 WARN, 0 FAIL**. FAQ hiển thị 8 == schema 8
+khớp từng câu, MetaDescription 156 ký tự (khoảng 150–160), TOC 13/13 anchor,
+cụm ngành "chế biến gỗ" 7 lần, điểm dấu hiệu văn phong AI 0,0 (ngưỡng WARN
+10), 0 inline style, token showroom đúng 1 lần, ma trận không-phù-hợp (B)
+PASS, trần độ dài (K) PASS với bài 4.457 từ. Content và SchemaLD còn 0 lần
+nhắc model cũ. Kết quả gate nguyên văn nằm ở mục 6
 của file bài.
