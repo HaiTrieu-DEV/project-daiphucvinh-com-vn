@@ -4,7 +4,10 @@ Căn cứ: audit đối thủ 28/12/2026, ưu tiên cao 1 (Quốc Duy + SEMAC đ
 chủ đề chà nhám sơn sấy UV cạnh 24–25/12; trang mình 1 H2, meta 144).
 Chuẩn viết trung tâm A–K (khối định nghĩa A, best-for B, báo giá C, bảng
 không gộp ô E, FAQ khớp schema, meta 150–160).
-**Không sửa live, không push GitHub.** Gói này sẵn dán CMS chờ Hải Triều duyệt.
+**Không sửa live, không push GitHub.** Đã áp chốt Hải Triều 28/12/2026 tối
+(tổng công suất 66,5kW; đầu phun "cao áp"; đổi MetaTitle thêm mã máy;
+cơ chế dán FAQ giữ cơ chế hiện tại của gói: FAQ hiển thị == schema).
+Gói này sẵn dán CMS chờ Hải Triều duyệt đăng.
 
 ## Sản phẩm trong thư mục
 
@@ -46,13 +49,12 @@ Trang: https://daiphucvinh.com.vn/san-pham/may-cha-nham-son-say-uv-canh-4-lan-14
 
 ## Bất thường dữ kiện (giữ nguyên văn, chờ xác nhận — không tự sửa)
 
-1. **Tổng công suất 66,5kW không khớp tổng thành phần công bố:**
-   sấy 24 + làm mát 1,6 + phun 6 + chà nhám 6 = 37,6kW. Bài giữ nguyên
-   66,5kW theo trang live và khuyên xưởng đối chiếu nguồn điện. Cần kỹ sư
-   xác nhận con số đúng (thiếu hạng mục hay sai tổng) trước khi đăng.
-2. **Thuật ngữ đầu phun lệch nhau:** pane ghi "trục phun sơn cao áp", sơ đồ
-   trong ảnh máy ghi "phun sơn chân không". Bảng 14 công đoạn dùng nguyên văn
-   pane ("cao áp"). Cần xác nhận đúng cơ chế phun.
+1. **Tổng công suất: ĐÃ CHỐT 66,5kW** (Hải Triều, 28/12 tối). Bài ghi
+   66,5kW ở mọi vị trí khẳng định; không dùng 37,6kW (tổng thành phần
+   công bố) làm tổng công suất.
+2. **Đầu phun: ĐÃ CHỐT "cao áp"** (Hải Triều, 28/12 tối). Bảng 14 công
+   đoạn ghi "trục phun sơn cao áp"; không dùng thuật ngữ "chân không"
+   trong nội dung đăng.
 3. **Mã WM-EUV800 lệch:** pane trang hệ thống ghi mã sản phẩm "WM-EUV80"
    (thiếu một số 0) trong khi tên trang/URL là WM-EUV800. Bài dùng WM-EUV800.
 4. Product schema live khai `itemCondition: UsedCondition` và giá 0 trong khi
@@ -61,21 +63,22 @@ Trang: https://daiphucvinh.com.vn/san-pham/may-cha-nham-son-say-uv-canh-4-lan-14
 
 ## Điểm cần Hải Triều xác nhận trước khi dán CMS
 
-1. Tổng công suất đúng của WM-S4PL (66,5kW hay 37,6kW theo thành phần).
-2. Đầu phun là cao áp hay chân không; ý nghĩa "4 lần" = 4 lượt phun + sấy
-   (bài diễn giải theo đếm sơ đồ: 4 trục phun, 4 cụm sấy).
+1. ~~Tổng công suất~~ ĐÃ CHỐT 66,5kW (28/12 tối).
+2. ~~Đầu phun~~ ĐÃ CHỐT "cao áp" (28/12 tối). Ý nghĩa "4 lần" = 4 lượt
+   phun + sấy (bài diễn giải theo đếm sơ đồ: 4 trục phun, 4 cụm sấy).
 3. Khả năng xử lý biên dạng cạnh (thẳng/vát/bo/profile/cong) — trang live
    không công bố, bài viết trung thực dạng "gửi mẫu cạnh để kỹ sư xác nhận",
    không khẳng định. Có dữ kiện thật thì bổ sung vào bảng best-for.
-4. MetaTitle đề xuất thêm mã WM-S4PL, bỏ hậu tố "- Thiết Bị Chế Biến Gỗ
-   Chuyên Nghiệp" (title live 86 ký tự → đề xuất 77 ký tự). Đổi title là
-   quyết định của anh; không duyệt thì giữ title live, meta description mới
-   vẫn dùng được.
-5. Cơ chế dán FAQ: file HTML chứa trọn FAQ hiển thị + CTA (có mốc comment
-   đánh dấu điểm cắt). Nếu CMS tự sinh FAQ hiển thị từ SchemaNew thì chỉ dán
-   phần trước mốc + nạp SchemaNew từ CSV, tránh FAQ trùng hai lần. FAQ nâng
-   từ 4 lên 8 câu theo phân bổ chuẩn C (định nghĩa, chọn máy, quy trình,
-   thông số, giá, mặt bằng/giao lắp, bảo hành, bảo dưỡng/lỗi).
+4. MetaTitle: ĐÃ CHỐT đổi, thêm mã WM-S4PL (28/12 tối) — dùng MetaTitle
+   trong `meta-faq-schema.csv` (77 ký tự), bỏ hậu tố "- Thiết Bị Chế Biến
+   Gỗ Chuyên Nghiệp" của title live 86 ký tự.
+5. Cơ chế dán FAQ: ĐÃ CHỐT giữ cơ chế hiện tại của gói (28/12 tối) — FAQ
+   hiển thị trong file HTML khớp nguyên văn SchemaNew trong CSV. File HTML
+   chứa trọn FAQ hiển thị + CTA (có mốc comment đánh dấu điểm cắt); nếu CMS
+   tự sinh FAQ hiển thị từ SchemaNew thì chỉ dán phần trước mốc + nạp
+   SchemaNew từ CSV, tránh FAQ trùng hai lần. FAQ nâng từ 4 lên 8 câu theo
+   phân bổ chuẩn C (định nghĩa, chọn máy, quy trình, thông số, giá, mặt
+   bằng/giao lắp, bảo hành, bảo dưỡng/lỗi).
 6. Nội dung lỗi thường gặp và cột "vai trò" trong bảng 14 công đoạn là kiến
    thức quy trình sơn cạnh chung, không phải số liệu đo của riêng model —
    kỹ sư duyệt lại trước khi đăng.

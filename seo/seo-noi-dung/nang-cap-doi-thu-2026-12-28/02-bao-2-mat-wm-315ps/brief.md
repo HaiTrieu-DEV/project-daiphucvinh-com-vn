@@ -5,7 +5,9 @@ Căn cứ: báo cáo audit đối thủ tuần 28/12/2026
 ưu tiên cao 2, Hải Triều đã duyệt. Chuẩn viết:
 `seo-repo/seo-noi-dung/chuan-viet-noi-dung-danh-muc-va-bai-viet.md`
 (khối A định nghĩa, B best-for/không-phù-hợp, C báo giá, E bảng trích xuất).
-**Chưa sửa live, chưa push GitHub.**
+**Chưa sửa live, chưa push GitHub.** Đã áp chốt Hải Triều 28/12/2026 tối:
+chiều rộng làm việc 20–150mm là chiều rộng phôi hẹp nhất 20mm, rộng nhất
+150mm; tổng công suất 23,44kW.
 
 Trang mình: https://daiphucvinh.com.vn/may-bao-2-mat-cua-che-phoi-nhieu-luoi-phoi-ngan-wm-315ps
 (live 28/12/2026: 2 H2, meta 127 ký tự, FAQ schema 3 câu, audit ghi ~2.208 từ
@@ -65,7 +67,7 @@ lỗi thường gặp 4 H3 theo khuôn dấu hiệu → nguyên nhân → cách 
 mua tại Đại Phúc Vinh CNC; showroom bằng token `[HE_THONG_SHOWROOM]`;
 FAQ 8 câu hiển thị == schema + CTA sau FAQ hotline 0918 744 343.
 CTA giữa bài sau mục so sánh. Cụm ngành "chế biến gỗ" 5 lần dạng biến thể
-tự nhiên. Bài 3.458 từ hiển thị (gồm TOC, bảng, FAQ) — không đua độ dài
+tự nhiên. Bài 3.480 từ hiển thị (sau áp chốt 28/12 tối) (gồm TOC, bảng, FAQ) — không đua độ dài
 với đối thủ, độ sâu đến từ thông số thật và bảng so sánh của mình.
 
 Fan-out đã phủ trong cùng bài: máy là gì (định nghĩa + FAQ 1), nguyên lý
@@ -94,15 +96,11 @@ hotline 0918 744 343 xuất hiện 5 lần, "bảo hành 12 tháng" 4 lần;
 
 ## Điểm cần Hải Triều xác nhận trước khi dán CMS
 
-1. **Chiều rộng làm việc 20–150mm** trong bảng thật: đây là chiều rộng phôi
-   đưa vào, chiều rộng thanh sau chẻ hay dải điều chỉnh vị trí lưỡi? Bài
-   chỉ trích nguyên văn trong bảng `fv-spec`, không dùng con số này trong
-   văn xuôi/meta/FAQ để tránh khẳng định sai. Anh xác nhận ý nghĩa đúng,
-   em bổ sung vào mục best-for nếu cần.
-2. **Tổng công suất công bố 23,44kW** lệch tổng các motor thành phần
-   (4 + 5,5 + 11 + 2,2 + 0,37 = 23,07kW; chênh đúng 0,37kW của motor nâng
-   hạ). Bài ghi "tổng công suất công bố" theo bảng thật; anh xác nhận con
-   số đúng để sửa cả trang live nếu bảng gốc sai.
+1. ~~Chiều rộng làm việc 20–150mm~~ ĐÃ CHỐT (28/12 tối): chiều rộng phôi
+   hẹp nhất 20mm, rộng nhất 150mm. Đã bổ sung vào bảng `fv-spec`, mục
+   không-phù-hợp, checklist kỹ sư và FAQ 3 (hiển thị == schema).
+2. ~~Tổng công suất~~ ĐÃ CHỐT 23,44kW (28/12 tối). Bài ghi tổng công suất
+   23,44kW ở mọi vị trí khẳng định; không dùng 23,07kW.
 3. Họng hút bụi bảng thật có 2 dòng trùng nhãn (D150 x1, D120 x2); bài gộp
    thành một dòng "D150 x 1 và D120 x 2" — xác nhận đúng cấu hình họng hút.
 4. Token `[HE_THONG_SHOWROOM]` trong nội dung trang **sản phẩm**: template

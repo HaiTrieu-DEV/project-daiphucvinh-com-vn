@@ -3,7 +3,9 @@
 Căn cứ: ưu tiên cao 3 trong `bao-cao-tuan-2026-12-28.md` (audit đối thủ 28/12, Hải Triều đã duyệt).
 Phạm vi: chỉ soạn meta mới 150–160 ký tự, **không sửa live, không viết lại trang**. Dữ kiện lấy từ
 trang live crawl 28/12/2026 (title/meta/schema + nội dung mô tả/thông số kỹ thuật), không bịa thông số.
-Chi tiết áp dụng: `meta-2-trang.csv` cùng thư mục.
+Chi tiết áp dụng: `meta-2-trang.csv` cùng thư mục. Đã áp chốt Hải Triều
+28/12/2026 tối: cưa xẻ dày 12–40mm là chiều dày (chiều cao) phôi gỗ tối
+thiểu 12mm, tối đa 40mm; ghép ván dày từ 7mm tới 80mm.
 
 ## 1. Máy cưa xẻ gỗ tấm nhiều lưỡi WM-500ES
 
@@ -14,8 +16,9 @@ Chi tiết áp dụng: `meta-2-trang.csv` cùng thư mục.
 - Thông số thật trên trang: chiều dày làm việc 12~40mm, chiều rộng 500mm, chiều dài >500mm,
   motor trục chính 5.5kW, tốc độ trục 4.000v/ph, đưa phôi tối đa 25m/ph; mô tả: xẻ ra nhiều quy
   cách, hệ thống đèn định vị laser định vị đường cưa. Lưu ý trên trang: máy không bao gồm lưỡi cưa.
-- **Meta mới (157 ký tự):** "Máy cưa xẻ gỗ tấm nhiều lưỡi WM-500ES khổ rộng 500mm, xẻ dày 12–40mm,
-  định vị laser, xẻ nhiều quy cách cùng lúc, đưa phôi tối đa 25m/phút. Bảo hành 12 tháng."
+- **Meta mới (153 ký tự, đã áp chốt 28/12 tối):** "Máy cưa xẻ gỗ tấm nhiều lưỡi WM-500ES khổ rộng 500mm, xẻ phôi dày 12–40mm,
+  định vị laser, xẻ nhiều quy cách, đưa phôi tối đa 25m/phút. Bảo hành 12 tháng."
+  (12–40mm = chiều dày/chiều cao phôi gỗ tối thiểu 12mm, tối đa 40mm.)
 - Meta title đề xuất (**tùy chọn**, title hiện tại không yếu nhưng chưa có mã máy; bản đề xuất
   57 ký tự): "Máy Cưa Xẻ Gỗ Tấm Nhiều Lưỡi WM-500ES 500mm Định Vị Laser"
 
@@ -29,9 +32,9 @@ Chi tiết áp dụng: `meta-2-trang.csv` cùng thư mục.
 - Thông số thật trên trang: kích thước làm việc 2500x1300x8-70mm, điện áp công suất 30kW, 380V-50Hz,
   xi lanh 3+12, motor thủy lực 5HP; mô tả: chỉnh dòng bằng tụ điện đệm khí → phóng điện nhanh,
   ghép mau khô hơn 30-40%; linh kiện cao cấp nhập khẩu Đài Loan, Nhật Bản.
-- **Meta mới (159 ký tự):** "Máy ghép ván cao tần FUVICO FC-1030H khổ 2500×1300mm, chỉnh dòng tụ điện
-  đệm khí giúp ghép mau khô hơn 30–40%, linh kiện Đài Loan, Nhật Bản. Bảo hành 12 tháng."
-  (Cố ý không đưa claim "dày 80mm" — xem điểm cần xác nhận 2.)
+- **Meta mới (151 ký tự, đã áp chốt 28/12 tối):** "Máy ghép ván cao tần FUVICO FC-1030H khổ 2500×1300mm, ghép ván dày 7–80mm,
+  chỉnh dòng tụ điện đệm khí, linh kiện Đài Loan, Nhật Bản. Bảo hành 12 tháng."
+  (Ghép ván dày từ 7mm tới 80mm theo chốt của anh.)
 - Meta title đề xuất (**tùy chọn**, 59 ký tự): "Máy Ghép Ván Cao Tần FUVICO FC-1030H 2500mm | Đại Phúc Vinh"
 
 ## Kiểm tra FAQ schema vs hiển thị (28/12/2026)
@@ -44,13 +47,14 @@ Chi tiết áp dụng: `meta-2-trang.csv` cùng thư mục.
 
 ## Điểm cần anh xác nhận trước khi áp
 
-1. **Trang cưa WM-500ES:** FAQ (cả hiển thị + schema) nói độ dày xẻ tối đa "100mm đến 150mm tùy mẫu",
-   trong khi bảng thông số ghi chiều dày làm việc **12~40mm**. Meta mới dùng 12–40mm theo bảng thông
-   số. Anh xác nhận số đúng; nếu 12–40mm đúng thì FAQ cần sửa đồng bộ (ngoài phạm vi gói này).
-2. **Trang ghép FC-1030H:** title/H1/FAQ đều nói ghép dày **80mm**, bảng thông số ghi kích thước làm
-   việc **2500x1300x8-70mm**. Meta mới tránh claim độ dày. Anh xác nhận 70 hay 80mm; nếu 80mm đúng
-   và muốn đưa vào meta, em soạn lại bản có "ghép dày 80mm" vẫn trong 150–160 ký tự; nếu 70mm đúng
-   thì title/H1/FAQ cũng cần sửa đồng bộ.
+1. ~~Trang cưa WM-500ES độ dày~~ ĐÃ CHỐT (28/12 tối): 12–40mm là chiều dày
+   (chiều cao) phôi gỗ tối thiểu 12mm, tối đa 40mm; meta mới ghi "xẻ phôi
+   dày 12–40mm". FAQ live nói "100mm đến 150mm tùy mẫu" là lệch chốt —
+   cần sửa đồng bộ FAQ hiển thị + schema khi áp meta (ngoài phạm vi gói
+   meta này, ghi để anh xử lý cùng lúc dán).
+2. ~~Trang ghép FC-1030H độ dày~~ ĐÃ CHỐT (28/12 tối): ghép ván dày từ 7mm
+   tới 80mm; meta mới đã đưa "ghép ván dày 7–80mm". Bảng thông số live ghi
+   2500x1300x8-70mm là lệch chốt — cần sửa đồng bộ bảng khi áp meta.
 3. Claim "ghép mau khô hơn 30–40%" lấy nguyên văn mô tả trên trang — anh xác nhận còn đúng để giữ
    trong meta.
 4. Có áp meta title tùy chọn ở cả 2 trang hay chỉ sửa meta description như kế hoạch gốc?
